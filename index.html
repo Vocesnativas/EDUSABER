@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EDUSABER: plataforma educativa para fortalecer competencias y preparar a estudiantes de 3°, 5°, 9° y 11°.">
+  <meta name="theme-color" content="#173b83">
+  <title>EDUSABER | Aprende, fortalece tus saberes y alcanza tus metas</title>
+  <style>
+    :root{--blue:#173b83;--blue2:#2455a4;--yellow:#f8d64e;--ink:#18243b;--muted:#637089;--paper:#f5f8fc;--white:#fff;--line:#e5ebf3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.4px;color:var(--blue);font-size:1.35rem}
+    .brand-mark{width:40px;height:40px;border-radius:12px;background:var(--yellow);display:grid;place-items:center;color:var(--blue);font-weight:950;font-size:1.25rem}
+    .navlinks{display:flex;align-items:center;gap:26px;color:#45536c;font-size:.94rem;font-weight:650}
+    .navlinks a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;padding:11px 18px;font-weight:750;transition:.2s}
+    .nav-cta,.btn-primary{background:var(--blue);color:white}.nav-cta:hover,.btn-primary:hover{background:var(--blue2);transform:translateY(-1px)}
+    .hero{background:linear-gradient(120deg,#102e6b 0%,#1d4a96 70%,#2d62b1 100%);color:#fff;overflow:hidden}
+    .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:38px;padding:78px 0 82px}
+    .eyebrow{display:inline-block;color:var(--yellow);font-size:.8rem;font-weight:850;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:14px}
+    h1{font-size:clamp(2.35rem,5vw,4.25rem);line-height:1.08;letter-spacing:-1.8px;margin:0 0 20px;max-width:680px}
+    .hero p{font-size:1.1rem;color:#e2eaf8;max-width:590px;margin:0 0 28px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.btn-yellow{background:var(--yellow);color:#172c57}.btn-yellow:hover{filter:brightness(.96);transform:translateY(-1px)}
+    .hero-note{margin-top:22px;color:#cbd8ee;font-size:.88rem}
+    .hero-art{min-height:300px;display:grid;place-items:center;position:relative}
+    .orbit{width:min(310px,75vw);aspect-ratio:1;border:1px solid #ffffff38;border-radius:50%;display:grid;place-items:center;position:relative}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff28;border-radius:50%}.orbit:before{inset:24px}.orbit:after{inset:52px}
+    .book{width:142px;height:164px;background:var(--yellow);color:var(--blue);border-radius:14px 18px 18px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:14px 18px 0 #071e4c55;transform:rotate(-7deg);font-weight:950}
+    .book strong{font-size:2.4rem;line-height:1}.book span{font-size:.78rem;letter-spacing:2px;margin-top:9px}
+    .float{position:absolute;background:#fff;color:var(--blue);padding:10px 14px;border-radius:12px;font-weight:800;box-shadow:0 12px 28px #061b4933}.float.one{top:35px;right:0}.float.two{bottom:38px;left:0}
+    section{padding:68px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head .eyebrow{color:var(--blue2);margin-bottom:8px}.section-head h2{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.15;margin:0 0 12px;color:var(--blue)}.section-head p{margin:0;color:var(--muted)}
+    .grades{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .grade{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px 20px;box-shadow:0 7px 24px #1d35570a;transition:.2s}
+    .grade:hover{transform:translateY(-4px);box-shadow:0 14px 30px #1d355714;border-color:#c8d6ec}
+    .grade-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.grade-icon{width:46px;height:46px;border-radius:13px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-size:1.25rem;font-weight:900}.grade-tag{font-size:.72rem;font-weight:800;color:#64738c;background:#f2f5f9;padding:5px 8px;border-radius:20px}
+    .grade h3{margin:0 0 7px;color:var(--blue);font-size:1.22rem}.grade p{color:var(--muted);font-size:.9rem;min-height:48px;margin:0 0 17px}.grade a{font-weight:800;color:var(--blue2);font-size:.9rem}
+    .subjects{background:#fff}.subject-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.subject{border:1px solid var(--line);border-radius:13px;padding:18px;display:flex;align-items:center;gap:13px;font-weight:750}.subject-icon{width:39px;height:39px;display:grid;place-items:center;background:#fff6d5;border-radius:11px;color:#705600;font-size:1.1rem}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{padding:22px 20px;background:#fff;border-radius:15px;border:1px solid var(--line)}.step-num{font-weight:950;color:var(--blue2);font-size:.82rem;letter-spacing:1px}.step h3{margin:9px 0 7px;color:var(--blue)}.step p{margin:0;color:var(--muted);font-size:.92rem}
+    .cta-band{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.cta-band h2{margin:0 0 7px;color:var(--blue)}.cta-band p{margin:0;color:var(--muted)}
+    footer{background:#102b63;color:#dce6f7;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:.88rem}.foot strong{color:#fff}
+    @media(max-width:850px){.hero-inner{grid-template-columns:1fr;padding:60px 0}.hero-art{min-height:250px}.grades{grid-template-columns:repeat(2,1fr)}.navlinks{gap:14px}}
+    @media(max-width:620px){.wrap{width:min(100% - 28px,1120px)}.nav{min-height:68px}.navlinks a:not(.nav-cta){display:none}.nav-cta{padding:9px 12px;font-size:.86rem}.hero-inner{padding:52px 0}.hero-art{min-height:220px}.orbit{width:220px}.book{width:112px;height:132px}.float{font-size:.78rem}.grades,.subject-grid,.how-grid{grid-template-columns:1fr}.grade p{min-height:0}section{padding:52px 0}.cta-band,.foot{flex-direction:column;align-items:flex-start}.cta-band{padding:25px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="EDUSABER, inicio"><span class="brand-mark">E</span><span>EDUSABER</span></a>
+      <nav class="navlinks" aria-label="Navegación principal">
+        <a href="#programas">Programas</a><a href="#areas">Áreas</a><a href="#metodo">Cómo funciona</a><a class="nav-cta" href="#programas">Explorar programas</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-inner">
+        <div>
+          <span class="eyebrow">Tu aprendizaje, tu próximo logro</span>
+          <h1>Aprende, fortalece tus saberes y alcanza tus metas.</h1>
+          <p>Un espacio para desarrollar competencias, practicar y avanzar con confianza. Prepárate paso a paso con EDUSABER.</p>
+          <div class="hero-actions"><a class="btn btn-yellow" href="#programas">Conoce los programas</a><a class="btn" style="border:1px solid #ffffff80;color:#fff" href="#areas">Explorar áreas</a></div>
+          <div class="hero-note">Programas para 3.º, 5.º, 9.º y 11.º</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"><div class="book"><strong>ES</strong><span>APRENDE</span></div><div class="float one">Comprende</div><div class="float two">Practica · Avanza</div></div>
+        </div>
+      </div>
+    </section>
+    <section id="programas">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Programas académicos</span><h2>Elige tu próximo reto</h2><p>Rutas de aprendizaje organizadas por grado para fortalecer habilidades y competencias.</p></div>
+        <div class="grades">
+          <article class="grade"><div class="grade-top"><span class="grade-icon">03</span><span class="grade-tag">Primaria</span></div><h3>Tercero</h3><p>Fortalece las bases de lectura, pensamiento matemático y exploración del entorno.</p><a href="mailto:contacto@edusaber.edu.co?subject=Programa%20EDUSABER%20Tercero">Conocer el programa →</a></article>
+          <article class="grade"><div class="grade-top"><span class="grade-icon">05</span><span class="grade-tag">Primaria</span></div><h3>Quinto</h3><p>Desarrolla competencias para avanzar con seguridad hacia la secundaria.</p><a href="mailto:contacto@edusaber.edu.co?subject=Programa%20EDUSABER%20Quinto">Conocer el programa →</a></article>
+          <article class="grade"><div class="grade-top"><span class="grade-icon">09</span><span class="grade-tag">Secundaria</span></div><h3>Noveno</h3><p>Consolida saberes, interpreta información y resuelve situaciones retadoras.</p><a href="mailto:contacto@edusaber.edu.co?subject=Programa%20EDUSABER%20Noveno">Conocer el programa →</a></article>
+          <article class="grade"><div class="grade-top"><span class="grade-icon">11</span><span class="grade-tag">Saber 11</span></div><h3>Undécimo</h3><p>Prepárate por competencias para afrontar con confianza las pruebas Saber 11.</p><a href="mailto:contacto@edusaber.edu.co?subject=Programa%20EDUSABER%20Saber%2011">Conocer el programa →</a></article>
+        </div>
+      </div>
+    </section>
+    <section class="subjects" id="areas">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Aprendizaje integral</span><h2>Áreas para desarrollar tus competencias</h2><p>Contenidos y actividades enfocados en comprender, analizar y aplicar lo aprendido.</p></div>
+        <div class="subject-grid">
+          <div class="subject"><span class="subject-icon">📖</span>Lectura crítica</div>
+          <div class="subject"><span class="subject-icon">➗</span>Matemáticas</div>
+          <div class="subject"><span class="subject-icon">🔬</span>Ciencias naturales</div>
+          <div class="subject"><span class="subject-icon">🌎</span>Ciencias sociales</div>
+          <div class="subject"><span class="subject-icon">🔤</span>Inglés</div>
+          <div class="subject"><span class="subject-icon">🤝</span>Competencias ciudadanas</div>
+        </div>
+      </div>
+    </section>
+    <section id="metodo">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Una ruta clara</span><h2>Aprender también es avanzar</h2><p>Una experiencia organizada para que cada estudiante reconozca sus avances y sepa qué fortalecer.</p></div>
+        <div class="how-grid">
+          <article class="step"><span class="step-num">PASO 01</span><h3>Selecciona tu grado</h3><p>Encuentra la ruta académica correspondiente a tu nivel escolar.</p></article>
+          <article class="step"><span class="step-num">PASO 02</span><h3>Estudia y practica</h3><p>Fortalece tus conocimientos mediante actividades y ejercicios por competencias.</p></article>
+          <article class="step"><span class="step-num">PASO 03</span><h3>Revisa tus avances</h3><p>Identifica tus logros y los temas que puedes seguir mejorando.</p></article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="wrap"><div class="cta-band"><div><h2>Tu siguiente logro comienza aquí.</h2><p>Explora los programas de EDUSABER y descubre todo lo que puedes aprender.</p></div><a class="btn btn-primary" href="#programas">Ver programas</a></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><div><strong>EDUSABER</strong><br>Aprende, fortalece tus saberes y alcanza tus metas.</div><div>© <span id="year"></span> EDUSABER. Todos los derechos reservados.</div></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
