@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173b83">
+<title>EDUSABER | Tercero</title>
+<style>
+:root{--blue:#173b83;--blue2:#2455a4;--yellow:#f8d64e;--ink:#18243b;--muted:#637089;--paper:#f4f7fc;--line:#e3eaf4;--green:#15945b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+.wrap{width:min(1060px,calc(100% - 32px));margin:auto}a{text-decoration:none;color:inherit}
+header{background:white;border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.3rem;font-weight:900;color:var(--blue)}.back{color:var(--blue);font-weight:750}
+.hero{background:linear-gradient(120deg,#143475,#2861b3);color:white;padding:48px 0}.eyebrow{color:var(--yellow);font-weight:850;text-transform:uppercase;letter-spacing:1px;font-size:.78rem}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:10px 0}.hero p{max-width:650px;color:#e3ebfa;margin:0}
+main{padding:34px 0 60px}.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;margin-bottom:22px;box-shadow:0 8px 25px #173b8308}
+h2{color:var(--blue);margin:0 0 8px}.muted{color:var(--muted);margin-top:0}
+.subjects{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.tab{border:1px solid var(--line);background:#f5f8fd;color:var(--blue);border-radius:10px;padding:10px 15px;font-weight:800;cursor:pointer}.tab.active{background:var(--blue);color:white;border-color:var(--blue)}
+.lesson{display:none}.lesson.active{display:block}.lesson h3{color:var(--blue);margin:0 0 8px}.reading{background:#f2f6ff;border-left:4px solid var(--blue2);padding:17px;border-radius:10px;margin:15px 0}
+.question{padding:17px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}.question p{font-weight:750;margin:0 0 10px}.answers{display:grid;gap:8px}.answer{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:white;text-align:left;cursor:pointer;font:inherit}.answer:hover{border-color:var(--blue2);background:#f7f9ff}.answer:disabled{cursor:default}.answer.correct{border-color:var(--green);background:#eaf8f0}.answer.wrong{border-color:#c34a4a;background:#fff0f0}.feedback{font-weight:700;margin-top:9px;min-height:24px}.result{background:#fff8d8;border-radius:12px;padding:15px;margin-top:15px;display:none}.progress{height:9px;background:#e9eef7;border-radius:20px;overflow:hidden;margin:14px 0}.progress span{display:block;height:100%;width:0;background:var(--green);transition:width .25s}.small{font-size:.88rem;color:var(--muted)}footer{background:#102b63;color:#dce6f7;padding:22px 0;font-size:.88rem}
+@media(max-width:600px){.panel{padding:18px}.nav{height:64px}.hero{padding:38px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="../index.html">EDUSABER</a><a class="back" href="../index.html">← Volver al inicio</a></div></header>
+<section class="hero"><div class="wrap"><span class="eyebrow">Ruta de aprendizaje · Primaria</span><h1>¡Bienvenido a Tercero!</h1><p>Lee, piensa, resuelve y descubre. Explora actividades para fortalecer tus habilidades paso a paso.</p></div></section>
+<main class="wrap">
+<section class="panel"><h2>Tu espacio de aprendizaje</h2><p class="muted">Selecciona un área para comenzar. Lee con atención y responde las actividades.</p>
+<div class="subjects"><button class="tab active" data-tab="lectura">📖 Lectura y comprensión</button><button class="tab" data-tab="mates">➗ Matemáticas</button><button class="tab" data-tab="ciencias">🌱 Ciencias naturales</button></div>
+<div class="lesson active" id="lectura"><h3>La semilla viajera</h3><p>Lee el texto y responde.</p><div class="reading">Una pequeña semilla cayó cerca de un río. La lluvia humedeció la tierra y el sol calentó el lugar. Después de varios días, apareció un brote verde. Con el tiempo, creció una planta que dio flores y alimento a algunos insectos.</div>
+<div class="question" data-correct="b"><p>1. ¿Qué ayudó a la semilla a comenzar a crecer?</p><div class="answers"><button class="answer" data-value="a">El viento y las piedras.</button><button class="answer" data-value="b">La lluvia y el sol.</button><button class="answer" data-value="c">La oscuridad y el frío.</button></div><div class="feedback"></div></div>
+<div class="question" data-correct="c"><p>2. ¿Qué apareció primero después de varios días?</p><div class="answers"><button class="answer" data-value="a">Una flor grande.</button><button class="answer" data-value="b">Un insecto.</button><button class="answer" data-value="c">Un brote verde.</button></div><div class="feedback"></div></div>
+<div class="question" data-correct="a"><p>3. ¿Cuál es la idea principal del texto?</p><div class="answers"><button class="answer" data-value="a">El crecimiento de una planta.</button><button class="answer" data-value="b">Un viaje por el río.</button><button class="answer" data-value="c">La vida de una mariposa.</button></div><div class="feedback"></div></div>
+</div>
+<div class="lesson" id="mates"><h3>Matemáticas en acción</h3><p>Piensa, calcula y elige la respuesta correcta.</p>
+<div class="question" data-correct="c"><p>1. En una biblioteca hay 24 cuentos y llegan 13 más. ¿Cuántos cuentos hay ahora?</p><div class="answers"><button class="answer" data-value="a">27</button><button class="answer" data-value="b">36</button><button class="answer" data-value="c">37</button></div><div class="feedback"></div></div>
+<div class="question" data-correct="b"><p>2. ¿Cuánto es 6 × 4?</p><div class="answers"><button class="answer" data-value="a">20</button><button class="answer" data-value="b">24</button><button class="answer" data-value="c">28</button></div><div class="feedback"></div></div>
+<div class="question" data-correct="a"><p>3. Si repartes 20 lápices en 4 grupos iguales, ¿cuántos van en cada grupo?</p><div class="answers"><button class="answer" data-value="a">5</button><button class="answer" data-value="b">4</button><button class="answer" data-value="c">6</button></div><div class="feedback"></div></div>
+</div>
+<div class="lesson" id="ciencias"><h3>Exploradores de la naturaleza</h3><p>Observa las situaciones y responde.</p>
+<div class="question" data-correct="a"><p>1. ¿Qué necesitan las plantas para crecer?</p><div class="answers"><button class="answer" data-value="a">Agua, luz y nutrientes.</button><button class="answer" data-value="b">Plástico y humo.</button><button class="answer" data-value="c">Solo piedras.</button></div><div class="feedback"></div></div>
+<div class="question" data-correct="c"><p>2. ¿Cuál de estos animales es un mamífero?</p><div class="answers"><button class="answer" data-value="a">Gallina.</button><button class="answer" data-value="b">Mariposa.</button><button class="answer" data-value="c">Perro.</button></div><div class="feedback"></div></div>
+<div class="question" data-correct="b"><p>3. ¿Qué acción ayuda a cuidar el agua?</p><div class="answers"><button class="answer" data-value="a">Dejar la llave abierta.</button><button class="answer" data-value="b">Cerrar la llave mientras nos cepillamos.</button><button class="answer" data-value="c">Jugar con agua potable sin necesidad.</button></div><div class="feedback"></div></div>
+</div>
+<div class="progress"><span id="progress"></span></div><div class="small" id="counter">Respuestas correctas: 0 de 3</div><div class="result" id="result" role="status"></div>
+</section>
+<section class="panel"><h2>¿Cómo avanzar?</h2><p class="muted">Completa las actividades, revisa las explicaciones y vuelve a intentarlo para fortalecer tus aprendizajes. Tu progreso en esta demostración se calcula en esta página y no se guarda en una cuenta.</p></section>
+</main>
+<footer><div class="wrap">EDUSABER · Aprende, fortalece tus saberes y alcanza tus metas.</div></footer>
+<script>
+const tabs=[...document.querySelectorAll('.tab')], lessons=[...document.querySelectorAll('.lesson')];
+function updateScore(lesson){const qs=[...lesson.querySelectorAll('.question')];const done=qs.filter(q=>q.dataset.done==='1').length;const score=qs.filter(q=>q.dataset.correct===q.dataset.selected).length;document.getElementById('counter').textContent='Respuestas correctas: '+score+' de '+qs.length+' · Respondidas: '+done+' de '+qs.length;document.getElementById('progress').style.width=(done/qs.length*100)+'%';const result=document.getElementById('result');if(done===qs.length){result.style.display='block';result.textContent=score===qs.length?'¡Excelente trabajo! Respondiste todo correctamente.': 'Terminaste esta actividad. Lograste '+score+' respuestas correctas de '+qs.length+'. Revisa las explicaciones e inténtalo de nuevo.';}else{result.style.display='none';}}
+tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(t=>t.classList.toggle('active',t===tab));lessons.forEach(l=>l.classList.toggle('active',l.id===tab.dataset.tab));document.querySelectorAll('.question').forEach(q=>{q.dataset.done='';q.dataset.selected='';q.querySelectorAll('.answer').forEach(b=>{b.disabled=false;b.classList.remove('correct','wrong')});q.querySelector('.feedback').textContent='';});updateScore(document.getElementById(tab.dataset.tab));}));
+document.querySelectorAll('.answer').forEach(btn=>btn.addEventListener('click',()=>{const q=btn.closest('.question');if(q.dataset.done==='1')return;const correct=btn.dataset.value===q.dataset.correct;q.dataset.done='1';q.dataset.selected=btn.dataset.value;q.querySelectorAll('.answer').forEach(b=>{b.disabled=true;if(b.dataset.value===q.dataset.correct)b.classList.add('correct');});if(!correct)btn.classList.add('wrong');q.querySelector('.feedback').textContent=correct?'¡Muy bien! Esa es la respuesta correcta.':'Vamos a reforzar: revisa el texto o el problema y observa la opción marcada.';updateScore(q.closest('.lesson'));}));
+updateScore(document.getElementById('lectura'));
+</script>
+</body></html>
