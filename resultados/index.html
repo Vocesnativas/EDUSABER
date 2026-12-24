@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173b83"><title>EDUSABER | Mis resultados</title>
+<style>
+:root{--blue:#173b83;--blue2:#2455a4;--yellow:#f8d64e;--ink:#18243b;--muted:#637089;--paper:#f4f7fc;--line:#e3eaf4;--green:#15945b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}.wrap{width:min(1060px,calc(100% - 32px));margin:auto}a{text-decoration:none;color:inherit}
+header{background:white;border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.3rem;font-weight:900;color:var(--blue)}.back{color:var(--blue);font-weight:750}
+.hero{background:linear-gradient(120deg,#143475,#2861b3);color:white;padding:42px 0}.eyebrow{color:var(--yellow);font-weight:850;text-transform:uppercase;letter-spacing:1px;font-size:.78rem}.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:10px 0}.hero p{color:#e3ebfa;margin:0}
+main{padding:30px 0 60px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}.stat,.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 8px 25px #173b8308}.stat span{display:block;color:var(--muted);font-size:.88rem}.stat strong{font-size:1.8rem;color:var(--blue)}h2{color:var(--blue);margin:0 0 12px}.muted{color:var(--muted)}.empty{text-align:center;padding:38px 15px}.empty strong{display:block;color:var(--blue);font-size:1.2rem;margin-bottom:7px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:9px;padding:11px 16px;font-weight:800;cursor:pointer;background:var(--blue);color:white}.btn.secondary{background:#edf2fb;color:var(--blue)}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}th{font-size:.82rem;color:var(--muted)}td{font-size:.93rem}.score{font-weight:850;color:var(--blue)}.bar{height:7px;background:#e9eef7;border-radius:20px;overflow:hidden;min-width:90px}.bar span{display:block;height:100%;background:var(--green)}.notice{background:#fff8dc;border:1px solid #f2e4a8;border-radius:11px;padding:14px;margin-top:18px;color:#5d4c12;font-size:.9rem}footer{background:#102b63;color:#dce6f7;padding:22px 0;font-size:.88rem}
+@media(max-width:650px){.stats{grid-template-columns:1fr}.nav{height:62px}.stat{padding:15px}.panel{padding:17px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="../index.html">EDUSABER</a><a class="back" href="../index.html">← Volver al inicio</a></div></header>
+<section class="hero"><div class="wrap"><span class="eyebrow">Seguimiento del aprendizaje</span><h1>Mis resultados</h1><p>Consulta tus intentos, identifica tus avances y reconoce qué áreas puedes seguir fortaleciendo.</p></div></section>
+<main class="wrap"><section class="stats"><article class="stat"><span>Actividades completadas</span><strong id="total">0</strong></article><article class="stat"><span>Promedio de aciertos</span><strong id="average">0%</strong></article><article class="stat"><span>Áreas practicadas</span><strong id="areas">0</strong></article></section>
+<section class="panel"><h2>Historial de actividades</h2><div id="history"></div><div class="actions"><a class="btn" href="../index.html#programas">Continuar aprendiendo</a><button class="btn secondary" id="clear">Borrar historial de este navegador</button></div><div class="notice"><strong>Importante:</strong> estos resultados se guardan únicamente en el navegador y dispositivo donde realizas las actividades. No son una cuenta personal ni se sincronizan con docentes o con otros dispositivos. Para un seguimiento institucional y seguro necesitaremos conectar una base de datos y crear acceso por estudiante.</div></section></main>
+<footer><div class="wrap">EDUSABER · Aprende, fortalece tus saberes y alcanza tus metas.</div></footer>
+<script>
+const KEY='edusaberResults';
+function load(){let data=[];try{data=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(data))data=[]}catch(e){data=[]}
+document.getElementById('total').textContent=data.length;
+document.getElementById('average').textContent=(data.length?Math.round(data.reduce((s,x)=>s+(Number(x.percent)||0),0)/data.length):0)+'%';
+document.getElementById('areas').textContent=new Set(data.map(x=>x.grade+' · '+x.area)).size;
+const host=document.getElementById('history');if(!data.length){host.innerHTML='<div class="empty"><strong>Aún no tienes resultados.</strong><span class="muted">Entra a tu grado, completa una actividad y vuelve aquí para consultar tu avance.</span></div>';return}
+const rows=[...data].reverse().map(x=>{const d=new Date(x.date);const date=isNaN(d)?'Fecha no disponible':d.toLocaleString('es-CO',{dateStyle:'medium',timeStyle:'short'});return '<tr><td>'+safe(x.grade)+'</td><td>'+safe(x.area)+'</td><td class="score">'+Number(x.score)+' / '+Number(x.total)+'</td><td><div class="bar"><span style="width:'+Math.max(0,Math.min(100,Number(x.percent)||0))+'%"></span></div><small>'+Number(x.percent||0)+'%</small></td><td>'+date+'</td></tr>'}).join('');
+host.innerHTML='<div class="table-wrap"><table><thead><tr><th>Grado</th><th>Área</th><th>Aciertos</th><th>Resultado</th><th>Fecha</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+function safe(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.getElementById('clear').addEventListener('click',()=>{if(confirm('¿Deseas borrar el historial guardado en este navegador?')){localStorage.removeItem(KEY);load()}});
+load();
+</script></body></html>
