@@ -10,7 +10,9 @@
 :root{--navy:#102b59;--blue:#245fc0;--gold:#ffd34d;--ink:#17243b;--muted:#66758d;--bg:#f4f7fc;--line:#e3eaf4}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(960px,calc(100% - 36px));margin:auto}
 header{background:#fff;border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:950;font-size:1.35rem;color:var(--navy);letter-spacing:.4px}.brand span{display:inline-grid;place-items:center;background:var(--gold);width:39px;height:39px;border-radius:11px;margin-right:8px}.back{font-weight:800;color:var(--blue);font-size:.9rem}
-main{padding:55px 0 70px}.eyebrow{color:var(--blue);font-size:.75rem;font-weight:950;letter-spacing:1.5px;text-transform:uppercase}.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(25px,5vw,52px);box-shadow:0 14px 40px #102b590c}.mark{width:66px;height:66px;display:grid;place-items:center;border-radius:18px;background:#eaf2ff;font-size:2rem;margin-bottom:22px}h1{color:var(--navy);font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;letter-spacing:-1.2px;margin:9px 0 18px}.intro{font-size:1.12rem;color:#405779;max-width:760px}.rule{height:1px;background:var(--line);margin:30px 0}.profile{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fact{background:#f5f8fd;border-radius:14px;padding:19px}.fact strong{display:block;color:var(--navy);margin-bottom:5px}.fact p{margin:0;color:var(--muted);font-size:.92rem}.quote{border-left:4px solid var(--gold);padding:4px 0 4px 18px;color:#344c70;font-weight:750;font-size:1.05rem;margin-top:28px}.cta{display:inline-flex;margin-top:28px;background:var(--navy);color:#fff;padding:12px 18px;border-radius:10px;font-weight:850}
+main{padding:55px 0 70px}.eyebrow{color:var(--blue);font-size:.75rem;font-weight:950;letter-spacing:1.5px;text-transform:uppercase}.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(25px,5vw,52px);box-shadow:0 14px 40px #102b590c}.mark{width:66px;height:66px;display:grid;place-items:center;border-radius:18px;background:#eaf2ff;font-size:2rem;margin-bottom:22px}h1{color:var(--navy);font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;letter-spacing:-1.2px;margin:9px 0 18px}.intro{font-size:1.12rem;color:#405779;max-width:760px}.rule{height:1px;background:var(--line);margin:30px 0}.profile{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fact{background:#f5f8fd;border-radius:14px;padding:19px}.fact strong{display:block;color:var(--navy);margin-bottom:5px}.fact p{margin:0;color:var(--muted);font-size:.92rem}.quote{border-left:4px solid var(--gold);padding:4px 0 4px 18px;color:#344c70;font-weight:750;font-size:1.05rem;margin-top:28px}
+.tribute{margin-top:34px;padding:27px;border-radius:18px;background:linear-gradient(135deg,#f4f0ff,#eef5ff);border:1px solid #e1dcf5;text-align:center}.tribute .star{font-size:1.8rem;color:#8b76bd}.tribute h2{color:var(--navy);font-size:1.45rem;margin:8px 0}.tribute h3{color:#55417f;font-size:1.12rem;margin:0 0 12px}.tribute p{max-width:690px;margin:0 auto;color:#4d5870}
+.cta{display:inline-flex;margin-top:28px;background:var(--navy);color:#fff;padding:12px 18px;border-radius:10px;font-weight:850}
 footer{background:#091b39;color:#c7d5e9;padding:19px 0;font-size:.82rem}
 @media(max-width:620px){main{padding:30px 0 45px}.profile{grid-template-columns:1fr}.nav{height:62px}}
 </style>
@@ -30,6 +32,12 @@ footer{background:#091b39;color:#c7d5e9;padding:19px 0;font-size:.82rem}
 <section class="fact"><strong>Enfoque</strong><p>Aprender con sentido, practicar con intención y avanzar a partir de la comprensión de los propios resultados.</p></section>
 </div>
 <p class="quote">EDUSABER nace de la experiencia docente y del compromiso con el fortalecimiento de los aprendizajes.</p>
+<section class="tribute" aria-label="Reconocimiento especial">
+<div class="star" aria-hidden="true">✦</div>
+<h2>Un reconocimiento desde el corazón</h2>
+<h3>En memoria de mi hijo, Cristian Daniel Zambrano Martínez</h3>
+<p>Dedico también este proyecto a mi hijo, mi inspiración desde el cielo. Su recuerdo permanece conmigo y acompaña cada paso de este camino. Que EDUSABER sea, además de un aporte a la educación, un homenaje lleno de amor a su memoria.</p>
+</section>
 <a class="cta" href="../">Conocer EDUSABER&nbsp; →</a>
 </article></main>
 <footer><div class="wrap">© <span id="year"></span> EDUSABER · Aprende, practica y avanza.</div></footer>
