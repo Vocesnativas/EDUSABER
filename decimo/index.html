@@ -856,7 +856,7 @@ function makeFourthOption(area,q,opts,index){
  if(area===1) return mathFourthOptions[index]||"Revisar el procedimiento matemático con los datos del problema.";
  if(area===2) return ["El tipo de suelo y el agua deben mantenerse controlados para estudiar la luz.","Mantener constantes otros factores permite comparar el crecimiento atribuible a la luz."][index]||"Una condición que no corresponde al control experimental descrito.";
  if(area===3) return ["Una decisión que desconoce la deliberación y el pluralismo.","Una medida que excluye a la comunidad de la decisión colectiva."][index]||"Una alternativa que no respeta los procedimientos de participación ciudadana.";
- if(area===4) return ["This option contradicts the information in the passage or notice.","This choice uses a verb form that does not agree with the subject or sentence structure."][index]||"This option changes the meaning or uses an incorrect grammatical structure.";
+ if(area===4) return prompt.includes("how does laura usually")?"By bus, because the passage says she takes public transport every day.":prompt.includes("why does laura enjoy")?"Because walking is the fastest way to arrive at school.":"This option contradicts the information or grammatical structure in the passage.";
  return "Una alternativa que no corresponde a la información presentada.";
 }
 lessons.forEach((lesson,area)=>{
