@@ -128,29 +128,12 @@ Object.entries(extraQuestions).forEach(([id,items])=>{
 
 
 
+const mathFourthOptions=["45","20 %","$65.000","15","12,5","240 − 30 + h","$12.000","14 km","$165.000","4,25","7","$35.000","2.005","16","96 cm²","27 m","67°","7 m","8","y = 3x + 2","11","5","49","19","2/3","1/3","12 %","14","5","540 km/h","55 minutos","480","12 litros","700 g","$85.500","$203.000","18/60","4/8","45 × 10⁴","10 °C","IV","8 unidades","84 cm²","94,2 cm³","Gráfico de líneas","La relación demuestra que dormir es la única causa de la concentración.","Del primero al tercero","6"];
+const mathFourthWhy=["El 45 representa un porcentaje distinto: el 35 % de 120 se calcula multiplicando 120 por 0,35 y da 42.","El 20 % correspondería a 24 bebidas; 18 de 120 equivale al 15 %.","$65.000 supone restar $15.000, que es el 18,75 % del precio inicial, no el descuento del 20 %.","12,5 no es el promedio: la suma de los cuatro datos es 52 y al dividirla entre cuatro se obtiene 13.","15 corresponde a 3/2 de la cantidad de caminantes; la razón 2:3 exige calcular dos partes cuando tres partes valen 30.","La expresión suma una cantidad por hora; el tanque pierde agua, por eso debe restarse 30h al volumen inicial.","$12.000 no corresponde a sumar la tarifa base de $4.000 y los ocho cobros de $1.200 por kilómetro.","14 km no conserva la escala: cada centímetro representa 2,5 km, así que siete centímetros representan 17,5 km.","$165.000 representa un aumento de $15.000, es decir, 10 % y no 12 %.","4,25 no resulta de sumar las tres notas y dividir entre tres; el promedio aproximado es 4,17.","7 no satisface la ecuación: al sustituirlo, 3(7) − 7 = 14, no 20.","$35.000 supone un costo unitario de $4.375; cada cuaderno cuesta $4.500 y ocho cuestan $36.000.","2.005 suma cinco habitantes, pero el 5 % de 2.000 equivale a 100 habitantes adicionales.","16 no respeta la jerarquía de operaciones: primero se calculan la potencia y la multiplicación, y luego se suman.","96 cm² resulta de duplicar el área correcta; el área del rectángulo es largo por ancho: 12 × 7.","27 m considera tres lados del cuadrado; el perímetro incluye sus cuatro lados.","67° no completa 180° con 48° y 67°; el ángulo faltante es 65°.","7 m no satisface el teorema de Pitágoras: la altura debe cumplir h² = 10² − 6², por lo que mide 8 m.","8 es el cambio vertical entre los puntos, pero la pendiente se obtiene dividiendo ese cambio entre el horizontal: 8/4 = 2.","Esta ecuación tiene intercepto positivo 2; el enunciado indica que el intercepto es −2.","11 se obtiene al combinar incorrectamente los términos; al evaluar f(4) se calcula 2 × 4 + 5 = 13.","5 no resulta de evaluar la expresión con x = −2; el cuadrado de −2 es 4 y 4 − 3 = 1.","49 es el valor de x², no la solución x; la raíz positiva de 49 es 7.","19 continúa sumando seis, pero el patrón aumenta de tres en tres; después de 13 sigue 16.","2/3 intercambia la cantidad de bolas azules con la cantidad de bolas rojas; hay dos azules de un total de cinco.","1/3 cuenta dos resultados pares de seis como si fueran uno; los pares son 2, 4 y 6, es decir, 3/6.","12 % confunde el número de estudiantes con el porcentaje; 12 de 20 equivale a 60 %.","14 es el promedio de las cinco edades, no la mediana; al ordenar los datos, el valor central es 13.","5 no es el dato que más se repite; el número 4 aparece tres veces.","540 km/h resulta de multiplicar distancia por tiempo; la velocidad media se calcula dividiendo 180 km entre 3 h.","55 minutos no mantiene la proporción directa: si 15 km toman 45 minutos, 20 km toman 60 minutos.","480 piezas supone producir 80 por hora; la máquina produce 60 piezas por hora y en siete horas produce 420.","12 litros corresponde al consumo para 200 km; para 250 km se requieren 15 litros.","700 g no conserva la proporción de la receta; 300 g para cuatro personas equivalen a 75 g por persona, es decir, 750 g para diez.","$85.500 resulta de descontar el 10 % y luego restar el 5 % del precio original; el impuesto se aplica al precio ya descontado.","$203.000 suma $3.000 a la deuda, pero el 3 % de $200.000 es $6.000.","18/60 representa la misma proporción, pero no está simplificada; al dividir numerador y denominador entre seis se obtiene 3/10.","4/8 suma los numeradores y conserva el denominador sin convertir 3/4 a octavos; 3/4 equivale a 6/8 y el resultado es 7/8.","45 × 10⁴ no está en notación científica normalizada porque el número inicial debe estar entre 1 y 10; la forma correcta es 4,5 × 10⁵.","10 °C no corresponde a la diferencia entre las mediciones; 27 − 18 = 9 °C.","El punto tiene coordenada x negativa y coordenada y positiva, por lo que está en el cuadrante II, no en el IV.","8 unidades no corresponde a la diferencia vertical entre dos puntos con la misma coordenada x; la distancia es |9 − 3| = 6.","84 cm² omite dividir entre dos; el área de un triángulo es base por altura dividido entre dos.","94,2 cm³ no aplica correctamente el cuadrado del radio; el volumen es π × 3² × 5 = 141,3 cm³.","El gráfico de líneas es más apropiado para mostrar cambios continuos o tendencias; para comparar cantidades por categorías se usan barras.","La observación muestra asociación, pero no permite concluir que dormir sea la única causa de la concentración.","Del primero al tercero no son meses consecutivos; el mayor aumento entre meses consecutivos ocurre del segundo al tercero.","6 no es la razón entre el cambio de y y el cambio de x; la pendiente es 4 dividido entre 2, es decir, 2."];
 function makeFourthOption(area,q,opts,index){
  const prompt=q.querySelector('p')?.textContent.toLowerCase()||'';
  if(area===0) return "Una interpretación relacionada, pero que no está respaldada por el texto.";
- if(area===1){
-  const correct=q.dataset.correct;
-  const correctText=opts[['a','b','c'].indexOf(correct)]||'';
-  const numeric=correctText.match(/-?\d+(?:[.,]\d+)?/);
-  if(numeric){
-   const value=Number(numeric[0].replace(',','.'));
-   const alternatives=opts.map(x=>{const m=x.match(/-?\d+(?:[.,]\d+)?/);return m?Number(m[0].replace(',','.')):NaN;}).filter(Number.isFinite);
-   const gaps=alternatives.filter(x=>x!==value).map(x=>Math.abs(x-value)).filter(x=>x>0).sort((a,b)=>a-b);
-   if(gaps.length){
-    let candidate=value+gaps[0];
-    if(alternatives.includes(candidate)) candidate=value-gaps[0];
-    if(alternatives.includes(candidate)||candidate===value) candidate=value+2*gaps[0];
-    const formatted=Number.isInteger(candidate)?String(candidate):String(Number(candidate.toFixed(2))).replace('.',',');
-    return correctText.replace(numeric[0],formatted);
-   }
-  }
-  if(prompt.includes('porcentaje')) return 'El valor obtenido al dividir por una cantidad distinta del total.';
-  if(prompt.includes('área')||prompt.includes('perímetro')) return 'El resultado de aplicar la fórmula correspondiente a otra magnitud.';
-  return 'Un resultado obtenido al aplicar incorrectamente una de las operaciones del problema.';
- }
+ if(area===1) return mathFourthOptions[index]||"Revisar el procedimiento matemático con los datos del problema.";
  if(area===2) return "Una explicación que no considera la variable o el proceso científico principal.";
  if(area===3) return "Una decisión que desconoce la participación y los derechos de las personas involucradas.";
  if(area===4) return "An option that does not fit the meaning or grammatical structure of the sentence.";
@@ -163,9 +146,11 @@ lessons.forEach((lesson,area)=>{
   const opts=[...answers.querySelectorAll(".answer")].map(b=>b.textContent.replace(/^[A-C]\.\s*/,""));
   const d=document.createElement("button");
   d.type="button";d.className="answer";d.dataset.value="d";
-  d.dataset.why=area===4
-   ?"This option is a distractor because it does not match the meaning or grammar required by the question."
-   :"Esta alternativa parece relacionada, pero contiene un error de interpretación, procedimiento o análisis.";
+  d.dataset.why=area===1
+   ?(mathFourthWhy[index]||"Esta alternativa no corresponde al procedimiento matemático requerido.")
+   :area===4
+    ?"This option is a distractor because it does not match the meaning or grammar required by the question."
+    :"Esta alternativa parece relacionada, pero contiene un error de interpretación, procedimiento o análisis.";
   d.textContent="D. "+makeFourthOption(area,q,opts,index);
   answers.appendChild(d);
  });
