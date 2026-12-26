@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plantilla editorial de cuadernillos | EDUSABER</title>
+<style>
+:root{--navy:#173B83;--blue:#245fc0;--gold:#ffd84f;--ink:#17243b;--muted:#5c6678;--line:#cfd5df}
+*{box-sizing:border-box}
+body{margin:0;background:#e9edf3;color:var(--ink);font:11pt/1.48 Arial,Helvetica,sans-serif}
+.toolbar{position:sticky;top:0;z-index:5;background:#102c60;color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.toolbar button{border:0;border-radius:7px;padding:10px 16px;background:var(--gold);color:#102c60;font-weight:800;cursor:pointer}
+.sheet{width:8.5in;min-height:11in;margin:22px auto;background:#fff;padding:.68in .72in;box-shadow:0 4px 24px #15294a22;position:relative;page-break-after:always}
+.cover{padding:0;overflow:hidden;color:#fff;background:#102c60;display:flex;flex-direction:column}
+.cover-top{padding:.62in .72in .25in}
+.brand{font-size:25pt;font-weight:900;letter-spacing:.5px}.brand-mark{display:inline-grid;place-items:center;width:38px;height:38px;background:var(--gold);color:#102c60;border-radius:9px;margin-right:9px}
+.kicker{margin-top:.55in;color:var(--gold);font-size:10pt;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.cover h1{font-size:31pt;line-height:1.05;margin:12px 0 8px;text-transform:uppercase}
+.cover h2{font-size:17pt;color:#dce8ff;margin:0;font-weight:600}
+.cover-art{margin:auto .55in .28in;height:3.1in;border-radius:18px;background:linear-gradient(135deg,#245fc0,#173B83 65%,#0b2048);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.cover-art strong{font-size:25pt;line-height:1.2;color:#fff;max-width:5.6in}
+.cover-band{background:var(--gold);color:#102c60;padding:17px .72in;font-weight:800;font-size:13pt}
+.cover-meta{padding:.28in .72in .48in;display:grid;grid-template-columns:1fr 1fr;gap:14px;color:#fff}
+.line{border-bottom:1px solid currentColor;min-height:27px}
+.cover-foot{margin-top:auto;padding:0 .72in .3in;color:#dce8ff;font-size:9pt}
+.running{display:flex;justify-content:space-between;border-bottom:2px solid var(--navy);padding-bottom:8px;margin-bottom:22px;color:var(--navy);font-weight:800;font-size:9pt;letter-spacing:.5px}
+h1,h2,h3{color:var(--navy)}h1{font-size:23pt;line-height:1.15;margin:0 0 14px}h2{font-size:16pt;margin:22px 0 9px}h3{font-size:12pt;margin:16px 0 6px}
+p{margin:7px 0}.muted{color:var(--muted)}.data{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:20px 0}.data div{border-bottom:1px solid #555;padding:5px 0 8px}
+.callout{border-left:4px solid var(--blue);background:#f2f5fa;padding:12px 15px;margin:16px 0}
+.question{margin:19px 0 22px;break-inside:avoid}.qhead{display:flex;justify-content:space-between;gap:12px;color:var(--navy);font-weight:800}.qtext{font-weight:700;margin:8px 0}.options{display:grid;gap:6px;margin-left:5px}.opt{display:grid;grid-template-columns:23px 1fr;gap:5px}.letter{font-weight:800}
+.answer-grid{width:100%;border-collapse:collapse;margin-top:18px;font-size:10pt}.answer-grid th,.answer-grid td{border:1px solid #777;text-align:center;padding:7px 4px}.answer-grid th{background:#f0f0f0}.bubble{display:inline-block;width:15px;height:15px;border:1.2px solid #222;border-radius:50%;vertical-align:middle;margin:0 4px}
+.key-item{border-bottom:1px solid #bbb;padding:12px 0;break-inside:avoid}.key-answer{font-weight:800;color:#111}.footer{position:absolute;bottom:.35in;left:.72in;right:.72in;border-top:1px solid #bbb;padding-top:6px;display:flex;justify-content:space-between;color:#666;font-size:8.5pt}
+.small{font-size:9pt}.center{text-align:center}
+@page{size:letter;margin:0}
+@media print{
+ body{background:#fff;font-size:10.5pt}
+ .toolbar{display:none}
+ .sheet{width:8.5in;height:11in;min-height:11in;margin:0;box-shadow:none;break-after:page;page-break-after:always}
+ .cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .cover-band,.cover-art,.brand-mark{ -webkit-print-color-adjust:exact;print-color-adjust:exact}
+ a{color:inherit;text-decoration:none}
+}
+@media screen and (max-width:700px){.sheet{width:100%;min-height:auto;margin:10px auto;padding:28px}.cover{padding:0}.cover-top,.cover-meta,.cover-foot{padding-left:28px;padding-right:28px}.cover-art{margin:20px 20px 15px;height:180px}.cover h1{font-size:25pt}.footer{position:static;margin-top:30px}}
+</style>
+</head>
+<body>
+<div class="toolbar"><strong>EDUSABER · Plantilla editorial maestra</strong><button onclick="window.print()">Imprimir / Guardar PDF</button></div>
+
+<section class="sheet cover">
+  <div class="cover-top">
+    <div class="brand"><span class="brand-mark">E</span>EDUSABER</div>
+    <div class="kicker">Material de preparación académica</div>
+    <h1>Cuadernillo de preparación<br>Pruebas Saber</h1>
+    <h2>[ÁREA DE EVALUACIÓN]</h2>
+  </div>
+  <div class="cover-art"><strong>[ILUSTRACIÓN O CONCEPTO VISUAL PROPIO DEL ÁREA]</strong></div>
+  <div class="cover-band">GRADO [3.º / 5.º / 9.º / 10.º / 11.º] · CUADERNILLO [N.º]</div>
+  <div class="cover-meta">
+    <div>Estudiante:<div class="line"></div></div>
+    <div>Institución:<div class="line"></div></div>
+    <div>Municipio:<div class="line"></div></div>
+    <div>Fecha:<div class="line"></div></div>
+  </div>
+  <div class="cover-foot">Aprende, practica y avanza. · EDUSABER · [AÑO]</div>
+</section>
+
+<section class="sheet">
+  <div class="running"><span>EDUSABER · [ÁREA]</span><span>GRADO [GRADO]</span></div>
+  <h1>Presentación</h1>
+  <p>Este cuadernillo fue diseñado para fortalecer aprendizajes y desarrollar habilidades necesarias para comprender, interpretar, analizar y resolver situaciones. Lee con atención, justifica tus decisiones y aprovecha la retroalimentación.</p>
+  <div class="callout"><strong>Propósito:</strong> [DESCRIBIR EL PROPÓSITO PEDAGÓGICO DEL CUADERNILLO].</div>
+  <h2>¿Cómo trabajar?</h2>
+  <ol>
+    <li>Lee primero el texto, contexto o situación completa.</li>
+    <li>Identifica qué solicita exactamente la pregunta.</li>
+    <li>Examina las cuatro opciones antes de elegir.</li>
+    <li>Marca una sola respuesta en la hoja correspondiente.</li>
+    <li>Al terminar, revisa el solucionario y analiza tus errores.</li>
+  </ol>
+  <h2>Competencias y aprendizajes</h2>
+  <p><strong>Competencia:</strong> [COMPETENCIA EVALUADA].</p>
+  <p><strong>Aprendizajes / habilidades:</strong> [LISTA DE HABILIDADES].</p>
+  <p><strong>Tiempo sugerido:</strong> [TIEMPO] · <strong>Número de preguntas:</strong> [TOTAL].</p>
+  <div class="footer"><span>EDUSABER · Aprende, practica y avanza.</span><span>Presentación</span></div>
+</section>
+
+<section class="sheet">
+  <div class="running"><span>EDUSABER · [ÁREA]</span><span>GRADO [GRADO]</span></div>
+  <h1>Preguntas</h1>
+  <p class="muted small">Selecciona una sola respuesta por pregunta. Registra tus respuestas en la hoja independiente.</p>
+  <article class="question">
+    <div class="qhead"><span>PREGUNTA 01</span><span>[COMPETENCIA] · [NIVEL]</span></div>
+    <p>[TEXTO, LECTURA, GRÁFICO O SITUACIÓN DE CONTEXTO. INSERTAR AQUÍ EL MATERIAL COMPLETO Y SU FUENTE CUANDO CORRESPONDA.]</p>
+    <p class="qtext">[ENUNCIADO DE LA PREGUNTA]</p>
+    <div class="options">
+      <div class="opt"><span class="letter">A.</span><span>[OPCIÓN A]</span></div>
+      <div class="opt"><span class="letter">B.</span><span>[OPCIÓN B]</span></div>
+      <div class="opt"><span class="letter">C.</span><span>[OPCIÓN C]</span></div>
+      <div class="opt"><span class="letter">D.</span><span>[OPCIÓN D]</span></div>
+    </div>
+  </article>
+  <article class="question">
+    <div class="qhead"><span>PREGUNTA 02</span><span>[COMPETENCIA] · [NIVEL]</span></div>
+    <p>[CONTEXTO O TEXTO, SI SE REQUIERE.]</p>
+    <p class="qtext">[ENUNCIADO DE LA PREGUNTA]</p>
+    <div class="options">
+      <div class="opt"><span class="letter">A.</span><span>[OPCIÓN A]</span></div>
+      <div class="opt"><span class="letter">B.</span><span>[OPCIÓN B]</span></div>
+      <div class="opt"><span class="letter">C.</span><span>[OPCIÓN C]</span></div>
+      <div class="opt"><span class="letter">D.</span><span>[OPCIÓN D]</span></div>
+    </div>
+  </article>
+  <div class="footer"><span>EDUSABER · [ÁREA] · GRADO [GRADO]</span><span>Preguntas · [PÁGINA]</span></div>
+</section>
+
+<section class="sheet">
+  <div class="running"><span>EDUSABER · HOJA DE RESPUESTAS</span><span>GRADO [GRADO]</span></div>
+  <h1>Hoja de respuestas</h1>
+  <p class="muted">Marca una sola opción por pregunta. Rellena claramente el círculo correspondiente. No marques más de una opción.</p>
+  <div class="data">
+    <div>Nombre del estudiante: __________________________</div>
+    <div>Grupo: __________________</div>
+    <div>Institución: _____________________________________</div>
+    <div>Fecha: __________________</div>
+  </div>
+  <table class="answer-grid">
+    <thead><tr><th>N.º</th><th>A</th><th>B</th><th>C</th><th>D</th><th>N.º</th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>16</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>2</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>17</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>3</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>18</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>4</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>19</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>5</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>20</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>6</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>21</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>7</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>22</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>8</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>23</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>9</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>24</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>10</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>25</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>11</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>26</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>12</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>27</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>13</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>28</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>14</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>29</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+      <tr><td>15</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td>30</td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td><td><span class="bubble"></span></td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>Revisa antes de entregar:</strong> verifica que cada respuesta esté marcada en el número correspondiente y que no haya dos opciones seleccionadas en una misma pregunta.</div>
+  <p class="small muted">Esta hoja es un formato de práctica para lectura manual; no está diseñada para lectura óptica automatizada.</p>
+  <div class="footer"><span>EDUSABER · Aprende, practica y avanza.</span><span>Hoja de respuestas</span></div>
+</section>
+
+<section class="sheet">
+  <div class="running"><span>EDUSABER · SOLUCIONARIO DOCENTE</span><span>GRADO [GRADO]</span></div>
+  <h1>Solucionario y retroalimentación</h1>
+  <p class="muted">Usar después de que el estudiante haya terminado el cuadernillo.</p>
+  <article class="key-item">
+    <h3>Pregunta 01 · Respuesta correcta: [LETRA]</h3>
+    <p><strong>Explicación:</strong> [JUSTIFICACIÓN DE LA RESPUESTA CORRECTA CON BASE EN EL TEXTO, LOS DATOS O EL PROCEDIMIENTO.]</p>
+    <p><strong>Análisis de distractores:</strong></p>
+    <p>A. [POR QUÉ ES INCORRECTA O QUÉ ERROR REPRESENTA.]</p>
+    <p>B. [POR QUÉ ES INCORRECTA O QUÉ ERROR REPRESENTA.]</p>
+    <p>C. [POR QUÉ ES INCORRECTA O QUÉ ERROR REPRESENTA.]</p>
+    <p>D. [POR QUÉ ES INCORRECTA O QUÉ ERROR REPRESENTA.]</p>
+    <p><strong>Aprendizaje que se evalúa:</strong> [HABILIDAD O EVIDENCIA].</p>
+  </article>
+  <article class="key-item">
+    <h3>Pregunta 02 · Respuesta correcta: [LETRA]</h3>
+    <p><strong>Explicación:</strong> [JUSTIFICACIÓN].</p>
+    <p><strong>Análisis de distractores:</strong> [EXPLICACIÓN DE LAS OPCIONES INCORRECTAS].</p>
+    <p><strong>Aprendizaje que se evalúa:</strong> [HABILIDAD O EVIDENCIA].</p>
+  </article>
+  <h2>Orientación para el refuerzo</h2>
+  <p>[RECOMENDACIÓN DE ACTIVIDAD O CONTENIDO PARA FORTALECER LOS APRENDIZAJES QUE PRESENTARON DIFICULTAD.]</p>
+  <div class="footer"><span>EDUSABER · Material de orientación docente</span><span>Solucionario</span></div>
+</section>
+</body>
+</html>
