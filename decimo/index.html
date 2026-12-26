@@ -43,56 +43,776 @@ const extraQuestions = {
   {q:"¿Cuál evidencia permitiría evaluar mejor si la recuperación del parque se mantiene en el tiempo?",opts:["El número de fotografías tomadas el día de la inauguración.","La cantidad de personas que asistieron a la primera jornada.","El cumplimiento de acuerdos de cuidado y el estado del parque meses después.","El costo total de la ceremonia de apertura del parque."],a:2,why:["Las fotografías iniciales no muestran si el parque se conserva.","La asistencia inicial no permite conocer el mantenimiento posterior.","Correcta: combina seguimiento de los compromisos y observación de resultados a lo largo del tiempo.","El costo de la ceremonia no aporta evidencia sobre el mantenimiento ni sobre el estado posterior del parque."]},
   ...JSON.parse("[{\"q\":\"La escuela anunció: «Desde marzo, el comedor ofrecerá desayunos a los estudiantes que llegan antes de las siete». ¿Cuál es el propósito principal del anuncio?\",\"opts\":[\"Informar sobre un nuevo servicio para estudiantes que llegan temprano.\",\"Explicar cómo se preparan los alimentos.\",\"Invitar a cerrar el comedor.\",\"Promover la compra de alimentos preparados fuera de la institución.\"],\"a\":0,\"why\":[\"Correcta: «Informar sobre un nuevo servicio para estudiantes que llegan temprano.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Explicar cómo se preparan los alimentos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Informar sobre un nuevo servicio para estudiantes que llegan temprano.», que sí responde a la pregunta.\",\"«Invitar a cerrar el comedor.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Informar sobre un nuevo servicio para estudiantes que llegan temprano.», que sí responde a la pregunta.\",\"La opción confunde el anuncio de un servicio escolar con una campaña comercial.\"]},{\"q\":\"La escuela anunció: «Desde marzo, el comedor ofrecerá desayunos a los estudiantes que llegan antes de las siete». ¿A qué grupo se dirige especialmente la medida?\",\"opts\":[\"A quienes salen de la escuela al mediodía.\",\"A quienes llegan antes de las siete.\",\"A los proveedores del comedor.\",\"A los estudiantes que llegan después de iniciar las clases.\"],\"a\":1,\"why\":[\"«A quienes salen de la escuela al mediodía.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «A quienes llegan antes de las siete.», que sí responde a la pregunta.\",\"Correcta: «A quienes llegan antes de las siete.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«A los proveedores del comedor.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «A quienes llegan antes de las siete.», que sí responde a la pregunta.\",\"El anuncio delimita el grupo por la hora de llegada, no por llegar tarde.\"]},{\"q\":\"La escuela anunció: «Desde marzo, el comedor ofrecerá desayunos a los estudiantes que llegan antes de las siete». ¿Qué dato permitiría evaluar el alcance del servicio?\",\"opts\":[\"El color de las mesas.\",\"La marca de los utensilios.\",\"El número de estudiantes que utilizan el desayuno.\",\"La cantidad de alimentos que se desperdicia en otros colegios.\"],\"a\":2,\"why\":[\"«El color de las mesas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El número de estudiantes que utilizan el desayuno.», que sí responde a la pregunta.\",\"«La marca de los utensilios.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El número de estudiantes que utilizan el desayuno.», que sí responde a la pregunta.\",\"Correcta: «El número de estudiantes que utilizan el desayuno.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"Ese dato no permite establecer cuántos estudiantes reciben el servicio anunciado.\"]},{\"q\":\"Un informe dice: «La quebrada recibió residuos durante años. Tras la jornada de limpieza, se instalaron puntos de recolección y se organizaron turnos comunitarios». ¿Qué idea resume mejor el fragmento?\",\"opts\":[\"La recuperación requiere limpieza y acciones permanentes.\",\"La limpieza se realiza una sola vez y no necesita seguimiento.\",\"Los residuos no afectan las quebradas.\",\"La instalación de avisos que prohíban acercarse a la quebrada.\"],\"a\":0,\"why\":[\"Correcta: «La recuperación requiere limpieza y acciones permanentes.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«La limpieza se realiza una sola vez y no necesita seguimiento.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La recuperación requiere limpieza y acciones permanentes.», que sí responde a la pregunta.\",\"«Los residuos no afectan las quebradas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La recuperación requiere limpieza y acciones permanentes.», que sí responde a la pregunta.\",\"El fragmento presenta acciones de manejo comunitario de residuos, no restricciones de acceso.\"]},{\"q\":\"Un informe dice: «La quebrada recibió residuos durante años. Tras la jornada de limpieza, se instalaron puntos de recolección y se organizaron turnos comunitarios». ¿Qué función cumplen los puntos de recolección y los turnos?\",\"opts\":[\"Reemplazar el agua de la quebrada.\",\"Ayudar a prevenir que se repita la contaminación.\",\"Aumentar la cantidad de residuos.\",\"Sustituir los turnos comunitarios por una limpieza anual.\"],\"a\":1,\"why\":[\"«Reemplazar el agua de la quebrada.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Ayudar a prevenir que se repita la contaminación.», que sí responde a la pregunta.\",\"Correcta: «Ayudar a prevenir que se repita la contaminación.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Aumentar la cantidad de residuos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Ayudar a prevenir que se repita la contaminación.», que sí responde a la pregunta.\",\"Los turnos buscan continuidad; una jornada anual no cumple esa función permanente.\"]},{\"q\":\"Un informe dice: «La quebrada recibió residuos durante años. Tras la jornada de limpieza, se instalaron puntos de recolección y se organizaron turnos comunitarios». ¿Qué evidencia mostraría mejor un resultado sostenible?\",\"opts\":[\"Una fotografía del día de la jornada.\",\"La lista de asistentes a la primera reunión.\",\"Registros periódicos de residuos y cumplimiento de los turnos.\",\"El costo de los implementos utilizados el día de la limpieza.\"],\"a\":2,\"why\":[\"«Una fotografía del día de la jornada.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Registros periódicos de residuos y cumplimiento de los turnos.», que sí responde a la pregunta.\",\"«La lista de asistentes a la primera reunión.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Registros periódicos de residuos y cumplimiento de los turnos.», que sí responde a la pregunta.\",\"Correcta: «Registros periódicos de residuos y cumplimiento de los turnos.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El costo de los implementos no demuestra si disminuyó la contaminación con el paso del tiempo.\"]},{\"q\":\"En una columna se afirma: «El transporte público debe mejorar, pues reduce la dependencia del automóvil y facilita los desplazamientos de quienes no conducen». ¿Cuál es la tesis del autor?\",\"opts\":[\"El automóvil debe ser el único medio de transporte.\",\"Es necesario mejorar el transporte público.\",\"Nadie debería desplazarse por la ciudad.\",\"El transporte particular debe recibir más espacio en las vías.\"],\"a\":1,\"why\":[\"«El automóvil debe ser el único medio de transporte.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Es necesario mejorar el transporte público.», que sí responde a la pregunta.\",\"Correcta: «Es necesario mejorar el transporte público.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Nadie debería desplazarse por la ciudad.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Es necesario mejorar el transporte público.», que sí responde a la pregunta.\",\"Esta afirmación contradice la tesis de mejorar el transporte público.\"]},{\"q\":\"En una columna se afirma: «El transporte público debe mejorar, pues reduce la dependencia del automóvil y facilita los desplazamientos de quienes no conducen». ¿Qué razones respaldan la tesis?\",\"opts\":[\"Reduce la dependencia del automóvil y facilita los desplazamientos.\",\"Aumenta el número de vehículos particulares.\",\"Elimina la necesidad de planear rutas.\",\"La reducción de rutas y de personas usuarias.\"],\"a\":0,\"why\":[\"Correcta: «Reduce la dependencia del automóvil y facilita los desplazamientos.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Aumenta el número de vehículos particulares.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Reduce la dependencia del automóvil y facilita los desplazamientos.», que sí responde a la pregunta.\",\"«Elimina la necesidad de planear rutas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Reduce la dependencia del automóvil y facilita los desplazamientos.», que sí responde a la pregunta.\",\"La opción no respalda la tesis: debilitaría la cobertura y el acceso al servicio.\"]},{\"q\":\"En una columna se afirma: «El transporte público debe mejorar, pues reduce la dependencia del automóvil y facilita los desplazamientos de quienes no conducen». ¿Qué dato fortalecería el argumento?\",\"opts\":[\"El nombre del autor de la columna.\",\"El diseño de los buses.\",\"Datos de uso, cobertura y tiempos de viaje del transporte público.\",\"La opinión de una persona que nunca utiliza buses.\"],\"a\":2,\"why\":[\"«El nombre del autor de la columna.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Datos de uso, cobertura y tiempos de viaje del transporte público.», que sí responde a la pregunta.\",\"«El diseño de los buses.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Datos de uso, cobertura y tiempos de viaje del transporte público.», que sí responde a la pregunta.\",\"Correcta: «Datos de uso, cobertura y tiempos de viaje del transporte público.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"Una opinión aislada no aporta evidencia verificable sobre uso, cobertura o tiempos.\"]},{\"q\":\"Un relato describe: «La casa permanecía en silencio. Al escuchar la llave en la puerta, el perro corrió hacia la entrada y comenzó a mover la cola». ¿Qué sucede al final del fragmento?\",\"opts\":[\"El perro sale de la casa.\",\"El perro reacciona cuando alguien llega.\",\"La casa queda vacía.\",\"El perro se esconde al reconocer el sonido de la llave.\"],\"a\":1,\"why\":[\"«El perro sale de la casa.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El perro reacciona cuando alguien llega.», que sí responde a la pregunta.\",\"Correcta: «El perro reacciona cuando alguien llega.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«La casa queda vacía.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El perro reacciona cuando alguien llega.», que sí responde a la pregunta.\",\"La reacción descrita es de acercamiento y movimiento de cola, no de esconderse.\"]},{\"q\":\"Un relato describe: «La casa permanecía en silencio. Al escuchar la llave en la puerta, el perro corrió hacia la entrada y comenzó a mover la cola». ¿Qué puede inferirse sobre la llegada?\",\"opts\":[\"Es una visita que probablemente el perro reconoce o espera.\",\"Es un ruido producido por la lluvia.\",\"El perro no escucha la puerta.\",\"La persona que llega probablemente es conocida por el perro.\"],\"a\":0,\"why\":[\"Correcta: «Es una visita que probablemente el perro reconoce o espera.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Es un ruido producido por la lluvia.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Es una visita que probablemente el perro reconoce o espera.», que sí responde a la pregunta.\",\"«El perro no escucha la puerta.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Es una visita que probablemente el perro reconoce o espera.», que sí responde a la pregunta.\",\"La inferencia se apoya en la reacción del perro, aunque el fragmento no permite identificar a la persona.\"]},{\"q\":\"Un relato describe: «La casa permanecía en silencio. Al escuchar la llave en la puerta, el perro corrió hacia la entrada y comenzó a mover la cola». ¿Qué detalle sustenta la inferencia?\",\"opts\":[\"La casa permanece en silencio.\",\"La puerta tiene una llave.\",\"El perro corre hacia la entrada y mueve la cola.\",\"El perro permanece acostado lejos de la entrada.\"],\"a\":2,\"why\":[\"«La casa permanece en silencio.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El perro corre hacia la entrada y mueve la cola.», que sí responde a la pregunta.\",\"«La puerta tiene una llave.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El perro corre hacia la entrada y mueve la cola.», que sí responde a la pregunta.\",\"Correcta: «El perro corre hacia la entrada y mueve la cola.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El detalle contradice la acción explícita del fragmento: corre hacia la entrada.\"]},{\"q\":\"Un aviso indica: «Para reducir el desperdicio, solicita solo los materiales que vas a utilizar. Puedes pedir más si los necesitas». ¿Qué busca promover el aviso?\",\"opts\":[\"El uso responsable de los materiales.\",\"La prohibición de utilizar materiales.\",\"La entrega de materiales sin control.\",\"Solicitar desde el comienzo todos los materiales disponibles, aunque no se utilicen.\"],\"a\":0,\"why\":[\"Correcta: «El uso responsable de los materiales.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«La prohibición de utilizar materiales.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El uso responsable de los materiales.», que sí responde a la pregunta.\",\"«La entrega de materiales sin control.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «El uso responsable de los materiales.», que sí responde a la pregunta.\",\"Confunde el uso responsable con la acumulación de materiales; el aviso propone pedir solo lo necesario.\"]},{\"q\":\"Un aviso indica: «Para reducir el desperdicio, solicita solo los materiales que vas a utilizar. Puedes pedir más si los necesitas». ¿Qué idea comunica la segunda oración?\",\"opts\":[\"Que no se permite solicitar materiales adicionales.\",\"Que es posible ajustar la cantidad según la necesidad.\",\"Que todos deben recibir la misma cantidad.\",\"Que la solicitud inicial debe mantenerse sin cambios durante toda la actividad.\"],\"a\":1,\"why\":[\"«Que no se permite solicitar materiales adicionales.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Que es posible ajustar la cantidad según la necesidad.», que sí responde a la pregunta.\",\"Correcta: «Que es posible ajustar la cantidad según la necesidad.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Que todos deben recibir la misma cantidad.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Que es posible ajustar la cantidad según la necesidad.», que sí responde a la pregunta.\",\"El aviso permite pedir una cantidad adicional cuando surge una necesidad; no exige mantener fija la solicitud inicial.\"]},{\"q\":\"Un aviso indica: «Para reducir el desperdicio, solicita solo los materiales que vas a utilizar. Puedes pedir más si los necesitas». ¿Qué comportamiento contradice el aviso?\",\"opts\":[\"Solicitar una cantidad inicial moderada.\",\"Pedir más cuando se necesita.\",\"Llevar materiales en exceso que probablemente no se usarán.\",\"Devolver los materiales sobrantes únicamente al finalizar el periodo escolar.\"],\"a\":2,\"why\":[\"«Solicitar una cantidad inicial moderada.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Llevar materiales en exceso que probablemente no se usarán.», que sí responde a la pregunta.\",\"«Pedir más cuando se necesita.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Llevar materiales en exceso que probablemente no se usarán.», que sí responde a la pregunta.\",\"Correcta: «Llevar materiales en exceso que probablemente no se usarán.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El aviso busca evitar que se soliciten materiales que probablemente no se usarán; aplazar su devolución no resuelve ese desperdicio.\"]},{\"q\":\"Una noticia señala: «El municipio abrió un nuevo sendero ecológico. La administración espera que las visitas se realicen sin alterar la vegetación ni dejar residuos». ¿Cuál es el tema central?\",\"opts\":[\"La construcción de una carretera comercial.\",\"La apertura de un sendero y las condiciones para visitarlo responsablemente.\",\"La eliminación de todas las zonas verdes.\",\"La promoción de actividades comerciales en los alrededores del sendero.\"],\"a\":1,\"why\":[\"«La construcción de una carretera comercial.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La apertura de un sendero y las condiciones para visitarlo responsablemente.», que sí responde a la pregunta.\",\"Correcta: «La apertura de un sendero y las condiciones para visitarlo responsablemente.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«La eliminación de todas las zonas verdes.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La apertura de un sendero y las condiciones para visitarlo responsablemente.», que sí responde a la pregunta.\",\"La noticia informa sobre la apertura de un espacio ecológico y las condiciones para protegerlo, no sobre actividades comerciales.\"]},{\"q\":\"Una noticia señala: «El municipio abrió un nuevo sendero ecológico. La administración espera que las visitas se realicen sin alterar la vegetación ni dejar residuos». ¿Qué significa visitar el lugar responsablemente?\",\"opts\":[\"Disfrutarlo sin deteriorar el entorno.\",\"Arrancar plantas para llevarlas a casa.\",\"Dejar residuos para que otros los recojan.\",\"Recorrer cualquier zona del lugar siempre que la visita sea breve.\"],\"a\":0,\"why\":[\"Correcta: «Disfrutarlo sin deteriorar el entorno.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Arrancar plantas para llevarlas a casa.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Disfrutarlo sin deteriorar el entorno.», que sí responde a la pregunta.\",\"«Dejar residuos para que otros los recojan.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Disfrutarlo sin deteriorar el entorno.», que sí responde a la pregunta.\",\"La duración de la visita no justifica alterar la vegetación; la responsabilidad consiste en evitar el deterioro del entorno.\"]},{\"q\":\"Una noticia señala: «El municipio abrió un nuevo sendero ecológico. La administración espera que las visitas se realicen sin alterar la vegetación ni dejar residuos». ¿Qué recomendación se deriva del texto?\",\"opts\":[\"Caminar fuera de los senderos para explorar.\",\"Recolectar plantas como recuerdo.\",\"Permanecer en el sendero y llevarse los residuos.\",\"Dejar los residuos en un punto del recorrido para recogerlos en otra visita.\"],\"a\":2,\"why\":[\"«Caminar fuera de los senderos para explorar.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Permanecer en el sendero y llevarse los residuos.», que sí responde a la pregunta.\",\"«Recolectar plantas como recuerdo.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Permanecer en el sendero y llevarse los residuos.», que sí responde a la pregunta.\",\"Correcta: «Permanecer en el sendero y llevarse los residuos.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El texto pide no dejar residuos; almacenarlos en el sendero también afecta el entorno.\"]},{\"q\":\"Un texto argumenta: «Las tareas escolares deben tener un propósito claro. Una actividad extensa no garantiza por sí misma un aprendizaje profundo». ¿Qué postura defiende el autor?\",\"opts\":[\"Todas las tareas deben eliminarse.\",\"La cantidad de tareas es más importante que su propósito.\",\"Las tareas deben responder a objetivos de aprendizaje.\",\"Las tareas deben ser iguales para todos, sin importar el objetivo de aprendizaje.\"],\"a\":2,\"why\":[\"«Todas las tareas deben eliminarse.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Las tareas deben responder a objetivos de aprendizaje.», que sí responde a la pregunta.\",\"«La cantidad de tareas es más importante que su propósito.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Las tareas deben responder a objetivos de aprendizaje.», que sí responde a la pregunta.\",\"Correcta: «Las tareas deben responder a objetivos de aprendizaje.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El fragmento destaca la claridad del propósito, no la uniformidad de las actividades.\"]},{\"q\":\"Un texto argumenta: «Las tareas escolares deben tener un propósito claro. Una actividad extensa no garantiza por sí misma un aprendizaje profundo». ¿Qué relación expresa la segunda oración?\",\"opts\":[\"Cuestiona la idea de que la extensión garantiza aprender más.\",\"Confirma que toda tarea larga es eficaz.\",\"Presenta un ejemplo de tarea.\",\"Añade una condición: solo las actividades realizadas en grupo producen aprendizaje profundo.\"],\"a\":0,\"why\":[\"Correcta: «Cuestiona la idea de que la extensión garantiza aprender más.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Confirma que toda tarea larga es eficaz.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Cuestiona la idea de que la extensión garantiza aprender más.», que sí responde a la pregunta.\",\"«Presenta un ejemplo de tarea.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Cuestiona la idea de que la extensión garantiza aprender más.», que sí responde a la pregunta.\",\"El texto cuestiona que la extensión garantice el aprendizaje, pero no establece que el trabajo grupal sea la única vía para aprender.\"]},{\"q\":\"Un texto argumenta: «Las tareas escolares deben tener un propósito claro. Una actividad extensa no garantiza por sí misma un aprendizaje profundo». ¿Qué evidencia apoyaría mejor la postura?\",\"opts\":[\"Una lista de tareas largas.\",\"Una comparación entre actividades con objetivos claros y sus resultados de aprendizaje.\",\"La opinión de alguien que no ha realizado tareas.\",\"El número de páginas que deben completar los estudiantes en cada actividad.\"],\"a\":1,\"why\":[\"«Una lista de tareas largas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una comparación entre actividades con objetivos claros y sus resultados de aprendizaje.», que sí responde a la pregunta.\",\"Correcta: «Una comparación entre actividades con objetivos claros y sus resultados de aprendizaje.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«La opinión de alguien que no ha realizado tareas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una comparación entre actividades con objetivos claros y sus resultados de aprendizaje.», que sí responde a la pregunta.\",\"La cantidad de páginas no permite comprobar si las tareas con objetivos claros producen mejores aprendizajes.\"]},{\"q\":\"En un poema se lee: «La lluvia escribe caminos de plata sobre el techo». ¿Qué recurso literario predomina?\",\"opts\":[\"Una instrucción directa.\",\"Una comparación estadística.\",\"Una metáfora que transforma la lluvia en escritura.\",\"Una hipérbole que exagera la cantidad de lluvia que cae sobre el techo.\"],\"a\":2,\"why\":[\"«Una instrucción directa.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una metáfora que transforma la lluvia en escritura.», que sí responde a la pregunta.\",\"«Una comparación estadística.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una metáfora que transforma la lluvia en escritura.», que sí responde a la pregunta.\",\"Correcta: «Una metáfora que transforma la lluvia en escritura.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"La expresión crea una imagen poética; no exagera una cantidad de lluvia ni presenta una medida.\"]},{\"q\":\"En un poema se lee: «La lluvia escribe caminos de plata sobre el techo». ¿Qué imagen construye la expresión «caminos de plata»?\",\"opts\":[\"Los recorridos brillantes que parecen formar las gotas de lluvia.\",\"Carreteras hechas literalmente de metal.\",\"Un mapa de una ciudad.\",\"Los caminos iluminados por lámparas instaladas sobre el techo.\"],\"a\":0,\"why\":[\"Correcta: «Los recorridos brillantes que parecen formar las gotas de lluvia.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Carreteras hechas literalmente de metal.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Los recorridos brillantes que parecen formar las gotas de lluvia.», que sí responde a la pregunta.\",\"«Un mapa de una ciudad.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Los recorridos brillantes que parecen formar las gotas de lluvia.», que sí responde a la pregunta.\",\"El poema alude al brillo y al recorrido de las gotas de lluvia, no a lámparas ni a una instalación.\"]},{\"q\":\"En un poema se lee: «La lluvia escribe caminos de plata sobre el techo». ¿Cuál es el efecto principal de esa expresión?\",\"opts\":[\"Dar una medida exacta de la lluvia.\",\"Crear una imagen visual y poética del agua sobre el techo.\",\"Explicar el ciclo del agua científicamente.\",\"Indicar el material con el que está construido el techo.\"],\"a\":1,\"why\":[\"«Dar una medida exacta de la lluvia.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Crear una imagen visual y poética del agua sobre el techo.», que sí responde a la pregunta.\",\"Correcta: «Crear una imagen visual y poética del agua sobre el techo.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Explicar el ciclo del agua científicamente.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Crear una imagen visual y poética del agua sobre el techo.», que sí responde a la pregunta.\",\"La expresión no informa sobre un material de construcción; su función es crear una imagen poética del agua.\"]},{\"q\":\"Una encuesta consultó a 18 estudiantes de un mismo salón sobre sus hábitos de lectura. El informe concluyó que «todos los jóvenes prefieren leer en pantalla». ¿Cuál es la principal debilidad de la conclusión?\",\"opts\":[\"La encuesta incluye preguntas.\",\"La conclusión generaliza a todos los jóvenes a partir de un grupo pequeño y limitado.\",\"Los estudiantes pertenecen a un salón.\",\"La encuesta fue aplicada mediante preguntas escritas y no mediante entrevistas.\"],\"a\":1,\"why\":[\"«La encuesta incluye preguntas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La conclusión generaliza a todos los jóvenes a partir de un grupo pequeño y limitado.», que sí responde a la pregunta.\",\"Correcta: «La conclusión generaliza a todos los jóvenes a partir de un grupo pequeño y limitado.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Los estudiantes pertenecen a un salón.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La conclusión generaliza a todos los jóvenes a partir de un grupo pequeño y limitado.», que sí responde a la pregunta.\",\"El medio usado para preguntar no es la debilidad central; el problema es extender el resultado de un salón a todos los jóvenes.\"]},{\"q\":\"Una encuesta consultó a 18 estudiantes de un mismo salón sobre sus hábitos de lectura. El informe concluyó que «todos los jóvenes prefieren leer en pantalla». ¿Qué afirmación sería más cuidadosa?\",\"opts\":[\"En el grupo encuestado, la mayoría manifestó preferir la lectura en pantalla.\",\"Todos los jóvenes del país prefieren leer en pantalla.\",\"Ningún estudiante prefiere los libros impresos.\",\"La mayoría de los jóvenes del país prefiere leer exclusivamente en libros impresos.\"],\"a\":0,\"why\":[\"Correcta: «En el grupo encuestado, la mayoría manifestó preferir la lectura en pantalla.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Todos los jóvenes del país prefieren leer en pantalla.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «En el grupo encuestado, la mayoría manifestó preferir la lectura en pantalla.», que sí responde a la pregunta.\",\"«Ningún estudiante prefiere los libros impresos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «En el grupo encuestado, la mayoría manifestó preferir la lectura en pantalla.», que sí responde a la pregunta.\",\"El estudio no consultó a jóvenes de todo el país ni permite afirmar una preferencia nacional.\"]},{\"q\":\"Una encuesta consultó a 18 estudiantes de un mismo salón sobre sus hábitos de lectura. El informe concluyó que «todos los jóvenes prefieren leer en pantalla». ¿Cómo podría mejorarse el estudio?\",\"opts\":[\"Encuestar únicamente a los mismos 18 estudiantes varias veces sin cambiar el método.\",\"Eliminar las respuestas diferentes.\",\"Incluir participantes de distintos grupos y contextos con una selección adecuada.\",\"Aplicar la encuesta a los mismos estudiantes hasta obtener respuestas iguales.\"],\"a\":2,\"why\":[\"«Encuestar únicamente a los mismos 18 estudiantes varias veces sin cambiar el método.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Incluir participantes de distintos grupos y contextos con una selección adecuada.», que sí responde a la pregunta.\",\"«Eliminar las respuestas diferentes.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Incluir participantes de distintos grupos y contextos con una selección adecuada.», que sí responde a la pregunta.\",\"Correcta: «Incluir participantes de distintos grupos y contextos con una selección adecuada.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"Repetir la consulta al mismo grupo no amplía la representatividad ni corrige el sesgo de selección.\"]},{\"q\":\"Un instructivo propone: «Separa papel, plástico y residuos orgánicos. Deposítalos en recipientes señalizados. Revisa que no queden residuos en el área». ¿Qué tipo de texto es?\",\"opts\":[\"Una narración de ficción.\",\"Un texto instructivo que organiza acciones.\",\"Una columna de opinión.\",\"Un relato que cuenta cómo una persona aprendió a reciclar durante su infancia.\"],\"a\":1,\"why\":[\"«Una narración de ficción.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Un texto instructivo que organiza acciones.», que sí responde a la pregunta.\",\"Correcta: «Un texto instructivo que organiza acciones.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Una columna de opinión.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Un texto instructivo que organiza acciones.», que sí responde a la pregunta.\",\"El fragmento no relata acontecimientos; presenta pasos y órdenes para realizar una tarea.\"]},{\"q\":\"Un instructivo propone: «Separa papel, plástico y residuos orgánicos. Deposítalos en recipientes señalizados. Revisa que no queden residuos en el área». ¿Qué función cumplen los verbos «separa», «deposítalos» y «revisa»?\",\"opts\":[\"Dar indicaciones al lector.\",\"Describir emociones.\",\"Presentar hechos pasados.\",\"Indicar que las acciones ocurrieron antes de escribir el instructivo.\"],\"a\":0,\"why\":[\"Correcta: «Dar indicaciones al lector.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Describir emociones.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Dar indicaciones al lector.», que sí responde a la pregunta.\",\"«Presentar hechos pasados.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Dar indicaciones al lector.», que sí responde a la pregunta.\",\"Los verbos están formulados como órdenes o instrucciones, no como acciones pasadas.\"]},{\"q\":\"Un instructivo propone: «Separa papel, plástico y residuos orgánicos. Deposítalos en recipientes señalizados. Revisa que no queden residuos en el área». ¿Qué paso podría añadirse para completar el proceso?\",\"opts\":[\"Mezclar todos los residuos.\",\"Retirar las señales de los recipientes.\",\"Verificar que cada residuo quedó en el recipiente correspondiente.\",\"Registrar cuántas personas visitaron el área antes de iniciar la separación.\"],\"a\":2,\"why\":[\"«Mezclar todos los residuos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Verificar que cada residuo quedó en el recipiente correspondiente.», que sí responde a la pregunta.\",\"«Retirar las señales de los recipientes.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Verificar que cada residuo quedó en el recipiente correspondiente.», que sí responde a la pregunta.\",\"Correcta: «Verificar que cada residuo quedó en el recipiente correspondiente.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"Ese dato no completa el procedimiento de clasificación; es necesario comprobar que los residuos se depositaron correctamente.\"]},{\"q\":\"Una reseña dice: «La novela presenta personajes interesantes y un lenguaje sencillo; sin embargo, el desenlace resulta apresurado y deja conflictos sin resolver». ¿Qué valoración presenta la reseña?\",\"opts\":[\"Solo una opinión negativa.\",\"Una valoración equilibrada con aspectos positivos y una crítica.\",\"Una descripción sin opinión.\",\"Una valoración que destaca únicamente los defectos de la obra.\"],\"a\":1,\"why\":[\"«Solo una opinión negativa.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una valoración equilibrada con aspectos positivos y una crítica.», que sí responde a la pregunta.\",\"Correcta: «Una valoración equilibrada con aspectos positivos y una crítica.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Una descripción sin opinión.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una valoración equilibrada con aspectos positivos y una crítica.», que sí responde a la pregunta.\",\"La reseña reconoce cualidades de la novela y también señala una limitación de su desenlace.\"]},{\"q\":\"Una reseña dice: «La novela presenta personajes interesantes y un lenguaje sencillo; sin embargo, el desenlace resulta apresurado y deja conflictos sin resolver». ¿Qué función cumple «sin embargo»?\",\"opts\":[\"Introduce un contraste entre la valoración positiva y la crítica.\",\"Añade una causa.\",\"Indica una secuencia temporal.\",\"Presenta una explicación del motivo por el cual se escribió la novela.\"],\"a\":0,\"why\":[\"Correcta: «Introduce un contraste entre la valoración positiva y la crítica.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Añade una causa.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Introduce un contraste entre la valoración positiva y la crítica.», que sí responde a la pregunta.\",\"«Indica una secuencia temporal.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Introduce un contraste entre la valoración positiva y la crítica.», que sí responde a la pregunta.\",\"«Sin embargo» no introduce una causa; contrapone los aspectos positivos con la crítica al desenlace.\"]},{\"q\":\"Una reseña dice: «La novela presenta personajes interesantes y un lenguaje sencillo; sin embargo, el desenlace resulta apresurado y deja conflictos sin resolver». ¿Qué información adicional fortalecería la reseña?\",\"opts\":[\"El precio de un libro distinto.\",\"El color de la portada únicamente.\",\"Ejemplos concretos de escenas o conflictos que quedan sin resolver.\",\"Una lista de los premios obtenidos por el autor, sin comentar la obra.\"],\"a\":2,\"why\":[\"«El precio de un libro distinto.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Ejemplos concretos de escenas o conflictos que quedan sin resolver.», que sí responde a la pregunta.\",\"«El color de la portada únicamente.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Ejemplos concretos de escenas o conflictos que quedan sin resolver.», que sí responde a la pregunta.\",\"Correcta: «Ejemplos concretos de escenas o conflictos que quedan sin resolver.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"Los premios del autor no muestran por sí mismos por qué el desenlace deja conflictos sin resolver; se requieren ejemplos de la novela.\"]},{\"q\":\"Un comunicado informa: «La jornada deportiva se trasladará al viernes debido a las condiciones climáticas previstas para el jueves». ¿Por qué se modifica la fecha?\",\"opts\":[\"Por las condiciones climáticas previstas.\",\"Por falta de participantes el viernes.\",\"Porque se canceló el evento.\",\"Porque el viernes se pronostican lluvias más intensas que el jueves.\"],\"a\":0,\"why\":[\"Correcta: «Por las condiciones climáticas previstas.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Por falta de participantes el viernes.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Por las condiciones climáticas previstas.», que sí responde a la pregunta.\",\"«Porque se canceló el evento.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Por las condiciones climáticas previstas.», que sí responde a la pregunta.\",\"El comunicado relaciona el cambio con las condiciones previstas para el jueves, no con un pronóstico del viernes.\"]},{\"q\":\"Un comunicado informa: «La jornada deportiva se trasladará al viernes debido a las condiciones climáticas previstas para el jueves». ¿Qué relación expresa «debido a»?\",\"opts\":[\"Una comparación.\",\"Una causa.\",\"Una consecuencia sin explicación.\",\"Indica el resultado que se obtiene después de realizar la jornada.\"],\"a\":1,\"why\":[\"«Una comparación.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una causa.», que sí responde a la pregunta.\",\"Correcta: «Una causa.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Una consecuencia sin explicación.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Una causa.», que sí responde a la pregunta.\",\"La expresión presenta la razón del traslado de fecha, no un resultado posterior al evento.\"]},{\"q\":\"Un comunicado informa: «La jornada deportiva se trasladará al viernes debido a las condiciones climáticas previstas para el jueves». ¿Qué información sería útil añadir al comunicado?\",\"opts\":[\"La historia del deporte escolar.\",\"La opinión de un deportista famoso.\",\"La hora y el lugar de la jornada reprogramada.\",\"El nombre de todos los estudiantes que participarán en las competencias.\"],\"a\":2,\"why\":[\"«La historia del deporte escolar.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La hora y el lugar de la jornada reprogramada.», que sí responde a la pregunta.\",\"«La opinión de un deportista famoso.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La hora y el lugar de la jornada reprogramada.», que sí responde a la pregunta.\",\"Correcta: «La hora y el lugar de la jornada reprogramada.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"Una lista de participantes no aclara los datos prácticos que faltan para asistir a la jornada reprogramada.\"]},{\"q\":\"Un texto compara dos fuentes: una publicación cita estudios y explica su método; otra presenta afirmaciones sin indicar de dónde obtiene sus datos. ¿Cuál fuente ofrece mejores condiciones iniciales de confiabilidad?\",\"opts\":[\"La que cita estudios y explica su método.\",\"La que utiliza frases llamativas.\",\"Ambas necesariamente tienen la misma confiabilidad.\",\"La que publica más contenido, aunque no permita comprobar sus datos.\"],\"a\":0,\"why\":[\"Correcta: «La que cita estudios y explica su método.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«La que utiliza frases llamativas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La que cita estudios y explica su método.», que sí responde a la pregunta.\",\"«Ambas necesariamente tienen la misma confiabilidad.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La que cita estudios y explica su método.», que sí responde a la pregunta.\",\"La cantidad de contenido no demuestra confiabilidad; la posibilidad de revisar fuentes y métodos es más relevante.\"]},{\"q\":\"Un texto compara dos fuentes: una publicación cita estudios y explica su método; otra presenta afirmaciones sin indicar de dónde obtiene sus datos. ¿Qué debe hacer el lector con la segunda publicación?\",\"opts\":[\"Compartirla de inmediato.\",\"Verificar sus afirmaciones y buscar fuentes que las respalden.\",\"Aceptar sus datos porque no cita estudios.\",\"Rechazarla automáticamente sin revisar ninguna de sus afirmaciones.\"],\"a\":1,\"why\":[\"«Compartirla de inmediato.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Verificar sus afirmaciones y buscar fuentes que las respalden.», que sí responde a la pregunta.\",\"Correcta: «Verificar sus afirmaciones y buscar fuentes que las respalden.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Aceptar sus datos porque no cita estudios.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Verificar sus afirmaciones y buscar fuentes que las respalden.», que sí responde a la pregunta.\",\"La ausencia de referencias exige verificación, pero no permite concluir por sí sola que todas las afirmaciones sean falsas.\"]},{\"q\":\"Un texto compara dos fuentes: una publicación cita estudios y explica su método; otra presenta afirmaciones sin indicar de dónde obtiene sus datos. ¿Qué criterio es más importante para evaluar ambas fuentes?\",\"opts\":[\"La cantidad de imágenes decorativas.\",\"El tamaño del título.\",\"La calidad, pertinencia y verificabilidad de la evidencia.\",\"La extensión del texto y el número de párrafos de cada publicación.\"],\"a\":2,\"why\":[\"«La cantidad de imágenes decorativas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La calidad, pertinencia y verificabilidad de la evidencia.», que sí responde a la pregunta.\",\"«El tamaño del título.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La calidad, pertinencia y verificabilidad de la evidencia.», que sí responde a la pregunta.\",\"Correcta: «La calidad, pertinencia y verificabilidad de la evidencia.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"La extensión no permite determinar si la evidencia es pertinente, sólida y verificable.\"]},{\"q\":\"Una comunidad propone instalar luminarias solares. El acta señala que primero se estudiará la cantidad de luz requerida, los costos y el mantenimiento. ¿Qué caracteriza la decisión de la comunidad?\",\"opts\":[\"Se toma sin analizar consecuencias.\",\"Se aplaza indefinidamente.\",\"Se apoya en la evaluación de condiciones antes de ejecutar el proyecto.\",\"Se basa en la aceptación inmediata de la propuesta por todos los habitantes.\"],\"a\":2,\"why\":[\"«Se toma sin analizar consecuencias.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Se apoya en la evaluación de condiciones antes de ejecutar el proyecto.», que sí responde a la pregunta.\",\"«Se aplaza indefinidamente.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Se apoya en la evaluación de condiciones antes de ejecutar el proyecto.», que sí responde a la pregunta.\",\"Correcta: «Se apoya en la evaluación de condiciones antes de ejecutar el proyecto.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El acta indica que antes de ejecutar se estudiarán necesidades, costos y mantenimiento; no describe una aprobación sin análisis.\"]},{\"q\":\"Una comunidad propone instalar luminarias solares. El acta señala que primero se estudiará la cantidad de luz requerida, los costos y el mantenimiento. ¿Por qué es importante estudiar el mantenimiento?\",\"opts\":[\"Porque permite prever cómo se conservará el sistema en funcionamiento.\",\"Porque reemplaza el análisis de costos.\",\"Porque demuestra que la energía solar no sirve.\",\"Porque permite calcular cuántas personas asistirán a la inauguración.\"],\"a\":0,\"why\":[\"Correcta: «Porque permite prever cómo se conservará el sistema en funcionamiento.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Porque reemplaza el análisis de costos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Porque permite prever cómo se conservará el sistema en funcionamiento.», que sí responde a la pregunta.\",\"«Porque demuestra que la energía solar no sirve.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Porque permite prever cómo se conservará el sistema en funcionamiento.», que sí responde a la pregunta.\",\"El mantenimiento se relaciona con la conservación y operación del sistema, no con la asistencia a un acto inaugural.\"]},{\"q\":\"Una comunidad propone instalar luminarias solares. El acta señala que primero se estudiará la cantidad de luz requerida, los costos y el mantenimiento. ¿Qué documento ayudaría a tomar una decisión informada?\",\"opts\":[\"Una lista de opiniones sin datos.\",\"Un estudio técnico y económico que compare alternativas.\",\"Un afiche que solo anuncie la propuesta.\",\"Un anuncio publicitario que presente las luminarias como la única solución posible.\"],\"a\":1,\"why\":[\"«Una lista de opiniones sin datos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Un estudio técnico y económico que compare alternativas.», que sí responde a la pregunta.\",\"Correcta: «Un estudio técnico y económico que compare alternativas.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Un afiche que solo anuncie la propuesta.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Un estudio técnico y económico que compare alternativas.», que sí responde a la pregunta.\",\"La publicidad no sustituye el análisis técnico y económico necesario para comparar opciones.\"]},{\"q\":\"Un ensayo afirma: «La memoria de una comunidad no se conserva únicamente en documentos; también vive en relatos, fotografías y prácticas compartidas». ¿Cuál es la idea principal?\",\"opts\":[\"La memoria colectiva puede expresarse en distintos tipos de testimonios y prácticas.\",\"Solo los documentos escritos tienen valor histórico.\",\"Las fotografías reemplazan todas las formas de memoria.\",\"La memoria colectiva se transmite exclusivamente mediante archivos escritos y oficiales.\"],\"a\":0,\"why\":[\"Correcta: «La memoria colectiva puede expresarse en distintos tipos de testimonios y prácticas.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Solo los documentos escritos tienen valor histórico.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La memoria colectiva puede expresarse en distintos tipos de testimonios y prácticas.», que sí responde a la pregunta.\",\"«Las fotografías reemplazan todas las formas de memoria.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «La memoria colectiva puede expresarse en distintos tipos de testimonios y prácticas.», que sí responde a la pregunta.\",\"El ensayo reconoce también los relatos, las fotografías y las prácticas compartidas como formas de memoria.\"]},{\"q\":\"Un ensayo afirma: «La memoria de una comunidad no se conserva únicamente en documentos; también vive en relatos, fotografías y prácticas compartidas». ¿Qué implica la expresión «no únicamente»?\",\"opts\":[\"Que los documentos deben destruirse.\",\"Que existen otras formas de conservar la memoria además de los documentos.\",\"Que los relatos no aportan información.\",\"Que los documentos carecen de utilidad para reconstruir la historia.\"],\"a\":1,\"why\":[\"«Que los documentos deben destruirse.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Que existen otras formas de conservar la memoria además de los documentos.», que sí responde a la pregunta.\",\"Correcta: «Que existen otras formas de conservar la memoria además de los documentos.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"«Que los relatos no aportan información.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Que existen otras formas de conservar la memoria además de los documentos.», que sí responde a la pregunta.\",\"La expresión amplía las formas de conservar la memoria; no descarta el valor de los documentos.\"]},{\"q\":\"Un ensayo afirma: «La memoria de una comunidad no se conserva únicamente en documentos; también vive en relatos, fotografías y prácticas compartidas». ¿Cuál proyecto se relaciona mejor con la idea del ensayo?\",\"opts\":[\"Guardar únicamente formularios administrativos.\",\"Eliminar fotografías antiguas.\",\"Crear un archivo comunitario con relatos orales, imágenes y documentos.\",\"Digitalizar solo los formularios recientes y descartar los testimonios de los habitantes.\"],\"a\":2,\"why\":[\"«Guardar únicamente formularios administrativos.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Crear un archivo comunitario con relatos orales, imágenes y documentos.», que sí responde a la pregunta.\",\"«Eliminar fotografías antiguas.» no es correcta: el texto no aporta información que permita sostener esa afirmación. La respuesta debe centrarse en «Crear un archivo comunitario con relatos orales, imágenes y documentos.», que sí responde a la pregunta.\",\"Correcta: «Crear un archivo comunitario con relatos orales, imágenes y documentos.» responde directamente a lo que se pregunta, porque coincide con la información y el propósito del texto.\",\"El proyecto debe reunir distintas expresiones de memoria comunitaria, incluidos relatos orales e imágenes.\"]},{\"q\":\"En una reunión escolar se afirma: «El préstamo de libros aumentó durante el semestre». ¿Cuál dato permitiría comprobar mejor esa afirmación?\",\"opts\":[\"El número de préstamos registrados al inicio y al final del semestre.\",\"La opinión de una persona que no utiliza la biblioteca.\",\"El color de las estanterías de la biblioteca.\",\"La cantidad de carteles colocados en los pasillos.\"],\"a\":0,\"why\":[\"Correcta: comparar los registros de dos momentos permite establecer si los préstamos aumentaron durante el periodo.\",\"La opinión de alguien que no usa el servicio no permite comprobar cuántos libros se prestaron.\",\"El color del mobiliario no aporta información sobre la cantidad de préstamos.\",\"Los carteles informan sobre difusión, pero no demuestran un aumento en el uso del préstamo.\"]},{\"q\":\"Un editorial sostiene: «Ampliar los horarios de la biblioteca puede favorecer el acceso, siempre que se cuente con personal y recursos suficientes». ¿Qué condición establece el autor para apoyar la propuesta?\",\"opts\":[\"Que la biblioteca permanezca abierta sin personal responsable.\",\"Que la ampliación esté acompañada de recursos y personal suficientes.\",\"Que se eliminen los horarios actuales antes de evaluar la propuesta.\",\"Que todos los usuarios visiten la biblioteca a la misma hora.\"],\"a\":1,\"why\":[\"El editorial no propone abrir sin responsables; señala que se requieren condiciones para prestar el servicio.\",\"Correcta: el autor condiciona la ampliación a disponer de personal y recursos suficientes.\",\"El texto no pide eliminar los horarios actuales; plantea una ampliación sujeta a condiciones.\",\"La afirmación no exige que todos asistan simultáneamente; se refiere a la capacidad de atención.\"]}]")
  ],
- area1: [
-  {q:"Una tienda ofrece un descuento del 20 % sobre un artículo de $80.000. ¿Cuál es el precio final?",opts:["$60.000","$64.000","$68.000"],a:1,why:["Equivale a descontar el 25 %, no el 20 %.","Correcta: el 20 % de $80.000 es $16.000; al restarlo quedan $64.000.","Equivale a descontar el 15 %."]},
-  {q:"En un curso, la razón entre estudiantes que usan bicicleta y quienes llegan caminando es 2:3. Si 30 llegan caminando, ¿cuántos usan bicicleta?",opts:["20","18","45"],a:0,why:["Correcta: cada 3 partes representan 30; una parte vale 10 y dos partes valen 20.","18 no conserva la razón 2:3 con 30.","45 corresponde a sumar las partes, no a calcular la cantidad de ciclistas."]},
-  {q:"Las ventas de una cafetería durante cuatro días fueron 12, 15, 9 y 16 unidades. ¿Cuál fue el promedio diario?",opts:["12","13","14"],a:1,why:["12 es inferior al promedio calculado.","Correcta: (12 + 15 + 9 + 16) ÷ 4 = 52 ÷ 4 = 13.","14 supera el promedio real."]},
-  {q:"Una biblioteca compró 80 libros y entregó el 15 % a la sede rural. ¿Cuántos libros entregó?",opts:["8","12","15"],a:1,why:["8 equivale al 10 % de 80.","Correcta: 0,15 × 80 = 12 libros.","15 es el porcentaje, no la cantidad de libros."]},
-  {q:"Un tanque contiene 240 litros y pierde 30 litros cada hora. ¿Qué expresión representa el agua restante después de h horas?",opts:["240 + 30h","240 − 30h","30 − 240h"],a:1,why:["La expresión suma agua, aunque el tanque pierde 30 litros por hora.","Correcta: se parte de 240 y se resta 30 por cada hora.","La expresión no representa la cantidad inicial ni la pérdida por hora."]},
-  {q:"Una tarifa de transporte cuesta $4.000 de base más $1.200 por kilómetro. ¿Cuánto cuesta un recorrido de 8 km?",opts:["$9.600","$13.600","$14.000"],a:1,why:["$9.600 omite parte del cobro base.","Correcta: 4.000 + 1.200 × 8 = 13.600.","$14.000 resulta de una multiplicación o suma incorrecta."]},
-  {q:"En un mapa, 2 cm representan 5 km. ¿Qué distancia real representan 7 cm?",opts:["12,5 km","15 km","17,5 km"],a:2,why:["12,5 km correspondería a 5 cm en el mapa.","15 km no conserva la escala indicada.","Correcta: 7 × 5 ÷ 2 = 17,5 km."]},
-  {q:"Un producto cuesta $150.000 y aumenta 12 %. ¿Cuál es su nuevo precio?",opts:["$162.000","$168.000","$180.000"],a:1,why:["$162.000 representa un aumento del 8 %.","Correcta: 150.000 × 1,12 = 168.000.","$180.000 representa un aumento del 20 %."]},
-  {q:"Una estudiante obtuvo 3,8; 4,2 y 4,5 en tres actividades con igual valor. ¿Cuál es su promedio?",opts:["4,0","4,17","4,5"],a:1,why:["4,0 no corresponde a la suma dividida entre tres.","Correcta: (3,8 + 4,2 + 4,5) ÷ 3 = 4,166…, aproximadamente 4,17.","4,5 es la nota más alta, no el promedio."]},
-  {q:"¿Cuál es la solución de 3x − 7 = 20?",opts:["7","9","11"],a:1,why:["7 no satisface la ecuación: 3(7) − 7 = 14.","Correcta: 3x = 27, por tanto x = 9.","11 produce 26 al sustituirlo."]},
-  {q:"Si 5 cuadernos cuestan $22.500, ¿cuánto cuestan 8 al mismo precio unitario?",opts:["$32.000","$36.000","$40.000"],a:1,why:["$32.000 supone un precio unitario de $4.000.","Correcta: cada cuaderno cuesta $4.500; 8 × 4.500 = $36.000.","$40.000 supone un precio unitario de $5.000."]},
-  {q:"Una población de 2.000 habitantes aumenta 5 % en un año. ¿Cuántos habitantes tendrá si se mantiene ese crecimiento durante ese año?",opts:["2.050","2.100","2.500"],a:1,why:["2.050 corresponde a un aumento del 2,5 %.","Correcta: 2.000 × 1,05 = 2.100.","2.500 corresponde a un aumento del 25 %."]},
-  {q:"¿Cuál es el valor de 2³ + 4 × 3?",opts:["20","24","36"],a:0,why:["Correcta: primero 2³ = 8 y 4 × 3 = 12; luego 8 + 12 = 20.","24 resulta de alterar el orden de las operaciones.","36 no corresponde a aplicar la jerarquía de operaciones."]},
-  {q:"Un rectángulo mide 12 cm de largo y 7 cm de ancho. ¿Cuál es su área?",opts:["19 cm²","38 cm²","84 cm²"],a:2,why:["19 cm suma las longitudes, no calcula el área.","38 cm² corresponde al perímetro expresado numéricamente.","Correcta: área = 12 × 7 = 84 cm²."]},
-  {q:"Un terreno cuadrado tiene 9 m de lado. ¿Cuánto mide su perímetro?",opts:["18 m","36 m","81 m"],a:1,why:["18 m es el doble de un lado, no el contorno completo.","Correcta: 4 × 9 = 36 m.","81 m es el área, no el perímetro."]},
-  {q:"En un triángulo dos ángulos miden 48° y 67°. ¿Cuánto mide el tercero?",opts:["55°","65°","75°"],a:1,why:["55° no completa 180° con los otros dos ángulos.","Correcta: 180° − 48° − 67° = 65°.","75° no completa 180° con los otros dos ángulos."]},
-  {q:"Una escalera de 10 m se apoya en una pared. Su base está a 6 m de la pared. ¿A qué altura llega?",opts:["6 m","8 m","10 m"],a:1,why:["6 m es la distancia horizontal, no la altura.","Correcta: por Pitágoras, altura² = 10² − 6² = 64; altura = 8 m.","10 m es la longitud de la escalera, la hipotenusa."]},
-  {q:"¿Cuál es la pendiente de la recta que pasa por (1, 3) y (5, 11)?",opts:["1","2","4"],a:1,why:["1 no corresponde al cambio vertical dividido entre el horizontal.","Correcta: (11 − 3) ÷ (5 − 1) = 8 ÷ 4 = 2.","4 es el cambio horizontal, no la pendiente."]},
-  {q:"¿Qué ecuación representa una recta con pendiente 3 e intercepto en el eje y igual a −2?",opts:["y = 3x − 2","y = −2x + 3","y = 3 − 2x"],a:0,why:["Correcta: en y = mx + b, m = 3 y b = −2.","Esta ecuación tiene pendiente −2 e intercepto 3.","Esta ecuación tiene pendiente −2."]},
-  {q:"Una función está dada por f(x) = 2x + 5. ¿Cuánto vale f(4)?",opts:["9","13","18"],a:1,why:["9 resulta de sumar 4 + 5 y omitir el factor 2.","Correcta: f(4) = 2(4) + 5 = 13.","18 surge de una operación incorrecta."]},
-  {q:"Si f(x) = x² − 3, ¿cuál es f(−2)?",opts:["−7","1","7"],a:1,why:["−7 resulta de restar 4 a 3 en orden incorrecto.","Correcta: (−2)² − 3 = 4 − 3 = 1.","7 no corresponde a elevar −2 al cuadrado y restar 3."]},
-  {q:"¿Cuál es la solución positiva de x² = 49?",opts:["−7","7","24"],a:1,why:["−7 también satisface la ecuación, pero no es la solución positiva solicitada.","Correcta: la raíz positiva de 49 es 7.","24 no es raíz cuadrada de 49."]},
-  {q:"Un patrón numérico es 4, 7, 10, 13… ¿Cuál es el siguiente término?",opts:["15","16","17"],a:1,why:["15 aumenta solo 2 unidades.","Correcta: la secuencia aumenta de 3 en 3; 13 + 3 = 16.","17 aumenta 4 unidades desde 13."]},
-  {q:"Una caja contiene 3 bolas rojas y 2 azules. Si se extrae una al azar, ¿cuál es la probabilidad de que sea azul?",opts:["2/5","3/5","1/2"],a:0,why:["Correcta: hay 2 bolas azules de un total de 5.","3/5 corresponde a la probabilidad de roja.","1/2 supone cantidades iguales de ambos colores."]},
-  {q:"Se lanza un dado justo de seis caras. ¿Cuál es la probabilidad de obtener un número par?",opts:["1/6","1/3","1/2"],a:2,why:["1/6 corresponde a un único resultado favorable.","1/3 equivale a dos resultados de seis.","Correcta: los pares son 2, 4 y 6; 3/6 = 1/2."]},
-  {q:"En un grupo de 20 estudiantes, 12 practican fútbol. ¿Qué porcentaje representan?",opts:["40 %","60 %","80 %"],a:1,why:["40 % representa 8 de 20 estudiantes.","Correcta: 12 ÷ 20 × 100 = 60 %.","80 % representa 16 de 20 estudiantes."]},
-  {q:"Las edades de cinco participantes son 12, 13, 13, 15 y 17 años. ¿Cuál es la mediana?",opts:["13","14","15"],a:0,why:["Correcta: el dato central al ordenar los cinco valores es 13.","14 es el promedio, no la mediana.","15 es el cuarto dato ordenado."]},
-  {q:"En los datos 2, 4, 4, 5, 7, 4 y 8, ¿cuál es la moda?",opts:["2","4","8"],a:1,why:["2 aparece una sola vez.","Correcta: 4 es el valor que más se repite.","8 aparece una sola vez."]},
-  {q:"Un bus recorre 180 km en 3 horas a velocidad constante. ¿Cuál es su velocidad media?",opts:["50 km/h","60 km/h","90 km/h"],a:1,why:["50 km/h produciría 150 km en tres horas.","Correcta: velocidad media = 180 ÷ 3 = 60 km/h.","90 km/h produciría 270 km en tres horas."]},
-  {q:"Un ciclista recorre 15 km en 45 minutos. ¿Cuánto tiempo emplea, al mismo ritmo, en recorrer 20 km?",opts:["50 minutos","60 minutos","75 minutos"],a:1,why:["50 minutos corresponde a una distancia menor que 20 km a ese ritmo.","Correcta: 15 km en 45 min equivale a 20 km en 60 min.","75 minutos excede el tiempo proporcional."]},
-  {q:"Una máquina produce 240 piezas en 4 horas. Si mantiene el ritmo, ¿cuántas produce en 7 horas?",opts:["360","420","480"],a:1,why:["360 correspondería a 6 horas de producción.","Correcta: 240 ÷ 4 = 60 piezas por hora; 60 × 7 = 420.","480 correspondería a 8 horas."]},
-  {q:"Un automóvil consume 6 litros de combustible por cada 100 km. ¿Cuántos litros consume en 250 km al mismo rendimiento?",opts:["12","15","18"],a:1,why:["12 litros corresponden a 200 km.","Correcta: 6 × 2,5 = 15 litros.","18 litros corresponderían a 300 km."]},
-  {q:"Una receta para 4 personas usa 300 g de arroz. ¿Cuánto arroz se necesita para 10 personas?",opts:["600 g","750 g","900 g"],a:1,why:["600 g alcanza para 8 personas según la proporción.","Correcta: 300 × 10 ÷ 4 = 750 g.","900 g excede la cantidad proporcional."]},
-  {q:"Un artículo de $90.000 tiene un descuento del 10 % y luego se aplica un impuesto del 5 % al precio descontado. ¿Cuál es el precio final?",opts:["$85.050","$85.500","$94.500"],a:0,why:["Correcta: 90.000 × 0,90 = 81.000; luego 81.000 × 1,05 = 85.050.","$85.500 no aplica correctamente el impuesto al valor descontado.","$94.500 suma un impuesto sin aplicar el descuento."]},
-  {q:"Una deuda de $200.000 aumenta 3 % en un periodo. ¿Cuál es el valor después del aumento?",opts:["$203.000","$206.000","$230.000"],a:1,why:["$203.000 equivale a un aumento del 1,5 %.","Correcta: 200.000 × 1,03 = 206.000.","$230.000 equivale a un aumento del 15 %."]},
-  {q:"En una encuesta, 18 de 60 personas prefieren bicicleta. ¿Qué fracción simplificada representa esa preferencia?",opts:["3/10","3/5","2/3"],a:0,why:["Correcta: 18/60 se simplifica dividiendo numerador y denominador entre 6: 3/10.","3/5 equivale a 36 de 60.","2/3 equivale a 40 de 60."]},
-  {q:"¿Cuál es el resultado de 3/4 + 1/8?",opts:["4/12","7/8","1"],a:1,why:["4/12 suma numeradores y denominadores sin igualar denominadores.","Correcta: 3/4 = 6/8; 6/8 + 1/8 = 7/8.","1 sería 8/8, una cantidad mayor que la suma."]},
-  {q:"Una cuerda de 5,6 m se corta en segmentos de 0,7 m. ¿Cuántos segmentos completos se obtienen?",opts:["7","8","9"],a:1,why:["7 × 0,7 = 4,9 m; queda cuerda sin usar.","Correcta: 5,6 ÷ 0,7 = 8 segmentos.","9 segmentos necesitarían 6,3 m."]},
-  {q:"¿Cuál es la notación científica de 450.000?",opts:["4,5 × 10⁴","4,5 × 10⁵","45 × 10⁵"],a:1,why:["4,5 × 10⁴ equivale a 45.000.","Correcta: 4,5 × 100.000 = 450.000.","45 × 10⁵ equivale a 4.500.000."]},
-  {q:"Un laboratorio registra una temperatura de 18 °C y luego de 27 °C. ¿Cuál fue el aumento?",opts:["8 °C","9 °C","45 °C"],a:1,why:["8 °C no es la diferencia entre los registros.","Correcta: 27 − 18 = 9 °C.","45 °C es la suma de las temperaturas."]},
-  {q:"Un plano cartesiano muestra un punto A en (−3, 4). ¿En qué cuadrante se ubica?",opts:["I","II","III"],a:1,why:["En el cuadrante I ambas coordenadas son positivas.","Correcta: x es negativa y y positiva; corresponde al cuadrante II.","En el cuadrante III ambas coordenadas son negativas."]},
-  {q:"¿Cuál es la distancia entre los puntos (2, 3) y (2, 9) en el plano?",opts:["4 unidades","6 unidades","12 unidades"],a:1,why:["4 no corresponde a la diferencia vertical.","Correcta: tienen la misma coordenada x; la distancia es |9 − 3| = 6.","12 suma las coordenadas y, no calcula la distancia."]},
-  {q:"Un triángulo tiene base de 14 cm y altura de 6 cm. ¿Cuál es su área?",opts:["20 cm²","42 cm²","84 cm²"],a:1,why:["20 cm² es la suma de la base y la altura, no el área.","Correcta: (14 × 6) ÷ 2 = 42 cm².","84 cm² omite dividir entre dos."]},
-  {q:"Un cilindro tiene radio 3 cm y altura 5 cm. ¿Cuál es su volumen? (Usa π ≈ 3,14)",opts:["47,1 cm³","141,3 cm³","282,6 cm³"],a:1,why:["47,1 cm³ corresponde a πrh, no al volumen del cilindro.","Correcta: V = πr²h = 3,14 × 9 × 5 = 141,3 cm³.","282,6 cm³ duplica el volumen calculado."]},
-  {q:"Una encuesta permite elegir una sola actividad favorita. ¿Qué gráfico facilita comparar las cantidades de estudiantes por categoría?",opts:["Gráfico de barras","Mapa físico","Diagrama de flujo"],a:0,why:["Correcta: las barras permiten comparar frecuencias entre categorías.","Un mapa físico representa características espaciales del territorio.","Un diagrama de flujo representa pasos o decisiones de un proceso."]},
-  {q:"En un estudio se observa que quienes duermen más horas suelen reportar mayor concentración. ¿Qué conclusión es prudente?",opts:["Dormir más causa siempre mejores calificaciones.","Existe una asociación observada, pero no se demuestra por sí sola causalidad.","La concentración no puede relacionarse con el descanso."],a:1,why:["La observación no controla todos los factores ni prueba que el sueño sea la única causa.","Correcta: una asociación no basta para establecer causalidad.","La información sí muestra una posible relación que merece estudiarse."]},
-  {q:"Una empresa compara sus ventas mensuales: 100, 120, 150 y 130 unidades. ¿Entre qué meses consecutivos ocurrió el mayor aumento?",opts:["Del primero al segundo","Del segundo al tercero","Del tercero al cuarto"],a:1,why:["El primer aumento fue de 20 unidades.","Correcta: del segundo al tercero aumentó 30 unidades, el mayor incremento.","Del tercero al cuarto hubo una disminución de 20 unidades."]},
-  {q:"Una función lineal pasa por el origen y aumenta 4 unidades en y cuando x aumenta 2. ¿Cuál es su pendiente?",opts:["2","4","8"],a:0,why:["Correcta: pendiente = cambio en y ÷ cambio en x = 4 ÷ 2 = 2.","4 es el cambio vertical, no la razón entre cambios.","8 es el producto de los cambios, no la pendiente."]}
- ],
+ area1: [[
+  {
+    "q": "Una tienda ofrece un descuento del 20 % sobre un artículo de $80.000. ¿Cuál es el precio final?",
+    "opts": [
+      "$60.000",
+      "$64.000",
+      "$68.000",
+      "$76.000"
+    ],
+    "a": 1,
+    "why": [
+      "Equivale a descontar el 25 %, no el 20 %.",
+      "Correcta: el 20 % de $80.000 es $16.000; al restarlo quedan $64.000.",
+      "Equivale a descontar el 15 %.",
+      "$76.000 corresponde a descontar $4.000, que es el 5 % del precio inicial."
+    ]
+  },
+  {
+    "q": "En un curso, la razón entre estudiantes que usan bicicleta y quienes llegan caminando es 2:3. Si 30 llegan caminando, ¿cuántos usan bicicleta?",
+    "opts": [
+      "20",
+      "18",
+      "45",
+      "25"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: cada 3 partes representan 30; una parte vale 10 y dos partes valen 20.",
+      "18 no conserva la razón 2:3 con 30.",
+      "45 corresponde a sumar las partes, no a calcular la cantidad de ciclistas.",
+      "15 no conserva la razón 2:3, pues 15:30 equivale a 1:2."
+    ]
+  },
+  {
+    "q": "Las ventas de una cafetería durante cuatro días fueron 12, 15, 9 y 16 unidades. ¿Cuál fue el promedio diario?",
+    "opts": [
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "a": 1,
+    "why": [
+      "12 es inferior al promedio calculado.",
+      "Correcta: (12 + 15 + 9 + 16) ÷ 4 = 52 ÷ 4 = 13.",
+      "14 supera el promedio real.",
+      "15 es uno de los datos, no la suma dividida entre los cuatro días."
+    ]
+  },
+  {
+    "q": "Una biblioteca compró 80 libros y entregó el 15 % a la sede rural. ¿Cuántos libros entregó?",
+    "opts": [
+      "8",
+      "12",
+      "15",
+      "18"
+    ],
+    "a": 1,
+    "why": [
+      "8 equivale al 10 % de 80.",
+      "Correcta: 0,15 × 80 = 12 libros.",
+      "15 es el porcentaje, no la cantidad de libros.",
+      "18 corresponde al 22,5 % de 80, no al 15 %."
+    ]
+  },
+  {
+    "q": "Un tanque contiene 240 litros y pierde 30 litros cada hora. ¿Qué expresión representa el agua restante después de h horas?",
+    "opts": [
+      "240 + 30h",
+      "240 − 30h",
+      "30 − 240h",
+      "240 − 30"
+    ],
+    "a": 1,
+    "why": [
+      "La expresión suma agua, aunque el tanque pierde 30 litros por hora.",
+      "Correcta: se parte de 240 y se resta 30 por cada hora.",
+      "La expresión no representa la cantidad inicial ni la pérdida por hora.",
+      "La expresión 240 − 30 representa solo una hora y no incorpora h."
+    ]
+  },
+  {
+    "q": "Una tarifa de transporte cuesta $4.000 de base más $1.200 por kilómetro. ¿Cuánto cuesta un recorrido de 8 km?",
+    "opts": [
+      "$9.600",
+      "$13.600",
+      "$14.000",
+      "$12.000"
+    ],
+    "a": 1,
+    "why": [
+      "$9.600 omite parte del cobro base.",
+      "Correcta: 4.000 + 1.200 × 8 = 13.600.",
+      "$14.000 resulta de una multiplicación o suma incorrecta.",
+      "$12.000 omite sumar el costo base del recorrido."
+    ]
+  },
+  {
+    "q": "En un mapa, 2 cm representan 5 km. ¿Qué distancia real representan 7 cm?",
+    "opts": [
+      "12,5 km",
+      "15 km",
+      "17,5 km",
+      "20 km"
+    ],
+    "a": 2,
+    "why": [
+      "12,5 km correspondería a 5 cm en el mapa.",
+      "15 km no conserva la escala indicada.",
+      "Correcta: 7 × 5 ÷ 2 = 17,5 km.",
+      "20 km resulta de aplicar una escala distinta de la indicada."
+    ]
+  },
+  {
+    "q": "Un producto cuesta $150.000 y aumenta 12 %. ¿Cuál es su nuevo precio?",
+    "opts": [
+      "$162.000",
+      "$168.000",
+      "$180.000",
+      "$165.000"
+    ],
+    "a": 1,
+    "why": [
+      "$162.000 representa un aumento del 8 %.",
+      "Correcta: 150.000 × 1,12 = 168.000.",
+      "$180.000 representa un aumento del 20 %.",
+      "$165.000 representa un aumento del 10 %, no del 12 %."
+    ]
+  },
+  {
+    "q": "Una estudiante obtuvo 3,8; 4,2 y 4,5 en tres actividades con igual valor. ¿Cuál es su promedio?",
+    "opts": [
+      "4,0",
+      "4,17",
+      "4,5",
+      "4,25"
+    ],
+    "a": 1,
+    "why": [
+      "4,0 no corresponde a la suma dividida entre tres.",
+      "Correcta: (3,8 + 4,2 + 4,5) ÷ 3 = 4,166…, aproximadamente 4,17.",
+      "4,5 es la nota más alta, no el promedio.",
+      "4,25 no es el resultado de sumar las tres notas y dividir entre tres."
+    ]
+  },
+  {
+    "q": "¿Cuál es la solución de 3x − 7 = 20?",
+    "opts": [
+      "7",
+      "9",
+      "11",
+      "10"
+    ],
+    "a": 1,
+    "why": [
+      "7 no satisface la ecuación: 3(7) − 7 = 14.",
+      "Correcta: 3x = 27, por tanto x = 9.",
+      "11 produce 26 al sustituirlo.",
+      "10 no satisface la ecuación: 3(10) − 7 = 23."
+    ]
+  },
+  {
+    "q": "Si 5 cuadernos cuestan $22.500, ¿cuánto cuestan 8 al mismo precio unitario?",
+    "opts": [
+      "$32.000",
+      "$36.000",
+      "$40.000",
+      "$40.000"
+    ],
+    "a": 1,
+    "why": [
+      "$32.000 supone un precio unitario de $4.000.",
+      "Correcta: cada cuaderno cuesta $4.500; 8 × 4.500 = $36.000.",
+      "$40.000 supone un precio unitario de $5.000.",
+      "$40.000 supone un precio unitario de $5.000, distinto del calculado."
+    ]
+  },
+  {
+    "q": "Una población de 2.000 habitantes aumenta 5 % en un año. ¿Cuántos habitantes tendrá si se mantiene ese crecimiento durante ese año?",
+    "opts": [
+      "2.050",
+      "2.100",
+      "2.500",
+      "2.200"
+    ],
+    "a": 1,
+    "why": [
+      "2.050 corresponde a un aumento del 2,5 %.",
+      "Correcta: 2.000 × 1,05 = 2.100.",
+      "2.500 corresponde a un aumento del 25 %.",
+      "2.200 representa un aumento del 10 %, no del 5 %."
+    ]
+  },
+  {
+    "q": "¿Cuál es el valor de 2³ + 4 × 3?",
+    "opts": [
+      "20",
+      "24",
+      "36",
+      "18"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: primero 2³ = 8 y 4 × 3 = 12; luego 8 + 12 = 20.",
+      "24 resulta de alterar el orden de las operaciones.",
+      "36 no corresponde a aplicar la jerarquía de operaciones.",
+      "18 suma 2³ y 4×3, en lugar de aplicar primero la multiplicación y luego sumar."
+    ]
+  },
+  {
+    "q": "Un rectángulo mide 12 cm de largo y 7 cm de ancho. ¿Cuál es su área?",
+    "opts": [
+      "19 cm²",
+      "38 cm²",
+      "84 cm²",
+      "96 cm²"
+    ],
+    "a": 2,
+    "why": [
+      "19 cm suma las longitudes, no calcula el área.",
+      "38 cm² corresponde al perímetro expresado numéricamente.",
+      "Correcta: área = 12 × 7 = 84 cm².",
+      "96 cm² multiplica las dimensiones por un factor adicional."
+    ]
+  },
+  {
+    "q": "Un terreno cuadrado tiene 9 m de lado. ¿Cuánto mide su perímetro?",
+    "opts": [
+      "18 m",
+      "36 m",
+      "81 m",
+      "27 m"
+    ],
+    "a": 1,
+    "why": [
+      "18 m es el doble de un lado, no el contorno completo.",
+      "Correcta: 4 × 9 = 36 m.",
+      "81 m es el área, no el perímetro.",
+      "27 m² corresponde al área, no al perímetro."
+    ]
+  },
+  {
+    "q": "En un triángulo dos ángulos miden 48° y 67°. ¿Cuánto mide el tercero?",
+    "opts": [
+      "55°",
+      "65°",
+      "75°",
+      "65°"
+    ],
+    "a": 1,
+    "why": [
+      "55° no completa 180° con los otros dos ángulos.",
+      "Correcta: 180° − 48° − 67° = 65°.",
+      "75° no completa 180° con los otros dos ángulos.",
+      "65° no completa 180° con los dos ángulos dados."
+    ]
+  },
+  {
+    "q": "Una escalera de 10 m se apoya en una pared. Su base está a 6 m de la pared. ¿A qué altura llega?",
+    "opts": [
+      "6 m",
+      "8 m",
+      "10 m",
+      "7 m"
+    ],
+    "a": 1,
+    "why": [
+      "6 m es la distancia horizontal, no la altura.",
+      "Correcta: por Pitágoras, altura² = 10² − 6² = 64; altura = 8 m.",
+      "10 m es la longitud de la escalera, la hipotenusa.",
+      "7 m no satisface el teorema de Pitágoras para los catetos 6 y 8."
+    ]
+  },
+  {
+    "q": "¿Cuál es la pendiente de la recta que pasa por (1, 3) y (5, 11)?",
+    "opts": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "a": 1,
+    "why": [
+      "1 no corresponde al cambio vertical dividido entre el horizontal.",
+      "Correcta: (11 − 3) ÷ (5 − 1) = 8 ÷ 4 = 2.",
+      "4 es el cambio horizontal, no la pendiente.",
+      "3 es la diferencia entre coordenadas x, no la razón de cambios de y y x."
+    ]
+  },
+  {
+    "q": "¿Qué ecuación representa una recta con pendiente 3 e intercepto en el eje y igual a −2?",
+    "opts": [
+      "y = 3x − 2",
+      "y = −2x + 3",
+      "y = 3 − 2x",
+      "y = −3x − 2"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: en y = mx + b, m = 3 y b = −2.",
+      "Esta ecuación tiene pendiente −2 e intercepto 3.",
+      "Esta ecuación tiene pendiente −2.",
+      "y = −3x − 2 tiene pendiente negativa, contraria a la condición."
+    ]
+  },
+  {
+    "q": "Una función está dada por f(x) = 2x + 5. ¿Cuánto vale f(4)?",
+    "opts": [
+      "9",
+      "13",
+      "18",
+      "15"
+    ],
+    "a": 1,
+    "why": [
+      "9 resulta de sumar 4 + 5 y omitir el factor 2.",
+      "Correcta: f(4) = 2(4) + 5 = 13.",
+      "18 surge de una operación incorrecta.",
+      "15 resulta de sumar 2 y 5 y no evaluar 2(4)+5."
+    ]
+  },
+  {
+    "q": "Si f(x) = x² − 3, ¿cuál es f(−2)?",
+    "opts": [
+      "−7",
+      "1",
+      "7",
+      "−1"
+    ],
+    "a": 1,
+    "why": [
+      "−7 resulta de restar 4 a 3 en orden incorrecto.",
+      "Correcta: (−2)² − 3 = 4 − 3 = 1.",
+      "7 no corresponde a elevar −2 al cuadrado y restar 3.",
+      "−1 corresponde a calcular (−2)² − 5, con una resta incorrecta."
+    ]
+  },
+  {
+    "q": "¿Cuál es la solución positiva de x² = 49?",
+    "opts": [
+      "−7",
+      "7",
+      "24",
+      "−49"
+    ],
+    "a": 1,
+    "why": [
+      "−7 también satisface la ecuación, pero no es la solución positiva solicitada.",
+      "Correcta: la raíz positiva de 49 es 7.",
+      "24 no es raíz cuadrada de 49.",
+      "−49 es la otra raíz, pero no la solución positiva solicitada."
+    ]
+  },
+  {
+    "q": "Un patrón numérico es 4, 7, 10, 13… ¿Cuál es el siguiente término?",
+    "opts": [
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "a": 1,
+    "why": [
+      "15 aumenta solo 2 unidades.",
+      "Correcta: la secuencia aumenta de 3 en 3; 13 + 3 = 16.",
+      "17 aumenta 4 unidades desde 13.",
+      "18 no continúa el patrón de sumar 3."
+    ]
+  },
+  {
+    "q": "Una caja contiene 3 bolas rojas y 2 azules. Si se extrae una al azar, ¿cuál es la probabilidad de que sea azul?",
+    "opts": [
+      "2/5",
+      "3/5",
+      "1/2",
+      "3/5"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: hay 2 bolas azules de un total de 5.",
+      "3/5 corresponde a la probabilidad de roja.",
+      "1/2 supone cantidades iguales de ambos colores.",
+      "3/5 es la probabilidad de extraer una bola roja, no azul."
+    ]
+  },
+  {
+    "q": "Se lanza un dado justo de seis caras. ¿Cuál es la probabilidad de obtener un número par?",
+    "opts": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "a": 2,
+    "why": [
+      "1/6 corresponde a un único resultado favorable.",
+      "1/3 equivale a dos resultados de seis.",
+      "Correcta: los pares son 2, 4 y 6; 3/6 = 1/2.",
+      "2/3 no corresponde a los tres resultados pares entre seis posibles."
+    ]
+  },
+  {
+    "q": "En un grupo de 20 estudiantes, 12 practican fútbol. ¿Qué porcentaje representan?",
+    "opts": [
+      "40 %",
+      "60 %",
+      "80 %",
+      "45 %"
+    ],
+    "a": 1,
+    "why": [
+      "40 % representa 8 de 20 estudiantes.",
+      "Correcta: 12 ÷ 20 × 100 = 60 %.",
+      "80 % representa 16 de 20 estudiantes.",
+      "45 % excede la proporción observada, que es 12/20."
+    ]
+  },
+  {
+    "q": "Las edades de cinco participantes son 12, 13, 13, 15 y 17 años. ¿Cuál es la mediana?",
+    "opts": [
+      "13",
+      "14",
+      "15",
+      "14"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: el dato central al ordenar los cinco valores es 13.",
+      "14 es el promedio, no la mediana.",
+      "15 es el cuarto dato ordenado.",
+      "14 no es el valor central al ordenar los cinco datos."
+    ]
+  },
+  {
+    "q": "En los datos 2, 4, 4, 5, 7, 4 y 8, ¿cuál es la moda?",
+    "opts": [
+      "2",
+      "4",
+      "8",
+      "7"
+    ],
+    "a": 1,
+    "why": [
+      "2 aparece una sola vez.",
+      "Correcta: 4 es el valor que más se repite.",
+      "8 aparece una sola vez.",
+      "8 aparece una sola vez y no es el valor más frecuente."
+    ]
+  },
+  {
+    "q": "Un bus recorre 180 km en 3 horas a velocidad constante. ¿Cuál es su velocidad media?",
+    "opts": [
+      "50 km/h",
+      "60 km/h",
+      "90 km/h",
+      "70 km/h"
+    ],
+    "a": 1,
+    "why": [
+      "50 km/h produciría 150 km en tres horas.",
+      "Correcta: velocidad media = 180 ÷ 3 = 60 km/h.",
+      "90 km/h produciría 270 km en tres horas.",
+      "70 km/h resulta de dividir 180 entre una cantidad de tiempo distinta de 3 horas."
+    ]
+  },
+  {
+    "q": "Un ciclista recorre 15 km en 45 minutos. ¿Cuánto tiempo emplea, al mismo ritmo, en recorrer 20 km?",
+    "opts": [
+      "50 minutos",
+      "60 minutos",
+      "75 minutos",
+      "55 minutos"
+    ],
+    "a": 1,
+    "why": [
+      "50 minutos corresponde a una distancia menor que 20 km a ese ritmo.",
+      "Correcta: 15 km en 45 min equivale a 20 km en 60 min.",
+      "75 minutos excede el tiempo proporcional.",
+      "55 minutos no conserva la proporcionalidad entre distancia y tiempo."
+    ]
+  },
+  {
+    "q": "Una máquina produce 240 piezas en 4 horas. Si mantiene el ritmo, ¿cuántas produce en 7 horas?",
+    "opts": [
+      "360",
+      "420",
+      "480",
+      "450"
+    ],
+    "a": 1,
+    "why": [
+      "360 correspondería a 6 horas de producción.",
+      "Correcta: 240 ÷ 4 = 60 piezas por hora; 60 × 7 = 420.",
+      "480 correspondería a 8 horas.",
+      "450 piezas supone una tasa superior a 60 piezas por hora."
+    ]
+  },
+  {
+    "q": "Un automóvil consume 6 litros de combustible por cada 100 km. ¿Cuántos litros consume en 250 km al mismo rendimiento?",
+    "opts": [
+      "12",
+      "15",
+      "18",
+      "12 litros"
+    ],
+    "a": 1,
+    "why": [
+      "12 litros corresponden a 200 km.",
+      "Correcta: 6 × 2,5 = 15 litros.",
+      "18 litros corresponderían a 300 km.",
+      "12 litros corresponde a 200 km al rendimiento indicado, no a 250 km."
+    ]
+  },
+  {
+    "q": "Una receta para 4 personas usa 300 g de arroz. ¿Cuánto arroz se necesita para 10 personas?",
+    "opts": [
+      "600 g",
+      "750 g",
+      "900 g",
+      "700 g"
+    ],
+    "a": 1,
+    "why": [
+      "600 g alcanza para 8 personas según la proporción.",
+      "Correcta: 300 × 10 ÷ 4 = 750 g.",
+      "900 g excede la cantidad proporcional.",
+      "700 g no conserva la proporción de 75 g por persona."
+    ]
+  },
+  {
+    "q": "Un artículo de $90.000 tiene un descuento del 10 % y luego se aplica un impuesto del 5 % al precio descontado. ¿Cuál es el precio final?",
+    "opts": [
+      "$85.050",
+      "$85.500",
+      "$94.500",
+      "$85.500"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: 90.000 × 0,90 = 81.000; luego 81.000 × 1,05 = 85.050.",
+      "$85.500 no aplica correctamente el impuesto al valor descontado.",
+      "$94.500 suma un impuesto sin aplicar el descuento.",
+      "$85.500 aplica el impuesto al precio original, en vez de aplicarlo después del descuento."
+    ]
+  },
+  {
+    "q": "Una deuda de $200.000 aumenta 3 % en un periodo. ¿Cuál es el valor después del aumento?",
+    "opts": [
+      "$203.000",
+      "$206.000",
+      "$230.000",
+      "$209.000"
+    ],
+    "a": 1,
+    "why": [
+      "$203.000 equivale a un aumento del 1,5 %.",
+      "Correcta: 200.000 × 1,03 = 206.000.",
+      "$230.000 equivale a un aumento del 15 %.",
+      "$209.000 representa un aumento de $9.000, equivalente al 4,5 %."
+    ]
+  },
+  {
+    "q": "En una encuesta, 18 de 60 personas prefieren bicicleta. ¿Qué fracción simplificada representa esa preferencia?",
+    "opts": [
+      "3/10",
+      "3/5",
+      "2/3",
+      "18/60"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: 18/60 se simplifica dividiendo numerador y denominador entre 6: 3/10.",
+      "3/5 equivale a 36 de 60.",
+      "2/3 equivale a 40 de 60.",
+      "18/60 no está simplificada; equivale a 3/10, pero no es la forma solicitada."
+    ]
+  },
+  {
+    "q": "¿Cuál es el resultado de 3/4 + 1/8?",
+    "opts": [
+      "4/12",
+      "7/8",
+      "1",
+      "6/8"
+    ],
+    "a": 1,
+    "why": [
+      "4/12 suma numeradores y denominadores sin igualar denominadores.",
+      "Correcta: 3/4 = 6/8; 6/8 + 1/8 = 7/8.",
+      "1 sería 8/8, una cantidad mayor que la suma.",
+      "6/8 no es la suma de las fracciones con denominador común."
+    ]
+  },
+  {
+    "q": "Una cuerda de 5,6 m se corta en segmentos de 0,7 m. ¿Cuántos segmentos completos se obtienen?",
+    "opts": [
+      "7",
+      "8",
+      "9",
+      "0,8"
+    ],
+    "a": 1,
+    "why": [
+      "7 × 0,7 = 4,9 m; queda cuerda sin usar.",
+      "Correcta: 5,6 ÷ 0,7 = 8 segmentos.",
+      "9 segmentos necesitarían 6,3 m.",
+      "0,8 corresponde a dividir 5,6 entre 7, no entre 0,7."
+    ]
+  },
+  {
+    "q": "¿Cuál es la notación científica de 450.000?",
+    "opts": [
+      "4,5 × 10⁴",
+      "4,5 × 10⁵",
+      "45 × 10⁵",
+      "45 × 10⁴"
+    ],
+    "a": 1,
+    "why": [
+      "4,5 × 10⁴ equivale a 45.000.",
+      "Correcta: 4,5 × 100.000 = 450.000.",
+      "45 × 10⁵ equivale a 4.500.000.",
+      "45 × 10⁴ equivale a 450.000, pero no está normalizada en notación científica."
+    ]
+  },
+  {
+    "q": "Un laboratorio registra una temperatura de 18 °C y luego de 27 °C. ¿Cuál fue el aumento?",
+    "opts": [
+      "8 °C",
+      "9 °C",
+      "45 °C",
+      "10 °C"
+    ],
+    "a": 1,
+    "why": [
+      "8 °C no es la diferencia entre los registros.",
+      "Correcta: 27 − 18 = 9 °C.",
+      "45 °C es la suma de las temperaturas.",
+      "10 °C supera el aumento real en un grado."
+    ]
+  },
+  {
+    "q": "Un plano cartesiano muestra un punto A en (−3, 4). ¿En qué cuadrante se ubica?",
+    "opts": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "a": 1,
+    "why": [
+      "En el cuadrante I ambas coordenadas son positivas.",
+      "Correcta: x es negativa y y positiva; corresponde al cuadrante II.",
+      "En el cuadrante III ambas coordenadas son negativas.",
+      "IV corresponde al cuadrante de coordenadas positivas en x y negativas en y."
+    ]
+  },
+  {
+    "q": "¿Cuál es la distancia entre los puntos (2, 3) y (2, 9) en el plano?",
+    "opts": [
+      "4 unidades",
+      "6 unidades",
+      "12 unidades",
+      "8 unidades"
+    ],
+    "a": 1,
+    "why": [
+      "4 no corresponde a la diferencia vertical.",
+      "Correcta: tienen la misma coordenada x; la distancia es |9 − 3| = 6.",
+      "12 suma las coordenadas y, no calcula la distancia.",
+      "8 unidades duplica la distancia vertical entre los puntos."
+    ]
+  },
+  {
+    "q": "Un triángulo tiene base de 14 cm y altura de 6 cm. ¿Cuál es su área?",
+    "opts": [
+      "20 cm²",
+      "42 cm²",
+      "84 cm²",
+      "84 cm²"
+    ],
+    "a": 1,
+    "why": [
+      "20 cm² es la suma de la base y la altura, no el área.",
+      "Correcta: (14 × 6) ÷ 2 = 42 cm².",
+      "84 cm² omite dividir entre dos.",
+      "84 cm² omite dividir el producto entre dos."
+    ]
+  },
+  {
+    "q": "Un cilindro tiene radio 3 cm y altura 5 cm. ¿Cuál es su volumen? (Usa π ≈ 3,14)",
+    "opts": [
+      "47,1 cm³",
+      "141,3 cm³",
+      "282,6 cm³",
+      "94,2 cm³"
+    ],
+    "a": 1,
+    "why": [
+      "47,1 cm³ corresponde a πrh, no al volumen del cilindro.",
+      "Correcta: V = πr²h = 3,14 × 9 × 5 = 141,3 cm³.",
+      "282,6 cm³ duplica el volumen calculado.",
+      "94,2 cm³ corresponde a calcular el área lateral aproximada, no el volumen."
+    ]
+  },
+  {
+    "q": "Una encuesta permite elegir una sola actividad favorita. ¿Qué gráfico facilita comparar las cantidades de estudiantes por categoría?",
+    "opts": [
+      "Gráfico de barras",
+      "Mapa físico",
+      "Diagrama de flujo",
+      "Gráfico circular"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: las barras permiten comparar frecuencias entre categorías.",
+      "Un mapa físico representa características espaciales del territorio.",
+      "Un diagrama de flujo representa pasos o decisiones de un proceso.",
+      "Un gráfico circular muestra proporciones del total, pero no facilita tanto comparar frecuencias de categorías como las barras."
+    ]
+  },
+  {
+    "q": "En un estudio se observa que quienes duermen más horas suelen reportar mayor concentración. ¿Qué conclusión es prudente?",
+    "opts": [
+      "Dormir más causa siempre mejores calificaciones.",
+      "Existe una asociación observada, pero no se demuestra por sí sola causalidad.",
+      "La concentración no puede relacionarse con el descanso.",
+      "La relación observada demuestra que dormir es la única causa de la concentración."
+    ],
+    "a": 1,
+    "why": [
+      "La observación no controla todos los factores ni prueba que el sueño sea la única causa.",
+      "Correcta: una asociación no basta para establecer causalidad.",
+      "La información sí muestra una posible relación que merece estudiarse.",
+      "La asociación no permite concluir que dormir sea la única causa ni que garantice mejores calificaciones."
+    ]
+  },
+  {
+    "q": "Una empresa compara sus ventas mensuales: 100, 120, 150 y 130 unidades. ¿Entre qué meses consecutivos ocurrió el mayor aumento?",
+    "opts": [
+      "Del primero al segundo",
+      "Del segundo al tercero",
+      "Del tercero al cuarto",
+      "Del primero al tercero"
+    ],
+    "a": 1,
+    "why": [
+      "El primer aumento fue de 20 unidades.",
+      "Correcta: del segundo al tercero aumentó 30 unidades, el mayor incremento.",
+      "Del tercero al cuarto hubo una disminución de 20 unidades.",
+      "Del primero al tercero hubo un aumento de 50 unidades, no el mayor aumento entre meses consecutivos."
+    ]
+  },
+  {
+    "q": "Una función lineal pasa por el origen y aumenta 4 unidades en y cuando x aumenta 2. ¿Cuál es su pendiente?",
+    "opts": [
+      "2",
+      "4",
+      "8",
+      "0,5"
+    ],
+    "a": 0,
+    "why": [
+      "Correcta: pendiente = cambio en y ÷ cambio en x = 4 ÷ 2 = 2.",
+      "4 es el cambio vertical, no la razón entre cambios.",
+      "8 es el producto de los cambios, no la pendiente.",
+      "0,5 es la mitad de la pendiente calculada; la razón correcta es 4/2."
+    ]
+  }
+]],
  area2: [
   {q:"En un experimento se cambia únicamente la cantidad de luz que reciben unas plantas. ¿Qué condición debe mantenerse constante para comparar los resultados?",opts:["El tipo de planta y la cantidad de agua.","La altura final de cada planta.","El resultado que se espera obtener."],a:0,why:["Correcta: controlar el tipo de planta y el agua ayuda a atribuir diferencias a la luz.","La altura es una variable que se mide, no una condición que se fija de antemano.","Un resultado esperado no es una condición experimental."]},
   {q:"¿Qué proceso permite a las plantas producir materia orgánica usando energía luminosa?",opts:["La evaporación.","La fotosíntesis.","La condensación."],a:1,why:["La evaporación es un cambio de estado del agua.","Correcta: durante la fotosíntesis las plantas usan luz, agua y dióxido de carbono para producir materia orgánica.","La condensación es el paso de gas a líquido."]},
