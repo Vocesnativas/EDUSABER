@@ -127,6 +127,50 @@ Object.entries(extraQuestions).forEach(([id,items])=>{
 
 
 
+
+function makeFourthOption(area,q,opts,index){
+ const prompt=q.querySelector('p')?.textContent.toLowerCase()||'';
+ if(area===0) return "Una interpretación relacionada, pero que no está respaldada por el texto.";
+ if(area===1){
+  const correct=q.dataset.correct;
+  const correctText=opts[['a','b','c'].indexOf(correct)]||'';
+  const numeric=correctText.match(/-?\d+(?:[.,]\d+)?/);
+  if(numeric){
+   const value=Number(numeric[0].replace(',','.'));
+   const alternatives=opts.map(x=>{const m=x.match(/-?\d+(?:[.,]\d+)?/);return m?Number(m[0].replace(',','.')):NaN;}).filter(Number.isFinite);
+   const gaps=alternatives.filter(x=>x!==value).map(x=>Math.abs(x-value)).filter(x=>x>0).sort((a,b)=>a-b);
+   if(gaps.length){
+    let candidate=value+gaps[0];
+    if(alternatives.includes(candidate)) candidate=value-gaps[0];
+    if(alternatives.includes(candidate)||candidate===value) candidate=value+2*gaps[0];
+    const formatted=Number.isInteger(candidate)?String(candidate):String(Number(candidate.toFixed(2))).replace('.',',');
+    return correctText.replace(numeric[0],formatted);
+   }
+  }
+  if(prompt.includes('porcentaje')) return 'El valor obtenido al dividir por una cantidad distinta del total.';
+  if(prompt.includes('área')||prompt.includes('perímetro')) return 'El resultado de aplicar la fórmula correspondiente a otra magnitud.';
+  return 'Un resultado obtenido al aplicar incorrectamente una de las operaciones del problema.';
+ }
+ if(area===2) return "Una explicación que no considera la variable o el proceso científico principal.";
+ if(area===3) return "Una decisión que desconoce la participación y los derechos de las personas involucradas.";
+ if(area===4) return "An option that does not fit the meaning or grammatical structure of the sentence.";
+ return "Una alternativa que no corresponde a la información presentada.";
+}
+lessons.forEach((lesson,area)=>{
+ lesson.querySelectorAll(".question").forEach((q,index)=>{
+  const answers=q.querySelector(".answers");
+  if(!answers || answers.querySelectorAll(".answer").length!==3) return;
+  const opts=[...answers.querySelectorAll(".answer")].map(b=>b.textContent.replace(/^[A-C]\.\s*/,""));
+  const d=document.createElement("button");
+  d.type="button";d.className="answer";d.dataset.value="d";
+  d.dataset.why=area===4
+   ?"This option is a distractor because it does not match the meaning or grammar required by the question."
+   :"Esta alternativa parece relacionada, pero contiene un error de interpretación, procedimiento o análisis.";
+  d.textContent="D. "+makeFourthOption(area,q,opts,index);
+  answers.appendChild(d);
+ });
+});
+
 function shuffleQuestions(lesson){
  const qs=[...lesson.querySelectorAll('.question')];
  for(let i=qs.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[qs[i],qs[j]]=[qs[j],qs[i]]}
