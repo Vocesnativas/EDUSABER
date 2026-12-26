@@ -868,9 +868,11 @@ lessons.forEach((lesson,area)=>{
   d.type="button";d.className="answer";d.dataset.value="d";
   d.dataset.why=area===1
    ?(mathFourthWhy[index]||"Esta alternativa no corresponde al procedimiento matemático requerido.")
-   :area===4
-    ?"This option is a distractor because it does not match the meaning or grammar required by the question."
-    :"Esta alternativa parece relacionada, pero contiene un error de interpretación, procedimiento o análisis.";
+   :area===2
+    ?(index===0?"La alternativa D no identifica la variable que se modifica; el suelo y el agua se mantienen constantes.":"La alternativa D no explica el control de variables; cambiar otras condiciones impediría aislar el efecto de la luz.")
+    :area===4
+     ?"This option is a distractor because it does not match the meaning or grammar required by the question."
+     :"Esta alternativa parece relacionada, pero contiene un error de interpretación, procedimiento o análisis.";
   d.textContent="D. "+makeFourthOption(area,q,opts,index);
   answers.appendChild(d);
  });
