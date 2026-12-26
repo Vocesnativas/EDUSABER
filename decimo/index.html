@@ -886,7 +886,7 @@ function makeFourthOption(area,q,opts,index){
  const prompt=q.querySelector('p')?.textContent.toLowerCase()||'';
  if(area===0) return "Una interpretación relacionada, pero que no está respaldada por el texto.";
  if(area===1) return mathFourthOptions[index]||"Revisar el procedimiento matemático con los datos del problema.";
- if(area===2) return ["El tipo de suelo y el agua deben mantenerse controlados para estudiar la luz.","Mantener constantes otros factores permite comparar el crecimiento atribuible a la luz."][index]||"Una condición que no corresponde al control experimental descrito.";
+ if(area===2) return ["El tipo de suelo y el agua deben mantenerse controlados para estudiar la luz.","El tipo de suelo es el factor que explica por sí solo las diferencias de crecimiento observadas."][index]||"Una condición que no corresponde al control experimental descrito.";
  if(area===3) return ["Una decisión que desconoce la deliberación y el pluralismo.","Una medida que excluye a la comunidad de la decisión colectiva."][index]||"Una alternativa que no respeta los procedimientos de participación ciudadana.";
  if(area===4) return prompt.includes("how does laura usually")?"By bus, because the passage says she takes public transport every day.":prompt.includes("why does laura enjoy")?"Because walking is the fastest way to arrive at school.":"This option contradicts the information or grammatical structure in the passage.";
  return "Una alternativa que no corresponde a la información presentada.";
@@ -901,7 +901,7 @@ lessons.forEach((lesson,area)=>{
   d.dataset.why=area===1
    ?(mathFourthWhy[index]||"Esta alternativa no corresponde al procedimiento matemático requerido.")
    :area===2
-    ?(index===0?"La alternativa D no identifica la variable que se modifica; el suelo y el agua se mantienen constantes.":"La alternativa D no explica el control de variables; cambiar otras condiciones impediría aislar el efecto de la luz.")
+    ?(index===0?"La alternativa D no identifica la variable que se modifica; el suelo y el agua se mantienen constantes.":"La alternativa D atribuye las diferencias al tipo de suelo, aunque el enunciado indica que este factor se mantiene constante.")
     :area===3
      ?(index===0?"La opción D reduce la decisión a una medida individual y no reconoce el diálogo entre los cursos.":"La opción D omite la evaluación colectiva y no establece responsabilidades compartidas.")
      :area===4
