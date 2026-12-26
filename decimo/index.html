@@ -915,7 +915,7 @@ lessons.forEach((lesson,area)=>{
 function shuffleQuestions(lesson){
  const qs=[...lesson.querySelectorAll('.question')];
  for(let i=qs.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[qs[i],qs[j]]=[qs[j],qs[i]]}
- const fragment=document.createDocumentFragment();qs.forEach((q,i)=>{q.querySelector('p').textContent=q.querySelector('p').textContent.replace(/^\\d+\\.\\s*/,'');q.querySelector('p').textContent=(i+1)+'. '+q.querySelector('p').textContent;fragment.appendChild(q)});lesson.appendChild(fragment);
+ const fragment=document.createDocumentFragment();qs.forEach((q,i)=>{q.querySelector('p').textContent=q.querySelector('p').textContent.replace(/^\d+\.\s*/,'');q.querySelector('p').textContent=(i+1)+'. '+q.querySelector('p').textContent;fragment.appendChild(q)});lesson.appendChild(fragment);
  reset(lesson);
  document.getElementById('bankCount').textContent='Banco disponible: '+qs.length+' preguntas · orden aleatorio';
 }
