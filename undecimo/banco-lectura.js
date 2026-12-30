@@ -319,7 +319,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "En un debate sobre inversión pública, un participante reconoce que una obra requiere recursos importantes, pero sostiene que sus beneficios sociales pueden justificar el gasto a largo plazo.",
+    "stimulus": "FRAGMENTO DE DEBATE | Inversión pública y beneficios sociales\n\nEn una sesión del concejo municipal se discute la construcción de un centro cultural. Una participante reconoce que la obra requiere una inversión inicial considerable y que el presupuesto debe distribuirse entre varias necesidades del municipio. Sin embargo, sostiene que el proyecto podría ofrecer beneficios a largo plazo si se garantiza el acceso de estudiantes, organizaciones comunitarias y grupos artísticos.\n\nOtro asistente considera que esos recursos deberían destinarse exclusivamente a reparar vías. La participante responde que las decisiones presupuestales deben comparar costos, población beneficiada y efectos esperados, en lugar de evaluar una obra únicamente por su precio inicial.\n\nEl fragmento presenta una concesión: reconoce una dificultad de la propuesta, pero mantiene que sus posibles beneficios deben valorarse en conjunto con los costos.",
     "question": "Un autor escribe: “Aunque la medida parece costosa al inicio, sus beneficios a largo plazo justifican la inversión”. ¿Qué relación expresa “aunque”?",
     "options": [
       {
@@ -424,7 +424,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Un informe escolar afirma que la mayoría de estudiantes apoya una propuesta. La consulta se hizo a doce estudiantes de un solo curso, aunque la conclusión se refiere a toda la institución.",
+    "stimulus": "INFORME DE PARTICIPACIÓN | Consulta sobre una propuesta escolar\n\nUn informe afirma que la mayoría de los estudiantes de una institución apoya la creación de un espacio de lectura durante los descansos. Para sustentar esa conclusión, presenta los resultados de una consulta respondida por doce estudiantes de un solo curso. No explica por qué se eligió ese grupo ni informa cuántos estudiantes tiene la institución.\n\nLa consulta puede describir las opiniones de quienes respondieron, pero no permite afirmar sin más que representan a todos los cursos y jornadas. Para conocer la posición general sería necesario seleccionar participantes de distintos grados, explicar el procedimiento de consulta y reportar cuántas personas respondieron.\n\nEl alcance de una conclusión debe corresponder al grupo del que realmente se obtuvo la información. Una muestra pequeña y concentrada puede dejar por fuera perspectivas relevantes.",
     "question": "Un informe afirma que “la mayoría” apoya una propuesta, pero la encuesta consultó a 12 personas de una sola institución. ¿Cuál es la principal precaución?",
     "options": [
       {
