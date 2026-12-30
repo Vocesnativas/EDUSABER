@@ -663,7 +663,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "C",
-        "text": "200"
+        "text": "300"
       },
       {
         "letter": "D",
