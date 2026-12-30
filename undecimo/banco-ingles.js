@@ -583,7 +583,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "Choose the correct option: “By the time we arrived, the film ____.”",
+    "question": "By the time the principal arrived, the meeting ____.",
     "options": [
       {
         "letter": "A",
@@ -617,7 +617,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "Choose the best connector: “The evidence was limited; ____, the researchers avoided a strong conclusion.”",
+    "question": "The sample was too small; ____, the research team collected more data.",
     "options": [
       {
         "letter": "A",
@@ -651,11 +651,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Change to passive voice: “The students completed the project.”",
+    "question": "Change to passive voice: “The volunteers repaired the bridge.”",
     "options": [
       {
         "letter": "A",
-        "text": "The project was completed by the students."
+        "text": "The bridge was repaired by the volunteers."
       },
       {
         "letter": "B",
@@ -671,9 +671,9 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: The object becomes the subject; use was/were + past participle.",
+    "explanation": "The object becomes the subject; use was/were + past participle.",
     "optionFeedback": [
-      "Correcta: The object becomes the subject; use was/were + past participle.",
+      "Correct: The object becomes the subject; use was/were + past participle.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
@@ -685,7 +685,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Complete the conditional: “If governments invested in public transport, air quality ____.”",
+    "question": "Complete the conditional: “If cities built more bike lanes, traffic pollution ____.”",
     "options": [
       {
         "letter": "A",
@@ -719,7 +719,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "What does “reliable” mean in the sentence “The report is based on reliable sources”?",
+    "question": "What does “reliable” mean in the sentence “The witness gave a reliable account of the event”?",
     "options": [
       {
         "letter": "A",
@@ -753,7 +753,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "Choose the correct modal: “You ____ wear a helmet when riding a motorcycle; it is required by law.”",
+    "question": "Choose the correct modal: “Drivers ____ obey speed limits; it is required by law.”",
     "options": [
       {
         "letter": "A",
@@ -787,7 +787,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "Read: “Although the project was expensive, the community supported it because it improved access to clean water.” Why did the community support it?",
+    "question": "Read: “The project cost more than expected, but residents supported it because it brought clean water to remote homes.” Why did residents support it?",
     "options": [
       {
         "letter": "A",
@@ -821,7 +821,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Choose the correct reported speech: She said, “I am studying for the exam.”",
+    "question": "Choose the correct reported speech: He said, “I am preparing the report.”",
     "options": [
       {
         "letter": "A",
@@ -855,7 +855,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Which sentence expresses a contrast?",
+    "question": "Which sentence expresses contrast? “____ the heavy rain, the outdoor concert continued.”",
     "options": [
       {
         "letter": "A",
@@ -889,7 +889,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Choose the correct relative pronoun: “The scientist ____ discovered the method received an award.”",
+    "question": "Choose the correct relative pronoun: “The engineer ____ designed the bridge received an award.”",
     "options": [
       {
         "letter": "A",
@@ -923,7 +923,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "Read: “The notice asks visitors to switch off their phones during the presentation.” What is its purpose?",
+    "question": "Read the sign: “Please silence your phones during the lecture.” What is its purpose?",
     "options": [
       {
         "letter": "A",
@@ -957,7 +957,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "Choose the correct option: “By the time we arrived, the film ____.”",
+    "question": "By the time the bus reached the station, the passengers ____.",
     "options": [
       {
         "letter": "A",
@@ -991,7 +991,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Choose the best connector: “The evidence was limited; ____, the researchers avoided a strong conclusion.”",
+    "question": "The results were inconclusive; ____, the scientists repeated the experiment.",
     "options": [
       {
         "letter": "A",
@@ -1011,10 +1011,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
+    "explanation": "“Therefore” introduces the logical result of the previous statement.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
+      "Correct: “Therefore” introduces the logical result of the previous statement.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1059,7 +1059,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Complete the conditional: “If governments invested in public transport, air quality ____.”",
+    "question": "Complete the sentence: “If schools offered more reading clubs, students ____ more often.”",
     "options": [
       {
         "letter": "A",
@@ -1067,7 +1067,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "would improve"
+        "text": "would read"
       },
       {
         "letter": "C",
@@ -1079,10 +1079,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: The second conditional uses if + past simple and would + base verb.",
+    "explanation": "The second conditional uses if + past simple and would + base verb.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The second conditional uses if + past simple and would + base verb.",
+      "Correct: The second conditional uses if + past simple and would + base verb.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1093,7 +1093,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "What does “reliable” mean in the sentence “The report is based on reliable sources”?",
+    "question": "Choose the closest meaning of “reliable” in: “The data came from a reliable source.”",
     "options": [
       {
         "letter": "A",
@@ -1127,7 +1127,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "Choose the correct modal: “You ____ wear a helmet when riding a motorcycle; it is required by law.”",
+    "question": "Choose the correct modal: “Passengers ____ show their tickets before boarding; it is compulsory.”",
     "options": [
       {
         "letter": "A",
@@ -1161,7 +1161,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Read: “Although the project was expensive, the community supported it because it improved access to clean water.” Why did the community support it?",
+    "question": "Read: “The bridge was expensive to build, but villagers supported the project because it connected them to the hospital.” Why did villagers support it?",
     "options": [
       {
         "letter": "A",
@@ -1169,7 +1169,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "It improved access to clean water."
+        "text": "It connected them to the hospital."
       },
       {
         "letter": "C",
@@ -1181,10 +1181,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: The passage directly states that clean-water access was the reason for support.",
+    "explanation": "The passage directly states that the bridge improved access to the hospital.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The passage directly states that clean-water access was the reason for support.",
+      "Correct: The passage directly states that the bridge improved access to the hospital.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1195,7 +1195,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Choose the correct reported speech: She said, “I am studying for the exam.”",
+    "question": "Choose the correct reported speech: Maria said, “I am working on the project.”",
     "options": [
       {
         "letter": "A",
@@ -1203,7 +1203,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "She said that she was studying for the exam."
+        "text": "Maria said that she was working on the project."
       },
       {
         "letter": "C",
@@ -1215,10 +1215,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: In reported speech, present continuous commonly shifts to past continuous after a past reporting verb.",
+    "explanation": "In reported speech, present continuous commonly shifts to past continuous.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: In reported speech, present continuous commonly shifts to past continuous after a past reporting verb.",
+      "Correct: In reported speech, present continuous commonly shifts to past continuous.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1229,7 +1229,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Which sentence expresses a contrast?",
+    "question": "Choose the connector that shows contrast: “____ the task was difficult, the team completed it.”",
     "options": [
       {
         "letter": "A",
@@ -1237,7 +1237,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "Despite the rain, the event continued."
+        "text": "Although"
       },
       {
         "letter": "C",
@@ -1249,10 +1249,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: “Despite” introduces a contrasting condition.",
+    "explanation": "“Although” introduces a contrast between the difficulty and the team's completion.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Despite” introduces a contrasting condition.",
+      "Correct: “Although” introduces a contrast between the difficulty and the team's completion.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1263,7 +1263,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "Choose the correct relative pronoun: “The scientist ____ discovered the method received an award.”",
+    "question": "Choose the correct relative pronoun: “The doctor ____ treated the patient explained the results.”",
     "options": [
       {
         "letter": "A",
@@ -1297,7 +1297,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "Read: “The notice asks visitors to switch off their phones during the presentation.” What is its purpose?",
+    "question": "Read the notice: “Visitors are asked to turn off their phones during the presentation.” What does it ask them to do?",
     "options": [
       {
         "letter": "A",
@@ -1305,7 +1305,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "To request that visitors avoid phone interruptions."
+        "text": "who"
       },
       {
         "letter": "C",
@@ -1317,10 +1317,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: The notice gives a rule intended to prevent interruptions during the presentation.",
+    "explanation": "“Who” refers to a person performing the action.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The notice gives a rule intended to prevent interruptions during the presentation.",
+      "Correct: “Who” refers to a person performing the action.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1331,7 +1331,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Choose the correct option: “By the time we arrived, the film ____.”",
+    "question": "By the time the teacher entered the classroom, the lesson ____.",
     "options": [
       {
         "letter": "A",
@@ -1365,7 +1365,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Choose the best connector: “The evidence was limited; ____, the researchers avoided a strong conclusion.”",
+    "question": "The instructions were unclear; ____, the students asked for an explanation.",
     "options": [
       {
         "letter": "A",
@@ -1385,11 +1385,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
+    "explanation": "“Therefore” introduces a result or consequence.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
+      "Correct: “Therefore” introduces a result or consequence.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1433,7 +1433,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "Complete the conditional: “If governments invested in public transport, air quality ____.”",
+    "question": "Complete the sentence: “If the town improved its buses, fewer people ____ their cars.”",
     "options": [
       {
         "letter": "A",
@@ -1445,7 +1445,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "would improve"
+        "text": "would use"
       },
       {
         "letter": "D",
@@ -1453,11 +1453,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: The second conditional uses if + past simple and would + base verb.",
+    "explanation": "The second conditional uses if + past simple and would + base verb.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The second conditional uses if + past simple and would + base verb.",
+      "Correct: The second conditional uses if + past simple and would + base verb.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1467,7 +1467,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "What does “reliable” mean in the sentence “The report is based on reliable sources”?",
+    "question": "In the sentence “The guide provided reliable information”, what does “reliable” mean?",
     "options": [
       {
         "letter": "A",
@@ -1501,7 +1501,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Choose the correct modal: “You ____ wear a helmet when riding a motorcycle; it is required by law.”",
+    "question": "Complete: “Visitors ____ keep the emergency exit clear; it is a safety rule.”",
     "options": [
       {
         "letter": "A",
@@ -1535,7 +1535,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “Although the project was expensive, the community supported it because it improved access to clean water.” Why did the community support it?",
+    "question": "Read: “The program required extra funding, but families supported it because it provided safe drinking water.” What was the main reason for their support?",
     "options": [
       {
         "letter": "A",
@@ -1547,7 +1547,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "It improved access to clean water."
+        "text": "It provided safe drinking water."
       },
       {
         "letter": "D",
@@ -1555,11 +1555,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: The passage directly states that clean-water access was the reason for support.",
+    "explanation": "The passage states that families supported the program because of safe drinking water.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The passage directly states that clean-water access was the reason for support.",
+      "Correct: The passage states that families supported the program because of safe drinking water.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1569,7 +1569,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Choose the correct reported speech: She said, “I am studying for the exam.”",
+    "question": "Choose the correct reported speech: Daniel said, “I am studying for the test.”",
     "options": [
       {
         "letter": "A",
@@ -1581,7 +1581,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "She said that she was studying for the exam."
+        "text": "Daniel said that he was studying for the test."
       },
       {
         "letter": "D",
@@ -1589,11 +1589,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: In reported speech, present continuous commonly shifts to past continuous after a past reporting verb.",
+    "explanation": "In reported speech, present continuous commonly shifts to past continuous.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: In reported speech, present continuous commonly shifts to past continuous after a past reporting verb.",
+      "Correct: In reported speech, present continuous commonly shifts to past continuous.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1603,7 +1603,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "Which sentence expresses a contrast?",
+    "question": "Complete the sentence with a contrast connector: “____ having little time, they finished the activity.”",
     "options": [
       {
         "letter": "A",
@@ -1615,7 +1615,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "Despite the rain, the event continued."
+        "text": "Despite"
       },
       {
         "letter": "D",
@@ -1623,11 +1623,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: “Despite” introduces a contrasting condition.",
+    "explanation": "“Despite” introduces a contrasting condition and is followed by a noun or gerund.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Despite” introduces a contrasting condition.",
+      "Correct: “Despite” introduces a contrasting condition and is followed by a noun or gerund.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1637,7 +1637,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Communicative functions",
     "stimulus": "",
-    "question": "Choose the correct relative pronoun: “The scientist ____ discovered the method received an award.”",
+    "question": "Choose the correct relative pronoun: “The researcher ____ published the study answered questions.”",
     "options": [
       {
         "letter": "A",
@@ -1671,7 +1671,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading comprehension",
     "stimulus": "",
-    "question": "Read: “The notice asks visitors to switch off their phones during the presentation.” What is its purpose?",
+    "question": "Read the instruction: “Keep your mobile phone silent during the conference.” What is the main purpose?",
     "options": [
       {
         "letter": "A",
@@ -1683,7 +1683,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "To request that visitors avoid phone interruptions."
+        "text": "To ask participants to keep their phones silent."
       },
       {
         "letter": "D",
@@ -1691,11 +1691,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: The notice gives a rule intended to prevent interruptions during the presentation.",
+    "explanation": "The instruction aims to prevent phone interruptions during the conference.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The notice gives a rule intended to prevent interruptions during the presentation.",
+      "Correct: The instruction aims to prevent phone interruptions during the conference.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   }
