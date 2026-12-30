@@ -1230,27 +1230,27 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "area": "Matemáticas",
     "component": "Interpretación y representación",
     "stimulus": "GEOMETRÍA EN EL PATIO | Zona circular\n\nUn espacio del patio se delimita con una circunferencia de radio 3 metros. Antes de instalar el material de cobertura, se debe estimar el área interior. Para el cálculo se utiliza π aproximado a 3,14 y la fórmula del área de un círculo.",
-    "question": "Un círculo tiene radio 3 cm. Usando π = 3,14, ¿cuál es su área aproximada?",
+    "question": "Un círculo tiene radio 3 m. Usando π = 3,14, ¿cuál es su área aproximada?",
     "options": [
       {
         "letter": "A",
-        "text": "18.84 m²"
+        "text": "18,84 m²"
       },
       {
         "letter": "B",
-        "text": "28.26 m²"
+        "text": "28,26 m²"
       },
       {
         "letter": "C",
-        "text": "9.42 m²"
+        "text": "9,42 m²"
       },
       {
         "letter": "D",
-        "text": "56.52 m²"
+        "text": "56,52 m²"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: El área es πr² = 3,14 × 3² = 28.26 m².",
+    "explanation": "Correcta: El área es πr² = 3,14 × 3² = 28,26 m².",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: El área es πr² = 3,14 × 3² = 28.26 cm².",
