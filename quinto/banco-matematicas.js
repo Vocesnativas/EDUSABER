@@ -1399,33 +1399,5 @@ window.EDUSABER_BANK_QUINTO_MATEMATICAS = [
     ],
     "correct": "C",
     "explanation": "250 × 6 = 1.500 g."
-  },
-  {
-    "id": "Q5-MAT-51",
-    "grade": 5,
-    "area": "Matemáticas",
-    "component": "Argumentación",
-    "stimulus": "",
-    "question": "El promedio de 4, 6 y 8 es 6. ¿Cómo se comprueba?",
-    "options": [
-      {
-        "letter": "A",
-        "text": "Sumando 4 + 6 + 8 y dividiendo entre 3"
-      },
-      {
-        "letter": "B",
-        "text": "Restando 8 − 4"
-      },
-      {
-        "letter": "C",
-        "text": "Multiplicando 4 × 6 × 8"
-      },
-      {
-        "letter": "D",
-        "text": "Sumando solo el mayor y el menor"
-      }
-    ],
-    "correct": "A",
-    "explanation": "(4 + 6 + 8) ÷ 3 = 6."
   }
 ];
