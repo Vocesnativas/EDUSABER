@@ -27,7 +27,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "B",
     "explanation": "Correcta: 12.000 ÷ 80.000 × 100 = 15 %.",
     "optionFeedback": [
-      "12 % usa como base el valor final.",
+      "12 % resulta de dividir el aumento de $12.000 entre el valor final de $92.000 y no corresponde al porcentaje de aumento respecto del valor inicial.",
       "Correcta: 12.000 ÷ 80.000 × 100 = 15 %.",
       "18 % supera el aumento real.",
       "20 % no corresponde a la razón calculada."
@@ -634,33 +634,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "ANÁLISIS DE UNA ECUACIÓN | Discriminante y soluciones reales\n\nEn un modelo de diseño aparece la ecuación x²−4x+7=0. Antes de intentar factorizarla, el equipo decide calcular el discriminante para establecer si la parábola corta el eje horizontal y si existen soluciones reales.",
-    "question": "¿Qué conclusión se obtiene al calcular el discriminante de x²−4x+7=0?",
+    "stimulus": "MEDICIÓN INDIRECTA | Altura de una torre\n\nUn equipo de topografía se ubica en un punto del suelo situado a 12√3 metros de la base de una torre. Desde ese punto observa la parte más alta con un ángulo de elevación de 30°. Se supone que el terreno es horizontal y que la línea de observación forma un triángulo rectángulo con la altura de la torre.",
+    "question": "¿Cuál es la altura de la torre, según la medición?",
     "options": [
       {
         "letter": "A",
-        "text": "Tiene dos soluciones reales distintas, porque el discriminante es positivo."
+        "text": "6 m"
       },
       {
         "letter": "B",
-        "text": "Tiene una solución real doble, porque el discriminante es cero."
+        "text": "12 m"
       },
       {
         "letter": "C",
-        "text": "No tiene soluciones reales, porque el discriminante es negativo."
+        "text": "18 m"
       },
       {
         "letter": "D",
-        "text": "Tiene tres soluciones reales, porque el término independiente es positivo."
+        "text": "24 m"
       }
     ],
-    "correct": "C",
-    "explanation": "Para a=1, b=−4 y c=7, Δ=b²−4ac=16−28=−12. Al ser negativo, la ecuación no tiene soluciones reales.",
+    "correct": "B",
+    "explanation": "La tangente relaciona el cateto opuesto con el adyacente: tan(30°)=h/(12√3). Como tan(30°)=1/√3, se obtiene h=12√3×1/√3=12 m.",
     "optionFeedback": [
-      "Un discriminante positivo, no negativo, indica dos soluciones reales distintas.",
-      "El discriminante no es cero: vale −12.",
-      "Correcta: Δ=−12 es negativo, por lo que no hay intersecciones reales con el eje x.",
-      "Una ecuación cuadrática tiene como máximo dos soluciones y el signo del término independiente no determina tres raíces."
+      "6 m sería la mitad de la altura calculada; se debe despejar h usando la tangente del ángulo.",
+      "Correcta: tan(30°)=h/(12√3), por lo que h=12 m.",
+      "18 m no satisface la razón trigonométrica establecida por el ángulo y la distancia horizontal.",
+      "24 m duplica la altura; confunde la distancia horizontal con la medida vertical."
     ],
     "competency": "Formulación y ejecución"
   },
