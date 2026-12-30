@@ -779,11 +779,11 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "options": [
       {
         "letter": "A",
-        "text": "4.0"
+        "text": "4,0"
       },
       {
         "letter": "B",
-        "text": "4.2"
+        "text": "4,2"
       },
       {
         "letter": "C",
@@ -849,7 +849,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "options": [
       {
         "letter": "A",
-        "text": "12.56 cm²"
+        "text": "12,56 cm²"
       },
       {
         "letter": "B",
@@ -865,7 +865,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: El área es πr² = 3,14 × 2² = 12.56 cm².",
+    "explanation": "Correcta: El área es πr² = 3,14 × 2² = 12,56 cm².",
     "optionFeedback": [
       "Correcta: El área es πr² = 3,14 × 2² = 12.56 cm².",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
@@ -914,33 +914,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "PRUEBA DE RECORRIDO | Rapidez media\n\nUn vehículo de servicio recorre 120 kilómetros durante un trayecto de 2 horas. Para comparar su desempeño con el de otros recorridos, el equipo necesita calcular la rapidez media, entendida como la distancia total recorrida dividida entre el tiempo empleado.",
-    "question": "Un vehículo recorre 120 km en 2 horas a rapidez constante. ¿Cuál es su rapidez media?",
+    "stimulus": "PREPARACIÓN DE UNA MEZCLA | Concentración de una solución\n\nEn un laboratorio escolar se dispone de 12 litros de una solución cuya concentración es del 25 % de una sustancia disuelta. Para un procedimiento se agregan 3 litros de agua pura, sin añadir más sustancia. El equipo debe calcular la nueva concentración y justificar por qué el porcentaje disminuye aunque la cantidad de sustancia disuelta permanezca constante.",
+    "question": "¿Cuál es la concentración de la mezcla después de agregar el agua?",
     "options": [
       {
         "letter": "A",
-        "text": "60 km/h"
+        "text": "20 %"
       },
       {
         "letter": "B",
-        "text": "240 km/h"
+        "text": "25 %"
       },
       {
         "letter": "C",
-        "text": "70 km/h"
+        "text": "28 %"
       },
       {
         "letter": "D",
-        "text": "0.016666666666666666 km/h"
+        "text": "30 %"
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: La rapidez media es distancia dividida entre tiempo: 120 ÷ 2 = 60 km/h.",
+    "explanation": "La cantidad de sustancia es 12×0,25=3 litros. Al agregar 3 litros de agua, el volumen total es 15 litros. La concentración es 3/15×100=20 %.",
     "optionFeedback": [
-      "Correcta: La rapidez media es distancia dividida entre tiempo: 120 ÷ 2 = 60 km/h.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: conserva los 3 litros de sustancia y los relaciona con el nuevo volumen total de 15 litros.",
+      "Mantiene el porcentaje inicial e ignora que aumentó el volumen de la mezcla.",
+      "El porcentaje debe disminuir porque se agregó agua sin sustancia disuelta.",
+      "El porcentaje propuesto supera la concentración inicial, aunque se agregó agua pura."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1164,11 +1164,11 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "options": [
       {
         "letter": "A",
-        "text": "5.2"
+        "text": "5,2"
       },
       {
         "letter": "B",
-        "text": "5.0"
+        "text": "5,0"
       },
       {
         "letter": "C",
@@ -1234,23 +1234,23 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "options": [
       {
         "letter": "A",
-        "text": "18.84 cm²"
+        "text": "18.84 m²"
       },
       {
         "letter": "B",
-        "text": "28.26 cm²"
+        "text": "28.26 m²"
       },
       {
         "letter": "C",
-        "text": "9.42 cm²"
+        "text": "9.42 m²"
       },
       {
         "letter": "D",
-        "text": "56.52 cm²"
+        "text": "56.52 m²"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: El área es πr² = 3,14 × 3² = 28.26 cm².",
+    "explanation": "Correcta: El área es πr² = 3,14 × 3² = 28.26 m².",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: El área es πr² = 3,14 × 3² = 28.26 cm².",
@@ -1298,34 +1298,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-38",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Argumentación",
-    "stimulus": "TRANSPORTE INTERMUNICIPAL | Cálculo de rapidez\n\nUn vehículo recorre 150 kilómetros entre dos poblaciones en un tiempo de 3 horas, manteniendo una rapidez constante durante el trayecto. El conductor registra la información para calcular la rapidez media y compararla con el límite operativo establecido para la ruta.",
-    "question": "Un vehículo recorre 150 km en 3 horas a rapidez constante. ¿Cuál es su rapidez media?",
+    "component": "Formulación y ejecución",
+    "stimulus": "DISEÑO DE UN ESPACIO | Área en el plano cartesiano\n\nUn diseñador representa una zona triangular de un parque mediante los vértices A(−2,1), B(4,1) y C(4,9) en un plano cartesiano. El segmento AB es horizontal y BC es vertical, de modo que forman un ángulo recto. Antes de calcular el material de cobertura, se debe determinar la base y la altura de la región.",
+    "question": "¿Cuál es el área de la región triangular representada?",
     "options": [
       {
         "letter": "A",
-        "text": "450 km/h"
+        "text": "24 unidades cuadradas"
       },
       {
         "letter": "B",
-        "text": "50 km/h"
+        "text": "48 unidades cuadradas"
       },
       {
         "letter": "C",
-        "text": "60 km/h"
+        "text": "30 unidades cuadradas"
       },
       {
         "letter": "D",
-        "text": "0.02 km/h"
+        "text": "14 unidades cuadradas"
       }
     ],
-    "correct": "B",
-    "explanation": "Correcta: La rapidez media es distancia dividida entre tiempo: 150 ÷ 3 = 50 km/h.",
+    "correct": "A",
+    "explanation": "La base AB mide 4−(−2)=6 unidades y la altura BC mide 9−1=8. El área es (6×8)/2=24 unidades cuadradas.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La rapidez media es distancia dividida entre tiempo: 150 ÷ 3 = 50 km/h.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: utiliza la base 6 y la altura 8, y divide el producto entre dos.",
+      "48 es el área del rectángulo de base 6 y altura 8; el triángulo ocupa la mitad.",
+      "30 no corresponde al producto de la base y la altura dividido entre dos.",
+      "14 resulta de sumar las longitudes, no de calcular el área."
     ],
     "competency": "Formulación y ejecución"
   },
