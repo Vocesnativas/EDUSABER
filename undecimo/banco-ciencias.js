@@ -3,43 +3,44 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "id": "D11-CI-01",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "En un experimento se modifica la luz que recibe una planta y se mantiene constante el agua. ¿Cuál es la variable independiente?",
+    "component": "Indagación",
+    "stimulus": "CRECIMIENTO DE PLÁNTULAS | Diseño experimental\n\nUn grupo de estudiantes quiere comprobar si la intensidad de luz influye en el crecimiento de una especie de planta. Distribuye plántulas de tamaño inicial semejante en tres grupos y las ubica bajo intensidades de luz diferentes. Mantiene iguales el tipo de suelo, el volumen de agua, la temperatura y el tamaño de las macetas. Después de cuatro semanas registra la altura de cada planta.",
+    "question": "¿Cuál es la variable independiente del experimento?",
     "options": [
       {
         "letter": "A",
-        "text": "La altura final."
+        "text": "La altura final de las plántulas."
       },
       {
         "letter": "B",
-        "text": "La cantidad de luz."
+        "text": "La intensidad de luz asignada a cada grupo."
       },
       {
         "letter": "C",
-        "text": "La cantidad de agua controlada."
+        "text": "El volumen de agua mantenido constante."
       },
       {
         "letter": "D",
-        "text": "La regla utilizada."
+        "text": "El tiempo de cuatro semanas, igual para todos los grupos."
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: es el factor que se modifica intencionalmente.",
+    "explanation": "La intensidad de luz es la variable independiente porque el equipo la modifica deliberadamente. La altura es la variable dependiente y el agua, el tiempo y otras condiciones se controlan.",
     "optionFeedback": [
-      "La altura es una variable de respuesta.",
-      "Correcta: es el factor que se modifica intencionalmente.",
-      "El agua se mantiene constante.",
-      "La regla es un instrumento de medición."
-    ]
+      "La altura es el resultado que se mide; corresponde a la variable dependiente.",
+      "Correcta: es el factor que se manipula para observar su posible efecto sobre el crecimiento.",
+      "El agua se mantiene constante, por lo que es una variable controlada.",
+      "El tiempo es igual para todos los grupos y no es el factor manipulado."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-02",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "Una población de bacterias se duplica cada hora. Si inicia con 200, ¿cuántas habrá después de tres horas?",
+    "stimulus": "CRECIMIENTO BACTERIANO | Modelo de duplicación\n\nEn un cultivo de laboratorio, una población bacteriana inicia con 200 células. Bajo condiciones ideales, el modelo indica que la población se duplica al finalizar cada hora. No se consideran limitaciones de nutrientes ni espacio durante el intervalo analizado. Una estudiante necesita estimar el tamaño de la población después de tres horas para comparar el resultado con el modelo.",
+    "question": "¿Cuántas bacterias predice el modelo al cabo de tres horas?",
     "options": [
       {
         "letter": "A",
@@ -59,21 +60,22 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "D",
-    "explanation": "Correcta: 200 × 2³ = 1.600.",
+    "explanation": "Cada hora se multiplica por 2: 200×2³=200×8=1.600 bacterias.",
     "optionFeedback": [
-      "600 resulta de sumar, no duplicar.",
-      "800 corresponde a dos duplicaciones.",
-      "1.200 no aplica tres duplicaciones.",
-      "Correcta: 200 × 2³ = 1.600."
-    ]
+      "600 resulta de sumar 200 en cada hora, no de duplicar la población.",
+      "800 corresponde a dos duplicaciones: 200×2².",
+      "1.200 no corresponde a aplicar tres veces el factor de duplicación.",
+      "Correcta: después de tres duplicaciones hay 200×8=1.600 bacterias."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-03",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "Un automóvil recorre 150 km en 2,5 horas. ¿Cuál es su velocidad media?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "RECORRIDO DE UN VEHÍCULO | Relación entre distancia y tiempo\n\nUn vehículo de transporte escolar recorre una carretera recta de 150 kilómetros en 2,5 horas. Para este análisis se considera el trayecto completo y no se distingue entre los cambios de rapidez que pudieron ocurrir durante el recorrido. El informe solicita una magnitud que relacione la distancia total con el tiempo total empleado.",
+    "question": "¿Cuál fue la rapidez media del vehículo durante el recorrido?",
     "options": [
       {
         "letter": "A",
@@ -93,55 +95,57 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: 150 ÷ 2,5 = 60 km/h.",
+    "explanation": "La rapidez media es distancia total dividida entre tiempo total: 150÷2,5=60 km/h.",
     "optionFeedback": [
-      "50 km/h daría 125 km en ese tiempo.",
-      "55 km/h no corresponde a la división.",
-      "Correcta: 150 ÷ 2,5 = 60 km/h.",
-      "65 km/h supera el cociente real."
-    ]
+      "A 50 km/h, en 2,5 horas se recorrerían 125 km.",
+      "55 km/h no corresponde al cociente entre 150 km y 2,5 h.",
+      "Correcta: 150 kilómetros divididos entre 2,5 horas equivalen a 60 km/h.",
+      "65 km/h produciría una distancia mayor que los 150 km registrados."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-04",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "En un ensayo se comparan fertilizantes con plantas semejantes y se mantiene igual la cantidad de agua. ¿Por qué se controlan esas condiciones?",
+    "component": "Indagación",
+    "stimulus": "COMPARACIÓN DE FERTILIZANTES | Control de variables\n\nUna investigación escolar compara el efecto de dos fertilizantes sobre el crecimiento de una especie vegetal. Se utilizan plantas de la misma variedad y edad aproximada, sembradas en recipientes iguales. Los grupos reciben igual cantidad de agua y luz, y se mide su altura cada semana. La única condición que cambia entre los grupos es el fertilizante aplicado.",
+    "question": "¿Por qué es importante mantener iguales la luz, el agua y los recipientes?",
     "options": [
       {
         "letter": "A",
-        "text": "Para reducir la influencia de otras variables en el resultado."
+        "text": "Para reducir la influencia de otros factores y evaluar mejor el efecto del fertilizante."
       },
       {
         "letter": "B",
-        "text": "Para que los fertilizantes tengan igual composición."
+        "text": "Para garantizar que los dos fertilizantes tengan la misma composición química."
       },
       {
         "letter": "C",
-        "text": "Para evitar medir el crecimiento."
+        "text": "Para evitar que sea necesario medir el crecimiento de las plantas."
       },
       {
         "letter": "D",
-        "text": "Para eliminar el grupo de comparación."
+        "text": "Para asegurar de antemano que ambos grupos crezcan exactamente lo mismo."
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: controlar variables permite atribuir diferencias con mayor fundamento al fertilizante.",
+    "explanation": "Controlar las demás condiciones reduce variables de confusión y permite atribuir con mayor fundamento las diferencias observadas al fertilizante.",
     "optionFeedback": [
-      "Correcta: controlar variables permite atribuir diferencias con mayor fundamento al fertilizante.",
-      "La composición puede ser justamente lo que se compara.",
-      "Medir el crecimiento es necesario.",
-      "El grupo de comparación sigue siendo útil."
-    ]
+      "Correcta: al controlar otras condiciones, se fortalece la comparación del efecto del fertilizante.",
+      "Mantener iguales las condiciones de cultivo no modifica la composición de los fertilizantes.",
+      "La altura debe medirse para comparar los resultados.",
+      "El control de variables no garantiza resultados iguales; permite evaluar si aparecen diferencias."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-05",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "Una sustancia tiene masa de 200 g y volumen de 50 cm³. ¿Cuál es su densidad?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "IDENTIFICACIÓN DE UN MATERIAL | Medición de densidad\n\nEn un laboratorio se recibe una pieza sólida de material desconocido. La balanza indica una masa de 200 gramos y, mediante desplazamiento de agua, se determina que su volumen es de 50 centímetros cúbicos. El equipo desea calcular una propiedad física intensiva y compararla con valores de referencia para orientar la identificación del material.",
+    "question": "¿Cuál es la densidad de la pieza?",
     "options": [
       {
         "letter": "A",
@@ -161,157 +165,162 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: 200/50 = 4 g/cm³.",
+    "explanation": "La densidad se calcula como masa dividida entre volumen: 200 g÷50 cm³=4 g/cm³.",
     "optionFeedback": [
-      "La división no da 2.",
-      "La división no da 3.",
-      "Correcta: 200/50 = 4 g/cm³.",
-      "La división no da 5."
-    ]
+      "2 g/cm³ no corresponde a dividir 200 entre 50.",
+      "3 g/cm³ tampoco es el cociente de la masa y el volumen registrados.",
+      "Correcta: 200 gramos distribuidos en 50 centímetros cúbicos equivalen a 4 g/cm³.",
+      "5 g/cm³ sería el resultado de dividir 250 entre 50, no los datos del problema."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-06",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "Disminuye la población de insectos herbívoros en un ecosistema. ¿Qué efecto podría ocurrir?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "CAMBIO EN UNA RED TRÓFICA | Disminución de herbívoros\n\nEn un ecosistema de bosque, varias especies de aves insectívoras se alimentan de insectos herbívoros que consumen hojas. Una enfermedad reduce notablemente la población de esos insectos durante una temporada. Los investigadores analizan posibles consecuencias para las aves y para las plantas, sin suponer que todas las especies reaccionarán de la misma manera.",
+    "question": "¿Qué consecuencia es más razonable esperar inicialmente para las aves que dependen de esos insectos?",
     "options": [
       {
         "letter": "A",
-        "text": "Aumento inmediato de todos los depredadores."
+        "text": "Todas las aves aumentarán inmediatamente su población."
       },
       {
         "letter": "B",
-        "text": "Menos alimento para algunos consumidores de esos insectos."
+        "text": "Podrían disponer de menos alimento y verse afectadas si no encuentran otras presas."
       },
       {
         "letter": "C",
-        "text": "Desaparición automática de productores."
+        "text": "Las plantas desaparecerán de forma automática."
       },
       {
         "letter": "D",
-        "text": "Ningún cambio en la red trófica."
+        "text": "La red trófica permanecerá necesariamente sin cambios."
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: menos presas pueden reducir el alimento disponible para ciertos consumidores.",
+    "explanation": "Una reducción de presas puede disminuir la disponibilidad de alimento para los consumidores que dependen de ellas. La magnitud del efecto depende de otras fuentes alimenticias y de las relaciones ecológicas.",
     "optionFeedback": [
-      "No hay fundamento para asegurar un aumento.",
-      "Correcta: menos presas pueden reducir el alimento disponible para ciertos consumidores.",
-      "Los productores no desaparecen automáticamente.",
-      "Las poblaciones de una red trófica pueden afectarse."
-    ]
+      "No hay evidencia para afirmar que todas las aves aumentarán su población.",
+      "Correcta: menos insectos pueden reducir el alimento disponible para las aves insectívoras.",
+      "La reducción de herbívoros no implica la desaparición automática de las plantas.",
+      "Los cambios en una población pueden producir efectos en otras relaciones de la red trófica."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-07",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "¿Qué diseño permite evaluar mejor si la música influye en el crecimiento de plantas?",
+    "component": "Indagación",
+    "stimulus": "MÚSICA Y CRECIMIENTO VEGETAL | Evaluación de una hipótesis\n\nUn equipo propone que la exposición a música modifica el crecimiento de las plantas. Para evaluar la idea, selecciona varias plantas de la misma especie y tamaño inicial, las distribuye al azar en dos grupos y mantiene iguales la iluminación, el riego, la temperatura y el suelo. Un grupo recibe música durante un periodo diario definido y el otro permanece sin esa exposición. Al final compara el crecimiento promedio.",
+    "question": "¿Qué característica del diseño permite evaluar mejor la hipótesis?",
     "options": [
       {
         "letter": "A",
-        "text": "Comparar dos plantas distintas sin controlar condiciones."
+        "text": "Elegir una sola planta que haya crecido mucho."
       },
       {
         "letter": "B",
-        "text": "Usar varias plantas semejantes, asignar grupos y mantener constantes las demás condiciones."
+        "text": "Comparar plantas diferentes sin controlar sus condiciones."
       },
       {
         "letter": "C",
-        "text": "Medir solo la planta que más creció."
+        "text": "Usar grupos comparables, varias plantas y mantener constantes las demás condiciones."
       },
       {
         "letter": "D",
-        "text": "Preguntar opiniones sin experimentar."
+        "text": "Sustituir las mediciones por opiniones sobre si la música resulta agradable."
       }
     ],
-    "correct": "B",
-    "explanation": "Correcta: grupos comparables y condiciones controladas permiten evaluar la hipótesis.",
+    "correct": "C",
+    "explanation": "Los grupos comparables, la repetición y el control de variables reducen explicaciones alternativas y hacen más confiable la comparación.",
     "optionFeedback": [
-      "Las diferencias iniciales pueden confundir el resultado.",
-      "Correcta: grupos comparables y condiciones controladas permiten evaluar la hipótesis.",
-      "Elegir solo el mejor resultado sesga la conclusión.",
-      "Las opiniones no sustituyen evidencia experimental."
-    ]
+      "Elegir una sola planta introduce sesgo y no permite evaluar la variabilidad.",
+      "Las diferencias iniciales y ambientales pueden explicar el resultado, no la música.",
+      "Correcta: el diseño controla factores distintos a la exposición que se quiere evaluar.",
+      "Las opiniones no sustituyen la medición del crecimiento."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-08",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "En una gráfica, la temperatura de una sustancia permanece constante mientras recibe calor durante un intervalo. ¿Qué puede estar ocurriendo?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "CALENTAMIENTO DE UNA SUSTANCIA | Meseta en una gráfica\n\nDurante una práctica se calienta una sustancia pura y se registra su temperatura cada minuto. La gráfica aumenta al comienzo, permanece horizontal durante varios minutos y luego vuelve a subir. El suministro de energía continúa durante todo el procedimiento y el equipo verifica que el termómetro funciona correctamente.",
+    "question": "¿Qué explicación es coherente con el tramo horizontal de la gráfica?",
     "options": [
       {
         "letter": "A",
-        "text": "Un cambio de estado en el que la energía se emplea en reorganizar partículas."
+        "text": "La sustancia puede estar cambiando de estado y la energía se emplea en ese proceso sin elevar la temperatura."
       },
       {
         "letter": "B",
-        "text": "Que la sustancia deja de recibir energía."
+        "text": "La sustancia deja necesariamente de recibir energía durante ese intervalo."
       },
       {
         "letter": "C",
-        "text": "Que la masa se transforma en temperatura."
+        "text": "La masa de la sustancia se transforma directamente en temperatura."
       },
       {
         "letter": "D",
-        "text": "Que el termómetro necesariamente está dañado."
+        "text": "La gráfica demuestra que el termómetro está dañado."
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: durante un cambio de estado puede mantenerse la temperatura mientras se absorbe energía.",
+    "explanation": "Durante un cambio de estado, la energía absorbida puede emplearse en modificar la organización y las interacciones entre partículas, mientras la temperatura permanece constante.",
     "optionFeedback": [
-      "Correcta: durante un cambio de estado puede mantenerse la temperatura mientras se absorbe energía.",
-      "La sustancia puede seguir recibiendo calor.",
-      "La masa no se transforma en temperatura.",
-      "No hay evidencia de falla del instrumento."
-    ]
+      "Correcta: describe la meseta característica de un cambio de estado de una sustancia pura bajo presión constante.",
+      "El enunciado indica que el calentamiento continúa durante el intervalo.",
+      "La masa no se transforma en temperatura; son magnitudes físicas diferentes.",
+      "El funcionamiento del termómetro fue verificado y la meseta puede tener una explicación física."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-09",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "Una célula se coloca en una solución muy concentrada de sal. ¿Qué proceso explica que pierda agua?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CÉLULAS EN MEDIOS DE DIFERENTE CONCENTRACIÓN | Movimiento de agua\n\nEn una práctica se colocan células vegetales en una solución cuya concentración de solutos es mayor que la del interior celular. Después de un tiempo, se observa que parte del contenido celular se retrae respecto de la pared celular. El grupo debe relacionar la observación con el movimiento de agua a través de la membrana semipermeable.",
+    "question": "¿Qué proceso explica principalmente el movimiento de agua observado?",
     "options": [
       {
         "letter": "A",
-        "text": "Ósmosis hacia el medio de mayor concentración de solutos."
+        "text": "La fotosíntesis, que consume agua para producir glucosa."
       },
       {
         "letter": "B",
-        "text": "Fotosíntesis acelerada."
+        "text": "La ósmosis, mediante la cual el agua se desplaza hacia el medio con mayor concentración efectiva de solutos."
       },
       {
         "letter": "C",
-        "text": "Difusión de sales hacia el núcleo únicamente."
+        "text": "La respiración celular, que expulsa toda el agua al exterior."
       },
       {
         "letter": "D",
-        "text": "Respiración celular externa."
+        "text": "La difusión de proteínas desde el núcleo hacia la pared celular."
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: el agua se desplaza a través de la membrana hacia el medio más concentrado.",
+    "correct": "B",
+    "explanation": "En un medio hipertónico, el agua sale de la célula por ósmosis. La pérdida de agua puede producir plasmólisis en células vegetales.",
     "optionFeedback": [
-      "Correcta: el agua se desplaza a través de la membrana hacia el medio más concentrado.",
-      "La fotosíntesis no explica el movimiento de agua.",
-      "La descripción no corresponde al proceso osmótico.",
-      "La respiración no explica la pérdida de agua."
-    ]
+      "La fotosíntesis no explica el movimiento de agua a través de la membrana en esta situación.",
+      "Correcta: el agua se desplaza por ósmosis hacia el medio externo más concentrado.",
+      "La respiración celular no es el mecanismo que explica la salida osmótica de agua.",
+      "La situación describe movimiento de agua, no difusión de proteínas."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-10",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "Un circuito tiene una resistencia de 6 ohmios y una corriente de 2 amperios. Según la ley de Ohm, ¿cuál es el voltaje?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CIRCUITO ELÉCTRICO | Aplicación de la ley de Ohm\n\nEn una práctica de electricidad se conecta una resistencia de 6 ohmios a una fuente de voltaje. Un amperímetro registra una corriente de 2 amperios y se supone que el elemento se comporta como una resistencia óhmica en las condiciones del ensayo. El grupo utiliza la relación entre voltaje, corriente y resistencia para calcular la diferencia de potencial.",
+    "question": "¿Cuál es el voltaje aplicado a la resistencia?",
     "options": [
       {
         "letter": "A",
@@ -331,13 +340,14 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: V=I×R=2×6=12 V.",
+    "explanation": "Por la ley de Ohm, V=I×R. Entonces V=2 A×6 Ω=12 V.",
     "optionFeedback": [
-      "3 V sería dividir resistencia entre corriente.",
-      "8 V resulta de sumar los valores.",
-      "Correcta: V=I×R=2×6=12 V.",
-      "18 V no corresponde al producto."
-    ]
+      "3 V se obtiene al dividir 6 entre 2, operación que no corresponde a V=I×R.",
+      "8 V es la suma de corriente y resistencia, magnitudes que no se suman para hallar voltaje.",
+      "Correcta: el producto de 2 amperios por 6 ohmios es 12 voltios.",
+      "18 V no corresponde al producto de los datos suministrados."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-11",
