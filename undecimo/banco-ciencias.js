@@ -1067,11 +1067,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "48 J"
+        "text": "24 J"
       },
       {
         "letter": "C",
-        "text": "48 J"
+        "text": "36 J"
       },
       {
         "letter": "D",
@@ -1445,7 +1445,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "55 J"
+        "text": "50 J"
       },
       {
         "letter": "D",
