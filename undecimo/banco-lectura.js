@@ -622,10 +622,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: Comparar mediciones equivalentes permite valorar cambios y evitar confundir actividades con resultados.",
     "optionFeedback": [
-      "Correcta: Comparar mediciones equivalentes permite valorar cambios y evitar confundir actividades con resultados.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: comparar hábitos antes y después con los mismos criterios permite identificar cambios.",
+      "Los afiches muestran difusión de la campaña, pero no indican si cambiaron los hábitos lectores.",
+      "La opinión del coordinador puede aportar una perspectiva, pero no sustituye una medición comparable.",
+      "Las fotografías documentan la inauguración, no permiten establecer cambios en la lectura."
     ],
     "competency": "Sentido global"
   },
@@ -657,10 +657,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: Responder una objeción permite mostrar que la tesis fue examinada frente a otra perspectiva.",
     "optionFeedback": [
-      "Correcta: Responder una objeción permite mostrar que la tesis fue examinada frente a otra perspectiva.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: responder una objeción muestra que la propuesta considera otras perspectivas y fortalece su defensa.",
+      "Cambiar de tema no responde a la objeción ni contribuye a sustentar la propuesta.",
+      "Una descripción neutral no explica cómo la autora responde a una postura contraria.",
+      "El texto no elimina la evidencia; la respuesta a la objeción forma parte de la argumentación."
     ],
     "competency": "Sentido global"
   },
@@ -692,10 +692,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: La correlación no basta para establecer causalidad; se deben estudiar otras variables y mecanismos.",
     "optionFeedback": [
-      "Correcta: La correlación no basta para establecer causalidad; se deben estudiar otras variables y mecanismos.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: los datos muestran una asociación, pero no bastan para probar que una variable cause la otra.",
+      "La investigación no demuestra causalidad; podrían intervenir otros factores.",
+      "Una observación en un grupo no permite establecer una ley universal.",
+      "Sí es posible comparar las variables; lo que debe evitarse es afirmar una causa sin evidencia suficiente."
     ],
     "competency": "Sentido global"
   },
@@ -727,10 +727,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: «Sin embargo» introduce una oposición o matiz frente a la idea anterior.",
     "optionFeedback": [
-      "Correcta: «Sin embargo» introduce una oposición o matiz frente a la idea anterior.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: «No obstante» introduce un contraste o una concesión respecto de la idea anterior.",
+      "No presenta una lista de ejemplos, sino una precisión que contrasta con lo dicho antes.",
+      "No cierra el razonamiento por sí solo; introduce una idea que matiza la anterior.",
+      "No expresa la causa de la medida; señala una oposición o reserva."
     ],
     "competency": "Contenidos locales"
   },
@@ -762,10 +762,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: Conocer origen y método de los datos permite valorar su verificabilidad y credibilidad.",
     "optionFeedback": [
-      "Correcta: Conocer origen y método de los datos permite valorar su verificabilidad y credibilidad.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: identificar quién produjo los datos y cómo se obtuvieron permite comprobar su origen y confiabilidad.",
+      "La extensión del titular no permite verificar la procedencia de las cifras.",
+      "El tamaño de las fotografías no informa sobre el método de recopilación.",
+      "Los colores son decisiones de diseño y no permiten establecer si los datos son confiables."
     ],
     "competency": "Reflexión y evaluación"
   },
@@ -797,10 +797,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: La estructura avanza desde la situación problemática hacia sus causas y alternativas.",
     "optionFeedback": [
-      "Correcta: La estructura avanza desde la situación problemática hacia sus causas y alternativas.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: el informe presenta una situación problemática, explica sus causas y propone acciones para atenderla.",
+      "No ofrece pasos ordenados para ejecutar una tarea; organiza una explicación sobre un problema.",
+      "No desarrolla personajes ni una historia ficticia.",
+      "No compara obras literarias; mantiene el foco en el deterioro del río y su recuperación."
     ],
     "competency": "Sentido global"
   },
@@ -832,10 +832,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: El grupo consultado no necesariamente representa a quienes no usan la aplicación.",
     "optionFeedback": [
-      "Correcta: El grupo consultado no necesariamente representa a quienes no usan la aplicación.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: consultar solo usuarios de una aplicación excluye otros grupos y puede producir una muestra sesgada.",
+      "El problema descrito no es el tipo de preguntas, sino quiénes fueron incluidos en la encuesta.",
+      "Una muestra limitada no vuelve falsos automáticamente todos los resultados; restringe su alcance.",
+      "El caso no indica fallas técnicas de la aplicación, sino una selección parcial de participantes."
     ],
     "competency": "Reflexión y evaluación"
   },
@@ -867,10 +867,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: La expresión remite a un elemento ya mencionado y evita repetirlo literalmente.",
     "optionFeedback": [
-      "Correcta: La expresión remite a un elemento ya mencionado y evita repetirlo literalmente.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: «esta iniciativa» retoma una expresión ya mencionada; es una referencia anafórica.",
+      "No exagera una característica; reemplaza una mención anterior para mantener la cohesión.",
+      "No imita un sonido; establece una referencia a información previa.",
+      "No hay repetición de sonidos al final de versos; se trata de un recurso de referencia textual."
     ],
     "competency": "Contenidos locales"
   },
@@ -902,10 +902,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: La evidencia debe poder examinarse y contrastarse, mientras la opinión expresa una valoración.",
     "optionFeedback": [
-      "Correcta: La evidencia debe poder examinarse y contrastarse, mientras la opinión expresa una valoración.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: una evidencia verificable puede consultarse y contrastarse; una opinión expresa una valoración.",
+      "Las preferencias personales caracterizan opiniones, no el respaldo verificable de las estadísticas.",
+      "El contexto y el método son necesarios para interpretar y evaluar los datos.",
+      "Que una cifra esté impresa no garantiza su verdad; debe poder comprobarse."
     ],
     "competency": "Reflexión y evaluación"
   },
@@ -937,10 +937,10 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "correct": "A",
     "explanation": "Correcta: La lectura crítica contrasta las condiciones de producción y los soportes de cada fuente.",
     "optionFeedback": [
-      "Correcta: La lectura crítica contrasta las condiciones de producción y los soportes de cada fuente.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: comparar quién habla, desde qué contexto, con qué propósito y qué pruebas aporta permite interpretar las diferencias.",
+      "La extensión de un testimonio no garantiza que sea más preciso o confiable.",
+      "Publicarse primero no convierte una versión en la más válida.",
+      "Descartar ambas fuentes impide contrastar sus perspectivas y evidencias."
     ],
     "competency": "Sentido global"
   },
