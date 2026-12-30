@@ -769,7 +769,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "D",
-        "text": "42000 J"
+        "text": "168000 J"
       }
     ],
     "correct": "A",
