@@ -381,7 +381,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
       },
       {
         "letter": "A",
-        "text": "6 m/s²"
+        "text": "3 m/s²"
       },
       {
         "letter": "B",
@@ -549,7 +549,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "6 m/s²"
+        "text": "3 m/s²"
       },
       {
         "letter": "D",
