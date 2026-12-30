@@ -1393,7 +1393,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "explanation": "Correcta: Se sustituye x por 6: 4 × 6 + 5 = 29.",
     "optionFeedback": [
       "Al sustituir x=6, se obtiene 4×6+5=29, no 33.",
-      "19 resulta de usar 4×(6−?); no se obtiene al sustituir correctamente en la función.",
+      "19 no corresponde a 4×6+5; primero se obtiene 24 y luego se suma 5.",
       "Correcta: f(6)=4×6+5=24+5=29.",
       "15 omite el factor 4 aplicado a x y no evalúa la expresión completa."
     ],
