@@ -949,33 +949,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "ANÁLISIS DE UNA FUNCIÓN | Cambio instantáneo\n\nLa altura de una planta se modela mediante la función g(x)=x²+2x, donde x representa el tiempo en una escala determinada. El equipo desea conocer la tasa de cambio instantánea cuando x=3. Para ello, utiliza la derivada de la función y evalúa el resultado en ese punto.",
-    "question": "La función g(x) = x² + 2x. ¿Cuál es su tasa de cambio instantánea en x = 3?",
+    "stimulus": "COMPARACIÓN DE MODELOS | Costos de dos proveedores\n\nDos proveedores presentan modelos para calcular el costo de un servicio según la cantidad x de unidades contratadas. El proveedor A cobra Cₐ(x)=18.000+2.000x y el proveedor B cobra Cᵦ(x)=10.000+3.000x. Una estudiante afirma que A siempre es más costoso porque su tarifa fija es mayor. El equipo debe evaluar esa afirmación considerando también el costo variable.",
+    "question": "¿Cuál argumento permite determinar correctamente cuándo el proveedor A resulta más costoso?",
     "options": [
       {
         "letter": "A",
-        "text": 8
+        "text": "A es más costoso para cualquier cantidad porque su tarifa fija es mayor."
       },
       {
         "letter": "B",
-        "text": "15"
+        "text": "A es más costoso cuando x es menor que 8, porque antes del punto de igualdad su costo total es mayor."
       },
       {
         "letter": "C",
-        "text": "6"
+        "text": "B siempre es más costoso porque cobra más por unidad."
       },
       {
         "letter": "D",
-        "text": "10"
+        "text": "Los dos proveedores cobran lo mismo para cualquier valor de x."
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: La derivada es g'(x)=2x+2; al evaluar en 3 se obtiene 8.",
+    "correct": "B",
+    "explanation": "Al igualar los modelos 18.000+2.000x=10.000+3.000x, se obtiene x=8. La diferencia Cₐ−Cᵦ=8.000−1.000x es positiva si x<8; por eso A es más costoso antes del punto de igualdad.",
     "optionFeedback": [
-      "Correcta: La derivada es g'(x)=2x+2; al evaluar en 3 se obtiene 8.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "La tarifa fija por sí sola no determina el costo total para todas las cantidades.",
+      "Correcta: compara los modelos y reconoce que A es más costoso antes de x=8.",
+      "Una tarifa variable mayor no implica que el costo total siempre sea mayor.",
+      "Los modelos solo coinciden en x=8, no para todos los valores."
     ],
     "competency": "Argumentación"
   },
@@ -1333,34 +1333,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-39",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Álgebra y funciones",
-    "stimulus": "MODELO DE CRECIMIENTO | Tasa instantánea\n\nLa cantidad de una sustancia en un proceso experimental se representa mediante la función g(x)=x²+3x. El equipo de análisis necesita determinar la tasa de cambio instantánea en x=4, utilizando la derivada como herramienta para estudiar cómo varía el modelo en ese punto.",
-    "question": "La función g(x) = x² + 3x. ¿Cuál es su tasa de cambio instantánea en x = 4?",
+    "component": "Argumentación",
+    "stimulus": "ENCUESTA DE MOVILIDAD | Alcance de una conclusión\n\nUn grupo de estudiantes publica una encuesta en una red social escolar para conocer cómo se desplazan todos los alumnos de la institución. Responden voluntariamente 42 estudiantes, de los cuales 31 usan bicicleta. El informe concluye que la mayoría de toda la institución utiliza ese medio. Una docente revisa si el procedimiento permite generalizar el resultado.",
+    "question": "¿Cuál valoración del informe está mejor sustentada?",
     "options": [
       {
         "letter": "A",
-        "text": "28"
+        "text": "La conclusión es válida porque 31 es mayor que 21, la mitad de quienes respondieron."
       },
       {
         "letter": "B",
-        "text": 11
+        "text": "La conclusión no está suficientemente sustentada: la participación voluntaria puede producir una muestra sesgada y no garantiza representar a toda la institución."
       },
       {
         "letter": "C",
-        "text": "8"
+        "text": "La encuesta demuestra que exactamente el 73,8 % de toda la institución usa bicicleta."
       },
       {
         "letter": "D",
-        "text": "13"
+        "text": "La conclusión es válida porque toda encuesta voluntaria representa a la población."
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La derivada es g'(x)=2x+3; al evaluar en 4 se obtiene 11.",
+    "explanation": "31/42≈73,8 % describe únicamente a quienes respondieron. Al ser una muestra voluntaria, puede excluir sistemáticamente a estudiantes con otras formas de movilidad; se requiere un diseño muestral representativo para generalizar.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La derivada es g'(x)=2x+3; al evaluar en 4 se obtiene 11.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "El porcentaje de quienes respondieron no demuestra que la muestra represente a toda la institución.",
+      "Correcta: distingue el resultado de la muestra de una conclusión sobre toda la población y reconoce el posible sesgo de selección.",
+      "El 73,8 % corresponde a las respuestas recibidas, no necesariamente a toda la institución.",
+      "La participación voluntaria puede generar sesgo; no garantiza representatividad."
     ],
     "competency": "Argumentación"
   },
@@ -1403,34 +1403,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-41",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Interpretación y representación",
-    "stimulus": "ECUACIÓN CUADRÁTICA | Dimensiones de un terreno\n\nUn modelo geométrico conduce a la ecuación x²−11x+28=0 para determinar una dimensión desconocida. Las soluciones deben cumplir que su suma sea 11 y su producto 28. El equipo compara las parejas propuestas para identificar cuáles satisfacen simultáneamente ambas condiciones.",
-    "question": "La ecuación x² − 11x + 28 = 0 tiene como raíces:",
+    "component": "Argumentación",
+    "stimulus": "RAÍCES DE UN MODELO | Verificación de soluciones\n\nUn equipo obtiene la ecuación x²−6x+5=0 para representar dos dimensiones relacionadas. Una integrante propone que las soluciones son 1 y 5. Otro estudiante señala que basta con que la suma sea 6. El grupo acuerda comprobar la propuesta usando las relaciones entre las raíces, su suma y su producto.",
+    "question": "¿Qué justificación demuestra que 1 y 5 son las raíces de la ecuación?",
     "options": [
       {
         "letter": "A",
-        "text": "4 y 8"
+        "text": "Porque su suma es 6 y su producto es 5, por lo que satisfacen las relaciones de la ecuación."
       },
       {
         "letter": "B",
-        "text": "5 y 7"
+        "text": "Porque su diferencia es 4, que coincide con el coeficiente de x."
       },
       {
         "letter": "C",
-        "text": "4 y 7"
+        "text": "Porque ambas raíces deben ser positivas en toda ecuación cuadrática."
       },
       {
         "letter": "D",
-        "text": "3 y 6"
+        "text": "Porque el término independiente siempre es igual a la suma de las raíces."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: La suma de las raíces es 11 y su producto es 28.",
+    "correct": "A",
+    "explanation": "Para x²−6x+5=0, la suma de las raíces debe ser 6 y el producto 5. Los números 1 y 5 cumplen ambas condiciones; además, (x−1)(x−5)=0.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La suma de las raíces es 11 y su producto es 28.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: comprueba simultáneamente la suma y el producto, o equivalentemente la factorización.",
+      "La diferencia entre las raíces no corresponde al coeficiente de x.",
+      "Una ecuación cuadrática no tiene necesariamente dos raíces positivas.",
+      "En esta ecuación, 5 es el producto de las raíces, no su suma."
     ],
     "competency": "Argumentación"
   },
@@ -1474,33 +1474,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "PRESUPUESTO DE COMPRA | Descuento del veinte por ciento\n\nUna institución compra materiales cuyo valor total antes de la promoción es de $200.000. El proveedor ofrece un descuento del 20 % sobre el precio inicial. La persona responsable debe establecer cuánto se ahorra y cuál será el valor final que debe registrar en el presupuesto.",
-    "question": "Un producto de $200.000 tiene un descuento del 20 %. ¿Cuál es el precio final?",
+    "stimulus": "DESCUENTOS SUCESIVOS | Compra de equipos\n\nUn equipo cuesta inicialmente $500.000. El almacén aplica primero un descuento del 20 % y, sobre el precio ya rebajado, ofrece un descuento adicional del 10 %. Un comprador afirma que los descuentos equivalen a una rebaja total del 30 %, porque 20+10=30. La persona encargada debe verificar si esa suma representa correctamente el precio final.",
+    "question": "¿Cuál es la evaluación correcta del argumento del comprador?",
     "options": [
       {
         "letter": "A",
-        "text": "$199.980"
+        "text": "Es correcto: los porcentajes siempre se suman aunque se apliquen en momentos distintos."
       },
       {
         "letter": "B",
-        "text": "$240.000"
+        "text": "Es incorrecto: el precio final es $360.000, equivalente a un descuento total del 28 %."
       },
       {
         "letter": "C",
-        "text": "$160.000"
+        "text": "Es incorrecto: el precio final es $350.000, equivalente a un descuento del 30 %."
       },
       {
         "letter": "D",
-        "text": "$40.000"
+        "text": "Es correcto: el segundo descuento se calcula sobre el precio original."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: Se calcula el descuento y se resta al precio inicial.",
+    "correct": "B",
+    "explanation": "Después del primer descuento queda 500.000×0,80=$400.000. El segundo deja 400.000×0,90=$360.000. La reducción es $140.000, es decir, 28 % del precio original.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Se calcula el descuento y se resta al precio inicial.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Los porcentajes sucesivos se aplican sobre bases distintas; no se suman directamente.",
+      "Correcta: calcula cada rebaja sobre el precio vigente y obtiene un descuento efectivo del 28 %.",
+      "$350.000 correspondería a restar el 30 % directamente, lo cual no representa la segunda rebaja sobre el precio reducido.",
+      "El enunciado especifica que el segundo descuento se aplica al precio ya rebajado."
     ],
     "competency": "Argumentación"
   },
@@ -1508,34 +1508,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-44",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Álgebra y funciones",
-    "stimulus": "EXPERIMENTO CON FICHAS | Probabilidad de un color\n\nEn una bolsa hay nueve fichas de igual tamaño: cuatro rojas y cinco azules. Una persona extrae una ficha al azar. Como cada ficha tiene la misma posibilidad de ser seleccionada, la probabilidad del evento se calcula comparando el número de casos favorables con el total de fichas.",
-    "question": "En una caja hay 4 fichas rojas y 5 azules. ¿Cuál es la probabilidad de extraer una roja?",
+    "component": "Argumentación",
+    "stimulus": "EXTRACCIÓN SIN REEMPLAZO | Experimento aleatorio\n\nUna bolsa contiene 3 fichas rojas y 2 azules. Se extrae una ficha roja y no se devuelve a la bolsa. Antes de realizar una segunda extracción, dos estudiantes discuten la probabilidad de obtener nuevamente una ficha roja. Uno afirma que sigue siendo 3/5 porque la composición inicial no cambia; el otro sostiene que debe actualizarse el total de fichas.",
+    "question": "¿Qué razonamiento es correcto para la segunda extracción?",
     "options": [
       {
         "letter": "A",
-        "text": "5/9"
+        "text": "La probabilidad es 3/5 porque siempre se utiliza la cantidad inicial."
       },
       {
         "letter": "B",
-        "text": "1/9"
+        "text": "La probabilidad es 2/4=1/2, porque quedan dos rojas entre cuatro fichas."
       },
       {
         "letter": "C",
-        "text": "4/9"
+        "text": "La probabilidad es 3/4 porque quedan cuatro fichas."
       },
       {
         "letter": "D",
-        "text": "4/5"
+        "text": "La probabilidad es 2/5 porque se retiró una ficha roja."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: La probabilidad corresponde a casos favorables sobre el total: 4 de 9.",
+    "correct": "B",
+    "explanation": "Como la primera ficha roja no se devuelve, quedan 2 rojas y 2 azules: 4 fichas. La probabilidad de roja en la segunda extracción es 2/4=1/2.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La probabilidad corresponde a casos favorables sobre el total: 4 de 9.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Esta razón corresponde a la composición antes de la primera extracción.",
+      "Correcta: actualiza tanto los casos favorables como el total después de retirar una ficha roja.",
+      "El total restante es cuatro, pero los casos favorables son dos, no tres.",
+      "El denominador también debe actualizarse porque ahora hay cuatro fichas."
     ],
     "competency": "Argumentación"
   },
@@ -1543,34 +1543,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-45",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Estadística y probabilidad",
-    "stimulus": "PROMEDIO DE CALIFICACIONES | Registro de actividades\n\nEn cinco actividades de una asignatura, un estudiante obtuvo 5, 6, 7, 6 y 6. El informe académico requiere calcular la media aritmética, suponiendo que las cinco actividades tienen la misma ponderación y que cada calificación se suma antes de dividir por el número de registros.",
-    "question": "Las calificaciones de cinco actividades son 5, 6, 7, 6, 6. ¿Cuál es el promedio?",
+    "component": "Argumentación",
+    "stimulus": "DATOS CON VALOR EXTREMO | Análisis de resultados\n\nCinco tiempos de espera, en minutos, registrados en una oficina fueron 4, 5, 5, 6 y 30. Un informe quiere describir el tiempo habitual. Un estudiante propone usar la media porque incorpora todos los datos; otro propone la mediana porque el último registro es mucho mayor que los demás. El equipo debe escoger la medida más representativa para ese propósito.",
+    "question": "¿Qué argumento justifica mejor utilizar la mediana?",
     "options": [
       {
         "letter": "A",
-        "text": "6.2"
+        "text": "La mediana es 5 minutos y se ve menos afectada por el valor extremo de 30."
       },
       {
         "letter": "B",
-        "text": "7"
+        "text": "La media es 5 minutos y siempre coincide con el dato central."
       },
       {
         "letter": "C",
-        "text": "6.0"
+        "text": "La mediana es 10 minutos porque se suman los datos y se divide entre cinco."
       },
       {
         "letter": "D",
-        "text": "5"
+        "text": "La media debe usarse siempre porque ningún dato puede influir demasiado en ella."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: Se suman las cinco calificaciones (30) y se divide entre 5.",
+    "correct": "A",
+    "explanation": "Ordenados los datos, el valor central es 5. La media es 10 minutos, elevada por el registro extremo de 30; para describir el tiempo habitual en este conjunto, la mediana es más resistente.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Se suman las cinco calificaciones (30) y se divide entre 5.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: identifica el valor central y explica por qué es resistente al dato extremo.",
+      "5 es la mediana; la media se calcula sumando y dividiendo, y aquí vale 10.",
+      "Ese procedimiento calcula la media, que es 10, no la mediana.",
+      "La media sí puede verse afectada considerablemente por valores extremos."
     ],
     "competency": "Argumentación"
   },
@@ -1578,34 +1578,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-46",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Interpretación y representación",
-    "stimulus": "SECUENCIA DE PRODUCCIÓN | Incremento constante\n\nUna máquina produce 6 piezas durante el primer ciclo. En cada ciclo siguiente, la producción aumenta en 5 piezas respecto del ciclo anterior. Si la regularidad se mantiene, el equipo de planeación necesita conocer la cantidad correspondiente al octavo ciclo.",
-    "question": "Una sucesión aritmética inicia en 6 y aumenta 5 en cada término. ¿Cuál es el término 8?",
+    "component": "Argumentación",
+    "stimulus": "DOS PLANES DE AHORRO | Comparación de progresiones\n\nDos planes registran aportes semanales. En el plan A se ahorran $10.000 la primera semana y el aporte aumenta $2.000 cada semana. En el plan B se ahorran $4.000 la primera semana y el aporte aumenta $4.000 cada semana. Un estudiante afirma que el plan A siempre produce mayores aportes porque comienza con una cantidad más alta.",
+    "question": "¿Cuál argumento permite evaluar correctamente esa afirmación en la quinta semana?",
     "options": [
       {
         "letter": "A",
-        "text": "46"
+        "text": "A es mayor: aporta $18.000, mientras B aporta $20.000."
       },
       {
         "letter": "B",
-        "text": "36"
+        "text": "B es mayor: aporta $20.000, mientras A aporta $18.000; el aumento semanal también debe considerarse."
       },
       {
         "letter": "C",
-        "text": "41"
+        "text": "A y B aportan lo mismo porque ambos aumentan cada semana."
       },
       {
         "letter": "D",
-        "text": "51"
+        "text": "A es mayor porque su aporte inicial supera al de B."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
+    "correct": "B",
+    "explanation": "Semana 5 del plan A: 10.000+4×2.000=$18.000. Plan B: 4.000+4×4.000=$20.000. Aunque A inicia más alto, B crece más rápidamente y lo supera en la quinta semana.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Los valores están intercambiados: A aporta $18.000 y B $20.000.",
+      "Correcta: compara los términos de la quinta semana y tiene en cuenta tanto el inicio como el incremento.",
+      "Que ambos aumenten no significa que sus aportes sean iguales.",
+      "El valor inicial no basta para comparar términos posteriores cuando las diferencias son distintas."
     ],
     "competency": "Argumentación"
   },
@@ -1613,34 +1613,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-47",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Formulación y ejecución",
-    "stimulus": "GEOMETRÍA Y MEDICIÓN | Superficie de una fuente\n\nUna fuente del parque tiene forma circular y un radio de 4 metros. Para estimar la cantidad de material necesario para cubrir su superficie, se utiliza π aproximado a 3,14 y la fórmula que relaciona el área con el cuadrado del radio.",
-    "question": "Un círculo tiene radio 4 cm. Usando π = 3,14, ¿cuál es su área aproximada?",
+    "component": "Argumentación",
+    "stimulus": "AMPLIACIÓN DE UNA FUENTE | Efecto sobre el área\n\nUn arquitecto propone duplicar el radio de una fuente circular para ampliar su superficie. Una persona afirma que, si el radio se duplica, el área también se duplica. Otra recuerda que el área de un círculo depende del cuadrado del radio. Se requiere justificar cuál afirmación describe el cambio real sin necesidad de conocer el radio inicial.",
+    "question": "Si el radio se duplica, ¿qué ocurre con el área y por qué?",
     "options": [
       {
         "letter": "A",
-        "text": "25.12 cm²"
+        "text": "Se duplica, porque el área es proporcional al radio."
       },
       {
         "letter": "B",
-        "text": "12.56 cm²"
+        "text": "Se cuadruplica, porque π(2r)²=4πr²."
       },
       {
         "letter": "C",
-        "text": "50.24 cm²"
+        "text": "Se triplica, porque se agrega una vez el radio original."
       },
       {
         "letter": "D",
-        "text": "100.48 cm²"
+        "text": "No cambia, porque π permanece constante."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: El área es πr² = 3,14 × 4² = 50.24 cm².",
+    "correct": "B",
+    "explanation": "El área inicial es πr². Con radio 2r, el área es π(2r)²=4πr²; por tanto, queda cuatro veces mayor.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: El área es πr² = 3,14 × 4² = 50.24 cm².",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Confunde una relación lineal con la dependencia cuadrática del área.",
+      "Correcta: al elevar 2r al cuadrado, el factor multiplicador es 4.",
+      "No existe una operación que produzca un factor 3 en esta transformación.",
+      "Aunque π no cambia, el radio sí cambia y aparece elevado al cuadrado."
     ],
     "competency": "Argumentación"
   },
@@ -1649,33 +1649,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "SISTEMA DE ECUACIONES | Dos valores desconocidos\n\nEn una situación de inventario, dos cantidades x e y cumplen dos condiciones: al sumarlas se obtiene 16 y al restar la segunda de la primera se obtiene 4. Para determinar el valor de x, se deben combinar las dos ecuaciones y verificar que la solución satisfaga ambas relaciones.",
-    "question": "En un sistema se cumple x + y = 16 y x − y = 4. ¿Cuál es el valor de x?",
+    "stimulus": "VERIFICACIÓN DE UN SISTEMA | Inventario de dos productos\n\nEn un almacén, las cantidades x e y de dos productos cumplen estas condiciones: x+y=16 y x−y=4. Una persona propone la pareja (10,6) y otra propone (9,7). El responsable no quiere aceptar una solución por intuición; solicita comprobar cuál pareja satisface simultáneamente las dos ecuaciones.",
+    "question": "¿Cuál pareja es solución del sistema y qué comprobación la valida?",
     "options": [
       {
         "letter": "A",
-        "text": "6"
+        "text": "(10,6), porque 10+6=16 y 10−6=4."
       },
       {
         "letter": "B",
-        "text": "16"
+        "text": "(9,7), porque 9+7=16 y 9−7=2."
       },
       {
         "letter": "C",
-        "text": "10"
+        "text": "(8,8), porque su suma es 16."
       },
       {
         "letter": "D",
-        "text": "9"
+        "text": "(12,4), porque su diferencia es 8."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: Al sumar las ecuaciones se obtiene 2x = 20, por lo que x = 10.",
+    "correct": "A",
+    "explanation": "La pareja (10,6) cumple las dos condiciones: suma 16 y diferencia 4. La pareja (9,7) cumple la suma, pero su diferencia es 2.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Al sumar las ecuaciones se obtiene 2x = 20, por lo que x = 10.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: verifica ambas ecuaciones, no solo una de ellas.",
+      "Aunque la suma es 16, la diferencia no es 4.",
+      "Cumple la suma, pero su diferencia es 0.",
+      "La diferencia indicada no coincide con 4 y la suma tampoco es 16."
     ],
     "competency": "Argumentación"
   },
@@ -1683,34 +1683,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-49",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Álgebra y funciones",
-    "stimulus": "RECORRIDO POR CARRETERA | Rapidez media\n\nUn vehículo de carga recorre 180 kilómetros en un trayecto de 4 horas. Se supone que la rapidez se mantiene constante para este ejercicio. El equipo de logística necesita calcular la rapidez media, expresada en kilómetros por hora, a partir de la relación entre distancia y tiempo.",
-    "question": "Un vehículo recorre 180 km en 4 horas a rapidez constante. ¿Cuál es su rapidez media?",
+    "component": "Argumentación",
+    "stimulus": "RAPIDEZ EN DOS TRAMOS | Interpretación de un recorrido\n\nUn vehículo recorre 60 km en la primera hora y 40 km en la segunda hora. Un informe calcula la rapidez media de todo el viaje promediando 60 y 40, y obtiene 50 km/h. Otro equipo señala que la rapidez media debe calcularse con la distancia total y el tiempo total. Se debe evaluar si ambos procedimientos coinciden en este caso y por qué.",
+    "question": "¿Cuál justificación define correctamente la rapidez media del recorrido completo?",
     "options": [
       {
         "letter": "A",
-        "text": "720 km/h"
+        "text": "Es 50 km/h, porque la distancia total es 100 km y el tiempo total es 2 h; aquí coincide con el promedio de las dos rapideces por durar igual tiempo cada tramo."
       },
       {
         "letter": "B",
-        "text": "55 km/h"
+        "text": "Es 100 km/h, porque se suman las rapideces de ambos tramos."
       },
       {
         "letter": "C",
-        "text": "45 km/h"
+        "text": "Es 40 km/h, porque debe utilizarse la rapidez menor para todo el viaje."
       },
       {
         "letter": "D",
-        "text": "0.022222222222222223 km/h"
+        "text": "Es 60 km/h, porque el primer tramo determina la rapidez del recorrido completo."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: La rapidez media es distancia dividida entre tiempo: 180 ÷ 4 = 45 km/h.",
+    "correct": "A",
+    "explanation": "La rapidez media es distancia total/tiempo total=(60+40)/(1+1)=100/2=50 km/h. Coincide con el promedio aritmético de 60 y 40 porque los dos tramos tuvieron igual duración.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La rapidez media es distancia dividida entre tiempo: 180 ÷ 4 = 45 km/h.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: usa la definición general y explica por qué el promedio simple coincide en este caso particular.",
+      "Sumar las rapideces no produce la rapidez media del recorrido.",
+      "La rapidez menor no representa por sí sola el viaje completo.",
+      "El primer tramo no determina por sí solo la rapidez media de todo el recorrido."
     ],
     "competency": "Argumentación"
   },
@@ -1718,34 +1718,34 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "id": "D11-MA-50",
     "grade": "Undécimo",
     "area": "Matemáticas",
-    "component": "Estadística y probabilidad",
-    "stimulus": "ANÁLISIS DE UNA FUNCIÓN | Tasa de cambio instantánea\n\nEn un modelo de crecimiento, una variable se representa mediante la función g(x)=x²+4x. Para estudiar cómo cambia el valor del modelo alrededor de x=5, se solicita calcular la tasa de cambio instantánea mediante la derivada y evaluar esa expresión en el punto indicado.",
-    "question": "La función g(x) = x² + 4x. ¿Cuál es su tasa de cambio instantánea en x = 5?",
+    "component": "Argumentación",
+    "stimulus": "INTERPRETACIÓN DE LA DERIVADA | Producción de una planta\n\nLa cantidad estimada de producción de una planta se modela mediante P(t)=t²+4t, donde t se mide en semanas y P en unidades. En t=5, la derivada vale P'(5)=14. Un estudiante interpreta que esto significa que la planta tiene 14 unidades en la quinta semana; otro afirma que expresa la rapidez instantánea con que cambia la producción en ese momento.",
+    "question": "¿Cuál interpretación de P'(5)=14 es matemáticamente adecuada?",
     "options": [
       {
         "letter": "A",
-        "text": "45"
+        "text": "La producción acumulada en la quinta semana es exactamente 14 unidades."
       },
       {
         "letter": "B",
-        "text": "10"
+        "text": "En torno a la quinta semana, la producción cambia instantáneamente a razón de 14 unidades por semana, según el modelo."
       },
       {
         "letter": "C",
-        "text": 14
+        "text": "La producción aumenta 14 unidades en cada una de las cinco semanas anteriores."
       },
       {
         "letter": "D",
-        "text": "16"
+        "text": "La producción total durante las cinco semanas es 14 unidades."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: La derivada es g'(x)=2x+4; al evaluar en 5 se obtiene 14.",
+    "correct": "B",
+    "explanation": "La derivada representa la tasa de cambio instantánea de P respecto del tiempo. Sus unidades son unidades de producción por semana; no representa el valor acumulado P(5).",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La derivada es g'(x)=2x+4; al evaluar en 5 se obtiene 14.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Confunde la derivada con el valor de la función; P(5)=45.",
+      "Correcta: interpreta la derivada como tasa instantánea y expresa las unidades adecuadas.",
+      "Una tasa instantánea en t=5 no describe el incremento de cada semana anterior.",
+      "La derivada no representa la suma acumulada de producción."
     ],
     "competency": "Argumentación"
   }
