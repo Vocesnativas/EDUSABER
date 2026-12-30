@@ -459,35 +459,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "CALIDAD DEL AGUA | Interpretación del pH\n\nEn una salida de campo, un equipo mide el pH de una muestra de agua de una quebrada y obtiene un valor de 4. La escala de pH permite comparar la acidez o basicidad de soluciones acuosas. Para interpretar el dato, los estudiantes recuerdan que un valor de 7 se considera neutro en condiciones habituales.",
-    "question": "¿Cómo se clasifica la muestra según el valor medido?",
+    "stimulus": "CALIDAD DEL AGUA | Procedimiento para medir el pH\n\nEn una salida de campo, un equipo recoge una muestra de agua de una quebrada y desea determinar su pH. Cuenta con un medidor digital, soluciones de calibración y recipientes limpios. Para que el resultado sea confiable, debe evitar contaminación entre muestras y comprobar que el instrumento mida correctamente.",
+    "question": "¿Qué procedimiento ofrece una medición de pH más confiable?",
     "options": [
       {
         "letter": "A",
-        "text": "Ácida."
+        "text": "Calibrar el medidor con soluciones de referencia, enjuagar el electrodo entre mediciones y repetir la lectura de la muestra."
       },
       {
         "letter": "B",
-        "text": "Neutra."
+        "text": "Introducir el electrodo en varias muestras sin enjuagarlo y registrar solo el primer número que aparezca."
       },
       {
         "letter": "C",
-        "text": "Básica."
+        "text": "Estimar el pH observando el color del agua sin utilizar un indicador ni un instrumento."
       },
       {
         "letter": "D",
-        "text": "No puede clasificarse sin conocer su color."
+        "text": "Cambiar la calibración hasta obtener el valor que el equipo esperaba encontrar."
       }
     ],
     "correct": "A",
-    "explanation": "Un pH menor que 7 indica una solución ácida; por tanto, un valor de 4 corresponde a una muestra ácida.",
+    "explanation": "La calibración con soluciones de referencia verifica el instrumento; el enjuague reduce la contaminación cruzada y repetir la lectura permite valorar la consistencia del resultado.",
     "optionFeedback": [
-      "Correcta: pH=4 está por debajo de 7; la muestra es ácida.",
-      "Una solución neutra tiene pH cercano a 7, no 4.",
-      "Una solución básica presenta pH superior a 7; el dato medido está por debajo.",
-      "El pH permite clasificar la acidez sin necesitar el color de la muestra."
+      "Correcta: combina calibración, prevención de contaminación y repetición para mejorar la confiabilidad.",
+      "No enjuagar el electrodo puede contaminar las muestras y alterar las lecturas posteriores.",
+      "El color por sí solo no permite determinar cuantitativamente el pH.",
+      "Ajustar el instrumento para obtener un resultado esperado introduce sesgo y no constituye una medición válida."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-15",
