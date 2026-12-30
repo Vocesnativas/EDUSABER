@@ -4,7 +4,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "En un municipio, la alcaldía informa que un programa de acompañamiento escolar habría reducido la deserción. Para sustentar el anuncio, publica fotografías de las actividades y testimonios de sus organizadores, pero no presenta resultados comparables.",
     "question": "Una alcaldía afirma que un programa redujo la deserción escolar. ¿Qué evidencia permite evaluar mejor esa afirmación?",
     "options": [
       {
@@ -38,7 +38,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "En una columna sobre transporte sostenible, la autora plantea una postura, aporta datos de movilidad y luego responde a quienes consideran que la propuesta es demasiado costosa. El texto desarrolla las razones en ese orden.",
     "question": "Un autor presenta una tesis, aporta datos y responde a una objeción. ¿Qué estructura predomina?",
     "options": [
       {
@@ -72,7 +72,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Una infografía escolar afirma que el 78 % de los jóvenes prefiere estudiar con recursos digitales. No informa cuántas personas participaron, cómo fueron seleccionadas ni cuándo se realizó la consulta.",
     "question": "Una infografía presenta porcentajes sin indicar muestra ni método de selección. ¿Qué debe cuestionarse?",
     "options": [
       {
@@ -106,7 +106,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Un editorial propone ampliar las ciclorrutas de una ciudad. Sostiene que pueden reducir emisiones y facilitar el desplazamiento entre barrios residenciales y centros educativos.",
     "question": "Un editorial sostiene que deben ampliarse las ciclorrutas porque reducen emisiones y conectan barrios con centros de estudio. ¿Cuál es su tesis?",
     "options": [
       {
@@ -140,7 +140,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Un informe compara los ingresos promedio de dos municipios y concluye que sus habitantes tienen condiciones económicas similares. No muestra cómo se distribuyen los ingresos entre los distintos grupos de población.",
     "question": "Un informe compara dos municipios y solo presenta el ingreso promedio. ¿Qué dato adicional permite estudiar mejor la desigualdad?",
     "options": [
       {
@@ -174,7 +174,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "En un artículo sobre una nueva norma, el periodista entrevista únicamente a funcionarios que la respaldan. No incluye las observaciones de ciudadanos, especialistas ni sectores afectados.",
     "question": "Un artículo cita solo a quienes apoyan una medida y omite a quienes la cuestionan. ¿Cuál es su limitación?",
     "options": [
       {
@@ -208,7 +208,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Un gráfico muestra que las ventas de una tienda aumentaron durante tres meses, periodo en el que también se difundió una campaña publicitaria. El informe no examina cambios de precios, temporadas ni disponibilidad de productos.",
     "question": "Un gráfico muestra que las ventas aumentaron durante tres meses y el autor atribuye el cambio a la publicidad sin estudiar otros factores. ¿Qué evaluación es adecuada?",
     "options": [
       {
@@ -242,7 +242,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "En un ensayo sobre historia, la autora sostiene que los recuerdos compartidos por una sociedad cambian con las preguntas y experiencias de cada generación. Por eso distingue entre el pasado y las interpretaciones que se hacen de él.",
     "question": "En un ensayo se afirma: “La memoria colectiva no es una copia exacta del pasado, sino una interpretación que cada generación revisa”. ¿Qué idea desarrolla la frase?",
     "options": [
       {
@@ -276,7 +276,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Un informe ambiental comienza describiendo la contaminación de una ciénaga, explica algunas causas relacionadas con residuos y vertimientos, y termina presentando propuestas de recuperación.",
     "question": "Un texto presenta primero un problema de contaminación, luego sus causas y finalmente varias propuestas. ¿Qué organización predomina?",
     "options": [
       {
@@ -310,7 +310,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "En un debate sobre inversión pública, un participante reconoce que una obra requiere recursos importantes, pero sostiene que sus beneficios sociales pueden justificar el gasto a largo plazo.",
     "question": "Un autor escribe: “Aunque la medida parece costosa al inicio, sus beneficios a largo plazo justifican la inversión”. ¿Qué relación expresa “aunque”?",
     "options": [
       {
@@ -344,7 +344,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "Una columna afirma que el desempleo aumentó en una región y cita una cifra aislada. No identifica el periodo medido, la entidad responsable ni el documento del que obtuvo el dato.",
     "question": "Una columna cita una cifra de desempleo, pero no indica el año ni la entidad que la produjo. ¿Qué aspecto debilita el argumento?",
     "options": [
       {
@@ -378,7 +378,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "En un poema sobre el regreso al territorio, el hablante repite una misma expresión al mencionar el río, la lluvia y la esperanza. La repetición aparece al comienzo de varios versos.",
     "question": "En un poema, la repetición de “vuelve el río, vuelve la lluvia, vuelve la esperanza” produce principalmente un efecto de:",
     "options": [
       {
@@ -412,7 +412,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Un informe escolar afirma que la mayoría de estudiantes apoya una propuesta. La consulta se hizo a doce estudiantes de un solo curso, aunque la conclusión se refiere a toda la institución.",
     "question": "Un informe afirma que “la mayoría” apoya una propuesta, pero la encuesta consultó a 12 personas de una sola institución. ¿Cuál es la principal precaución?",
     "options": [
       {
@@ -446,7 +446,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Dos artículos analizan una reforma laboral. El primero destaca el posible ahorro para las empresas; el segundo examina los efectos que podrían experimentar los trabajadores y sus familias.",
     "question": "Dos textos describen una misma reforma: uno destaca el ahorro público y otro el posible impacto en trabajadores. ¿Qué lectura comparativa es más adecuada?",
     "options": [
       {
@@ -480,7 +480,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Una novela inicia contando el momento en que el personaje llega a su destino. Después reconstruye, mediante recuerdos, los acontecimientos que lo llevaron hasta allí.",
     "question": "Una narración comienza con el desenlace y luego reconstruye los hechos anteriores. ¿Qué recurso temporal utiliza?",
     "options": [
       {
@@ -514,7 +514,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "Una campaña comercial presenta un producto con el mensaje de que todas las personas del grupo ya lo utilizan y que quien no lo compre se quedará atrás. El anuncio busca influir en la decisión del público.",
     "question": "Un anuncio utiliza la frase “Todos lo hacen, no te quedes atrás” para convencer. ¿Qué estrategia persuasiva predomina?",
     "options": [
       {
@@ -548,7 +548,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Una infografía explica un problema ambiental con una secuencia de flechas: tala de árboles, pérdida de hábitats y reducción de poblaciones de animales. Las flechas conectan los hechos en ese orden.",
     "question": "En una infografía, una flecha conecta “deforestación” con “pérdida de hábitat” y luego con “disminución de especies”. ¿Qué relación representa?",
     "options": [
       {
@@ -582,7 +582,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Una biblioteca escolar implementó un plan de lectura y quiere saber si cambió el hábito lector. Para ello necesita información que permita comparar la situación de los estudiantes antes y después de la iniciativa.",
     "question": "Una biblioteca escolar desea comprobar si su plan de lectura mejoró los hábitos de los estudiantes. ¿Qué evidencia permitiría evaluar mejor el resultado?",
     "options": [
       {
@@ -616,7 +616,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "En una discusión sobre movilidad, una columnista anticipa que algunas personas consideran inviable su propuesta. Luego responde que existen experiencias de otras ciudades que permiten evaluar alternativas.",
     "question": "Durante un debate sobre movilidad, una columnista responde a una objeción antes de defender su propuesta. ¿Qué función cumple esa respuesta?",
     "options": [
       {
@@ -650,7 +650,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Un estudio registra que, en un grupo de adolescentes, cuando aumentan las horas de uso de redes sociales suelen disminuir las horas de sueño. La investigación no demuestra qué variable produce el cambio.",
     "question": "Un estudio encuentra que el tiempo dedicado a redes sociales y las horas de sueño cambian en sentido contrario. ¿Qué conclusión es prudente?",
     "options": [
       {
@@ -684,7 +684,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "En una columna de opinión se afirma que una medida puede ser útil. A continuación, el autor introduce la expresión «No obstante» y explica que su aplicación necesita ajustes.",
     "question": "En una columna se lee: «No obstante, la medida requiere ajustes». ¿Qué relación introduce «no obstante»?",
     "options": [
       {
@@ -718,7 +718,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Una noticia presenta cifras recientes sobre desempleo, pero no identifica la institución que las recopiló ni explica el procedimiento utilizado para obtenerlas.",
     "question": "Una noticia publica cifras sobre desempleo sin mencionar quién las produjo ni cómo se recopilaron. ¿Qué debe examinar el lector?",
     "options": [
       {
@@ -752,7 +752,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Un informe sobre un río describe primero el deterioro observado, luego relaciona el problema con vertimientos y acumulación de residuos, y finalmente plantea acciones de recuperación.",
     "question": "Un informe ambiental presenta primero el deterioro de un río, después sus causas y finalmente acciones para recuperarlo. ¿Qué estructura predomina?",
     "options": [
       {
@@ -786,7 +786,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Una encuesta pretende conocer la opinión de toda una ciudad sobre el transporte. Sin embargo, solo consulta a personas que utilizan una aplicación de taxis y deja por fuera a otros usuarios.",
     "question": "Una encuesta sobre transporte se aplica únicamente a quienes usan una aplicación de taxis, pero pretende representar a toda la ciudad. ¿Cuál es su limitación?",
     "options": [
       {
@@ -820,7 +820,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "En un informe sobre un programa de alimentación, el autor menciona primero la iniciativa y en la siguiente oración escribe «esta iniciativa». La expresión evita repetir el nombre completo.",
     "question": "En un informe, la expresión «esta iniciativa» retoma el programa mencionado en la oración anterior. ¿Qué recurso de cohesión se utiliza?",
     "options": [
       {
@@ -854,7 +854,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "Un editorial respalda una propuesta con cifras que provienen de un informe público identificable. El lector puede consultar el documento original y revisar cómo se obtuvieron los datos.",
     "question": "Un editorial sostiene una propuesta y la apoya con estadísticas que pueden consultarse en una fuente pública. ¿Qué distingue esa evidencia de una opinión?",
     "options": [
       {
@@ -888,7 +888,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Dos testimonios describen una protesta desde posiciones distintas: uno pertenece a un comerciante y otro a una estudiante que participó en la movilización. Ambos relatan aspectos diferentes del mismo día.",
     "question": "Dos testimonios describen de forma distinta una protesta. ¿Qué procedimiento ayuda a comprender las diferencias?",
     "options": [
       {
@@ -922,7 +922,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Un texto explica que los humedales ayudan a regular el agua y conservar especies. Después presenta ejemplos de aves, plantas y comunidades que dependen de estos ecosistemas.",
     "question": "Un autor utiliza varios casos concretos para explicar una afirmación general. ¿Qué función cumplen esos casos?",
     "options": [
       {
@@ -956,7 +956,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Un municipio asegura que sus clubes de lectura aumentaron el hábito lector. Para demostrarlo, debe aportar información que permita conocer los cambios en la lectura de los participantes.",
     "question": "Un municipio sostiene que sus clubes de lectura aumentaron el hábito lector. ¿Qué información respaldaría mejor esa afirmación?",
     "options": [
       {
@@ -990,7 +990,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "En un artículo sobre educación, el autor presenta una crítica a su propuesta de ampliar la jornada escolar. Luego explica por qué considera que esa objeción no invalida su planteamiento.",
     "question": "En un artículo sobre educación, el autor presenta una crítica y luego explica por qué mantiene su tesis. ¿Qué recurso argumentativo utiliza?",
     "options": [
       {
@@ -1024,7 +1024,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "Una investigación encuentra que dos indicadores aumentaron durante el mismo periodo. El equipo advierte que todavía no ha establecido si existe una relación causal entre ellos.",
     "question": "Dos indicadores varían al mismo tiempo en una investigación. ¿Qué se puede afirmar sin exceder la evidencia?",
     "options": [
       {
@@ -1058,7 +1058,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Un texto sostiene que la educación virtual amplía oportunidades. Después de presentar una ventaja, introduce «sin embargo» y explica que la conectividad sigue siendo una dificultad para algunas comunidades.",
     "question": "En un texto argumentativo aparece el conector «sin embargo». ¿Qué relación establece entre las ideas?",
     "options": [
       {
@@ -1092,7 +1092,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Un portal publica porcentajes sobre la opinión ciudadana, pero no señala la fecha de la consulta, el tamaño de la muestra ni la entidad que la realizó.",
     "question": "Un portal difunde porcentajes sin indicar fecha, muestra ni entidad responsable. ¿Qué aspecto debe verificarse?",
     "options": [
       {
@@ -1126,7 +1126,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Un artículo sobre transporte describe primero las dificultades para llegar al trabajo, examina las causas del problema y termina comparando varias alternativas de solución.",
     "question": "Un artículo expone una dificultad de transporte, analiza sus causas y propone alternativas. ¿Cómo se organiza?",
     "options": [
       {
@@ -1160,7 +1160,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Un sondeo sobre educación virtual consulta únicamente a estudiantes que cuentan con conexión permanente. Sus resultados se presentan como si representaran a todos los estudiantes de la región.",
     "question": "Un sondeo sobre educación virtual consulta solo a estudiantes con conexión permanente. ¿Qué problema puede afectar sus conclusiones?",
     "options": [
       {
@@ -1194,7 +1194,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "En un informe, el autor describe cómo se desarrolló una campaña de vacunación y luego utiliza la expresión «dicho proceso» para referirse a esa actividad sin repetir toda la explicación.",
     "question": "En un artículo, «dicho proceso» reemplaza una actividad explicada previamente. ¿Qué función cumple esa expresión?",
     "options": [
       {
@@ -1228,7 +1228,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Una columna defiende una política pública y acompaña su postura con cifras verificables. El lector puede contrastar esos datos con registros de una entidad independiente.",
     "question": "Una columna presenta cifras verificables para respaldar su postura. ¿Por qué esas cifras funcionan como evidencia?",
     "options": [
       {
@@ -1262,7 +1262,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Un historiador encuentra dos documentos que ofrecen versiones diferentes de una decisión política. Cada documento fue producido en una época y desde una posición institucional particular.",
     "question": "Un historiador encuentra dos versiones sobre una decisión política. ¿Qué debe comparar antes de aceptarlas?",
     "options": [
       {
@@ -1296,7 +1296,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Un texto explica que la lectura frecuente fortalece el vocabulario. Después de formular esa idea, presenta ejemplos de actividades escolares en las que los estudiantes amplían el significado de nuevas palabras.",
     "question": "En un texto explicativo, se presentan ejemplos después de una idea central. ¿Qué aportan los ejemplos?",
     "options": [
       {
@@ -1330,7 +1330,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Una institución aplicó una estrategia para fortalecer la lectura durante un semestre. Quiere saber si la estrategia produjo cambios y no solamente si se realizaron las actividades programadas.",
     "question": "Una institución implementó una estrategia para fortalecer la lectura. ¿Qué comparación permitiría valorar su efecto real?",
     "options": [
       {
@@ -1364,7 +1364,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "En un artículo sobre conservación, el autor reconoce que algunas comunidades temen perder ingresos por nuevas restricciones ambientales. Después responde que los acuerdos pueden incluir alternativas económicas sostenibles.",
     "question": "Al defender una propuesta ambiental, un autor considera una postura opuesta y responde sus razones. ¿Para qué lo hace?",
     "options": [
       {
@@ -1398,7 +1398,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "Una gráfica muestra que el consumo de energía y la temperatura aumentaron en los mismos meses. El estudio no controló otros factores, como el número de usuarios ni los cambios en los equipos.",
     "question": "Una gráfica muestra una relación entre dos variables, pero no se controlaron otros factores. ¿Qué conclusión es válida?",
     "options": [
       {
@@ -1432,7 +1432,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "En una discusión, un autor presenta una objeción a su propuesta y luego escribe «aun así» antes de reafirmar su posición con razones adicionales.",
     "question": "¿Qué función cumple el conector «aun así» cuando aparece después de una objeción?",
     "options": [
       {
@@ -1466,7 +1466,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Un informe presenta resultados estadísticos sobre calidad del agua, pero no explica quién tomó las muestras, en qué lugares ni qué procedimiento de análisis utilizó.",
     "question": "Un informe presenta datos estadísticos sin explicar su procedencia. ¿Qué criterio permite valorar su confiabilidad?",
     "options": [
       {
@@ -1500,7 +1500,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Un documento sobre una problemática social describe sus manifestaciones, identifica factores que contribuyen a ella y presenta acciones que podrían disminuir sus efectos.",
     "question": "Un texto explica una problemática social, identifica factores que la producen y plantea medidas. ¿Qué organización presenta?",
     "options": [
       {
@@ -1534,7 +1534,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "",
+    "stimulus": "Una investigación sobre hábitos digitales aplica un cuestionario solo a personas que tienen conexión a internet. El equipo reconoce que no incluyó a quienes carecen de ese servicio.",
     "question": "Una investigación sobre hábitos digitales excluye a las personas sin acceso a internet. ¿Qué dificultad metodológica aparece?",
     "options": [
       {
@@ -1568,7 +1568,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "",
+    "stimulus": "En un texto sobre participación ciudadana, el autor describe una decisión tomada por el concejo municipal. En el párrafo siguiente utiliza la expresión «tal decisión» para retomarla.",
     "question": "La frase «tal decisión» remite a una medida presentada en el párrafo anterior. ¿Qué mecanismo textual se observa?",
     "options": [
       {
@@ -1602,7 +1602,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "",
+    "stimulus": "Durante una discusión sobre una obra pública, una persona afirma que el proyecto es inconveniente porque considera que alterará la vida del barrio. No aporta mediciones ni documentos que permitan comprobar esa valoración.",
     "question": "En una discusión, ¿qué característica diferencia un dato comprobable de una valoración personal?",
     "options": [
       {
@@ -1636,7 +1636,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "",
+    "stimulus": "Dos documentos relatan un mismo acontecimiento: uno fue escrito por una autoridad y otro por una organización comunitaria. Sus propósitos y perspectivas son diferentes.",
     "question": "Dos documentos narran un mismo acontecimiento desde posiciones diferentes. ¿Cómo debe proceder el lector crítico?",
     "options": [
       {
@@ -1670,7 +1670,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "",
+    "stimulus": "Un artículo sostiene que los huertos escolares fortalecen el aprendizaje ambiental. A continuación, describe experiencias concretas en las que los estudiantes observaron el crecimiento de las plantas y registraron cambios.",
     "question": "¿Para qué puede utilizar un autor ejemplos concretos después de formular una afirmación amplia?",
     "options": [
       {
