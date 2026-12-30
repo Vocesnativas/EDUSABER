@@ -1019,33 +1019,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "CIRCUITO ELÉCTRICO | Cálculo de corriente\n\nUna fuente de 8 voltios se conecta a una resistencia de 3 ohmios. Para estimar la corriente se aplica la ley de Ohm, suponiendo que la resistencia mantiene un comportamiento óhmico. El resultado se expresa en amperios y se aproxima a dos cifras decimales cuando es necesario.",
-    "question": "¿Qué corriente circula aproximadamente por el circuito?",
+    "stimulus": "CIRCUITO EN SERIE | Resistencia equivalente\n\nEn un montaje de laboratorio se conectan en serie dos resistencias de 2 Ω y 4 Ω a una batería de 12 V. En una conexión en serie, la resistencia equivalente corresponde a la suma de las resistencias individuales. Para calcular la corriente total, el estudiante aplica después la ley de Ohm al circuito completo.",
+    "question": "¿Qué corriente circula por el circuito?",
     "options": [
       {
         "letter": "A",
-        "text": "24 A"
+        "text": "1 A"
       },
       {
         "letter": "B",
-        "text": "2,67 A"
+        "text": "2 A"
       },
       {
         "letter": "C",
-        "text": "0,38 A"
+        "text": "3 A"
       },
       {
         "letter": "D",
-        "text": "4,67 A"
+        "text": "6 A"
       }
     ],
     "correct": "B",
-    "explanation": "I=V/R=8/3≈2,67 A.",
+    "explanation": "La resistencia equivalente es 2+4=6 Ω. Por la ley de Ohm, I=V/R=12/6=2 A.",
     "optionFeedback": [
-      "La opción A (24 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "Correcta: I=V/R=8/3≈2,67 A.",
-      "La opción C (0,38 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (4,67 A) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "La opción A (1 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: La resistencia equivalente es 2+4=6 Ω. Por la ley de Ohm, I=V/R=12/6=2 A.",
+      "La opción C (3 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (6 A) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1054,33 +1054,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "ANÁLISIS DE UNA MUESTRA | Escala de pH\n\nEn una práctica de química, una muestra de una bebida presenta un pH de 4. Los estudiantes comparan el resultado con la escala de pH y deben clasificar la muestra. El ejercicio no solicita identificar la sustancia, sino interpretar el valor medido según su carácter ácido, neutro o básico.",
-    "question": "¿Cómo se clasifica la muestra?",
+    "stimulus": "PREPARACIÓN DE UNA SOLUCIÓN | Concentración molar\n\nEn el laboratorio se disuelven 0,5 moles de una sustancia hasta completar un volumen final de 2 litros de solución. Para describir la composición, se utiliza la concentración molar, definida como la cantidad de moles de soluto dividida entre el volumen de solución expresado en litros.",
+    "question": "¿Cuál es la concentración molar de la solución?",
     "options": [
       {
         "letter": "A",
-        "text": "Neutra."
+        "text": "0,25 mol/L"
       },
       {
         "letter": "B",
-        "text": "Ácida."
+        "text": "1 mol/L"
       },
       {
         "letter": "C",
-        "text": "Básica."
+        "text": "2,5 mol/L"
       },
       {
         "letter": "D",
-        "text": "Metálica."
+        "text": "4 mol/L"
       }
     ],
-    "correct": "B",
-    "explanation": "Un pH inferior a 7 indica acidez; por tanto, pH 4 corresponde a una muestra ácida.",
+    "correct": "A",
+    "explanation": "M=n/V=0,5 mol/2 L=0,25 mol/L.",
     "optionFeedback": [
-      "La opción A (Neutra.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Un pH inferior a 7 indica acidez; por tanto, pH 4 corresponde a una muestra ácida.",
-      "La opción C (Básica.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Metálica.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: M=n/V=0,5 mol/2 L=0,25 mol/L.",
+      "La opción B (1 mol/L) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (2,5 mol/L) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (4 mol/L) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1369,8 +1369,8 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "HERENCIA MENDELIANA | Cruce de dos heterocigotos\n\nEn una especie de planta, T representa un alelo dominante y t uno recesivo. Se cruzan dos individuos heterocigotos (Tt × Tt). Cada progenitor produce gametos con uno de sus alelos. El grupo representa las cuatro combinaciones posibles para estimar la proporción de descendientes con genotipo tt.",
-    "question": "¿Qué proporción de la descendencia se espera que tenga genotipo tt?",
+    "stimulus": "DOMINANCIA INCOMPLETA | Herencia del color de flores\n\nEn una especie ornamental, el cruce entre una planta de flores rojas y otra de flores blancas produce descendientes heterocigotos con flores rosadas. Este patrón se denomina dominancia incompleta, porque el heterocigoto presenta un fenotipo intermedio. Se cruza una planta rosada con una planta roja homocigota.",
+    "question": "¿Qué proporción de la descendencia se espera que tenga flores rosadas?",
     "options": [
       {
         "letter": "A",
@@ -1389,11 +1389,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
         "text": "100 %"
       }
     ],
-    "correct": "A",
-    "explanation": "Las combinaciones posibles son TT, Tt, Tt y tt. Una de cuatro corresponde a tt: 25 %.",
+    "correct": "B",
+    "explanation": "El cruce heterocigoto rosado (RW) por homocigoto rojo (RR) produce 50 % RR (rojas) y 50 % RW (rosadas).",
     "optionFeedback": [
-      "Correcta: Las combinaciones posibles son TT, Tt, Tt y tt. Una de cuatro corresponde a tt: 25 %.",
-      "La opción B (50 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción A (25 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: El cruce heterocigoto rosado (RW) por homocigoto rojo (RR) produce 50 % RR (rojas) y 50 % RW (rosadas).",
       "La opción C (75 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
       "La opción D (100 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
@@ -1509,33 +1509,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Indagación",
-    "stimulus": "CATALIZADORES | Diseño de una comparación experimental\n\nUn equipo estudia cómo cambia la rapidez de una reacción al modificar la cantidad de catalizador. Para que la comparación sea válida, decide conservar las mismas cantidades iniciales de reactivos, la misma temperatura y el mismo volumen de reacción. Solo varía la cantidad de catalizador entre ensayos.",
-    "question": "¿Qué variables deben mantenerse constantes para aislar el efecto del catalizador?",
+    "stimulus": "REPETICIÓN DE MEDICIONES | Confiabilidad de resultados\n\nDos equipos miden el tiempo de reacción de una misma experiencia. El primer equipo realiza una sola medición; el segundo repite el procedimiento cinco veces bajo las mismas condiciones y calcula el promedio. Los resultados presentan pequeñas variaciones entre ensayos. El docente pide justificar qué diseño permite valorar mejor la variabilidad de las mediciones.",
+    "question": "¿Por qué repetir el procedimiento puede mejorar la confiabilidad del resultado?",
     "options": [
       {
         "letter": "A",
-        "text": "La cantidad de catalizador que se está modificando."
+        "text": "Porque permite observar la variabilidad y reducir la influencia de una medición atípica."
       },
       {
         "letter": "B",
-        "text": "La temperatura y las concentraciones iniciales de los reactivos."
+        "text": "Porque garantiza que todas las mediciones sean idénticas."
       },
       {
         "letter": "C",
-        "text": "La rapidez de reacción que se desea medir."
+        "text": "Porque elimina la necesidad de controlar las condiciones experimentales."
       },
       {
         "letter": "D",
-        "text": "La conclusión del experimento."
+        "text": "Porque permite escoger únicamente el dato que confirma la hipótesis."
       }
     ],
-    "correct": "B",
-    "explanation": "Mantener constantes la temperatura y las concentraciones iniciales permite evaluar con mayor claridad el efecto de cambiar la cantidad de catalizador.",
+    "correct": "A",
+    "explanation": "La repetición permite reconocer la variabilidad, detectar valores atípicos y estimar un resultado más estable; no garantiza mediciones idénticas.",
     "optionFeedback": [
-      "La opción A (La cantidad de catalizador que se está modificando.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Mantener constantes la temperatura y las concentraciones iniciales permite evaluar con mayor claridad el efecto de cambiar la cantidad de catalizador.",
-      "La opción C (La rapidez de reacción que se desea medir.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (La conclusión del experimento.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: La repetición permite reconocer la variabilidad, detectar valores atípicos y estimar un resultado más estable; no garantiza mediciones idénticas.",
+      "La opción B (Porque garantiza que todas las mediciones sean idénticas.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (Porque elimina la necesidad de controlar las condiciones experimentales.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Porque permite escoger únicamente el dato que confirma la hipótesis.) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Indagación"
   },
@@ -1544,33 +1544,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "CAMBIO DE TEMPERATURA | Calor absorbido por agua\n\nUna muestra de 4 kilogramos de agua aumenta su temperatura en 20 °C durante una práctica. Se utiliza el calor específico de 4.200 J/(kg·°C) y se supone que la energía transferida se destina al calentamiento del agua, sin cambio de estado ni pérdidas relevantes.",
-    "question": "¿Cuánto calor absorbió la muestra?",
+    "stimulus": "CAMBIO DE ESTADO | Energía para fundir hielo\n\nEn una experiencia se funden 0,5 kilogramos de hielo que se encuentra en su punto de fusión. Para el cálculo se utiliza un calor latente de fusión de 334.000 J/kg. Durante el cambio de estado, la energía suministrada se emplea en transformar el hielo en agua, sin aumentar la temperatura mientras ocurre la fusión.",
+    "question": "¿Cuánta energía se necesita para fundir completamente el hielo?",
     "options": [
       {
         "letter": "A",
-        "text": "80 J"
+        "text": "83.500 J"
       },
       {
         "letter": "B",
-        "text": "84.000 J"
+        "text": "167.000 J"
       },
       {
         "letter": "C",
-        "text": "336.000 J"
+        "text": "334.000 J"
       },
       {
         "letter": "D",
-        "text": "168.000 J"
+        "text": "668.000 J"
       }
     ],
-    "correct": "C",
-    "explanation": "Q=mcΔT=4×4.200×20=336.000 J.",
+    "correct": "B",
+    "explanation": "Q=mL=0,5×334.000=167.000 J.",
     "optionFeedback": [
-      "La opción A (80 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (84.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Q=mcΔT=4×4.200×20=336.000 J.",
-      "La opción D (168.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (83.500 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Q=mL=0,5×334.000=167.000 J.",
+      "La opción C (334.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (668.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1579,33 +1579,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "MOVIMIENTO DE UN VEHÍCULO | Variación de velocidad\n\nUn vehículo cambia su velocidad de 7 m/s a 19 m/s durante un intervalo de 4 segundos. Se supone que el movimiento ocurre en línea recta y se solicita la aceleración media, que relaciona el cambio de velocidad con el tiempo transcurrido.",
-    "question": "¿Cuál es la aceleración media del vehículo?",
+    "stimulus": "FUERZA Y MOVIMIENTO | Segunda ley de Newton\n\nUn carrito de laboratorio de 4 kilogramos se desplaza sobre una superficie horizontal. La fuerza neta aplicada produce una aceleración de 2,5 m/s². Se desprecia la fricción para este cálculo. El grupo debe relacionar la fuerza neta, la masa y la aceleración mediante la segunda ley de Newton.",
+    "question": "¿Cuál es la fuerza neta aplicada al carrito?",
     "options": [
       {
         "letter": "A",
-        "text": "12 m/s²"
+        "text": "1,6 N"
       },
       {
         "letter": "B",
-        "text": "4,75 m/s²"
+        "text": "6,5 N"
       },
       {
         "letter": "C",
-        "text": "3 m/s²"
+        "text": "10 N"
       },
       {
         "letter": "D",
-        "text": "1,75 m/s²"
+        "text": "16 N"
       }
     ],
     "correct": "C",
-    "explanation": "a=(19−7)/4=12/4=3 m/s².",
+    "explanation": "Por la segunda ley de Newton, F=ma=4×2,5=10 N.",
     "optionFeedback": [
-      "La opción A (12 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (4,75 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: a=(19−7)/4=12/4=3 m/s².",
-      "La opción D (1,75 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (1,6 N) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (6,5 N) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Por la segunda ley de Newton, F=ma=4×2,5=10 N.",
+      "La opción D (16 N) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1614,33 +1614,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "ADAPTACIÓN A LA SEQUÍA | Selección natural en plantas\n\nEn una región seca, algunas plantas presentan variaciones heredables que reducen la pérdida de agua. Durante varias generaciones, esas plantas dejan más descendencia que otras con menor tolerancia a la sequía. Los investigadores observan un cambio en la frecuencia de las características dentro de la población.",
-    "question": "¿Qué proceso explica mejor el patrón observado?",
+    "stimulus": "DERIVA GENÉTICA | Cambio aleatorio en una población\n\nUna tormenta reduce por azar una población pequeña de escarabajos. Los individuos que sobreviven no representan todas las variantes genéticas que existían antes del evento. En las generaciones siguientes, algunas variantes se vuelven más frecuentes aunque no otorguen una ventaja adaptativa. El equipo analiza el papel del azar en el cambio de frecuencias genéticas.",
+    "question": "¿Qué proceso puede explicar este cambio aleatorio en la población?",
     "options": [
       {
         "letter": "A",
-        "text": "La selección natural que favorece rasgos heredables asociados con mayor éxito reproductivo."
+        "text": "La deriva genética."
       },
       {
         "letter": "B",
-        "text": "El cambio intencional del ADN porque las plantas necesitan agua."
+        "text": "La selección artificial realizada por seres humanos."
       },
       {
         "letter": "C",
-        "text": "La aparición espontánea de rasgos adquiridos en todos los individuos."
+        "text": "La fotosíntesis de los escarabajos."
       },
       {
         "letter": "D",
-        "text": "El uso y desuso dirigido por la necesidad individual."
+        "text": "La modificación intencional de genes por cada individuo."
       }
     ],
     "correct": "A",
-    "explanation": "La selección natural favorece variantes heredables que aumentan la supervivencia y reproducción en las condiciones ambientales.",
+    "explanation": "La deriva genética es el cambio aleatorio de las frecuencias alélicas, especialmente importante en poblaciones pequeñas.",
     "optionFeedback": [
-      "Correcta: La selección natural favorece variantes heredables que aumentan la supervivencia y reproducción en las condiciones ambientales.",
-      "La opción B (El cambio intencional del ADN porque las plantas necesitan agua.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (La aparición espontánea de rasgos adquiridos en todos los individuos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (El uso y desuso dirigido por la necesidad individual.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: La deriva genética es el cambio aleatorio de las frecuencias alélicas, especialmente importante en poblaciones pequeñas.",
+      "La opción B (La selección artificial realizada por seres humanos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (La fotosíntesis de los escarabajos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (La modificación intencional de genes por cada individuo.) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1649,33 +1649,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "DIÓXIDO DE CARBONO | Interacción con radiación infrarroja\n\nEl dióxido de carbono atmosférico participa en el efecto invernadero. Este gas puede absorber parte de la radiación infrarroja que emite la superficie terrestre y reemitirla en distintas direcciones. El aumento de su concentración modifica el balance energético del sistema climático.",
-    "question": "¿Qué propiedad del dióxido de carbono contribuye al efecto invernadero?",
+    "stimulus": "LLUVIA ÁCIDA | Transformaciones químicas en la atmósfera\n\nAlgunos óxidos de azufre y nitrógeno emitidos por actividades industriales y vehículos pueden reaccionar en la atmósfera con agua y otras sustancias. Los productos de esas reacciones contribuyen a la acidez de la precipitación. Cuando esta llega a lagos y suelos, puede alterar las condiciones químicas y afectar organismos sensibles.",
+    "question": "¿Qué cambio puede producir la lluvia ácida en un cuerpo de agua?",
     "options": [
       {
         "letter": "A",
-        "text": "Absorber y reemitir parte de la radiación infrarroja saliente."
+        "text": "Aumentar el pH y volverlo más básico."
       },
       {
         "letter": "B",
-        "text": "Eliminar la gravedad terrestre."
+        "text": "Disminuir el pH y aumentar la acidez del agua."
       },
       {
         "letter": "C",
-        "text": "Impedir que llegue toda la luz solar."
+        "text": "Eliminar todos los minerales del agua de inmediato."
       },
       {
         "letter": "D",
-        "text": "Detener la circulación del agua en la atmósfera."
+        "text": "Convertir el agua en una sustancia metálica."
       }
     ],
-    "correct": "A",
-    "explanation": "El CO₂ interactúa con radiación infrarroja mediante absorción y reemisión, lo que influye en el balance energético.",
+    "correct": "B",
+    "explanation": "La incorporación de sustancias ácidas puede disminuir el pH del agua y modificar las condiciones para los organismos acuáticos.",
     "optionFeedback": [
-      "Correcta: El CO₂ interactúa con radiación infrarroja mediante absorción y reemisión, lo que influye en el balance energético.",
-      "La opción B (Eliminar la gravedad terrestre.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (Impedir que llegue toda la luz solar.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Detener la circulación del agua en la atmósfera.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (Aumentar el pH y volverlo más básico.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: La incorporación de sustancias ácidas puede disminuir el pH del agua y modificar las condiciones para los organismos acuáticos.",
+      "La opción C (Eliminar todos los minerales del agua de inmediato.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Convertir el agua en una sustancia metálica.) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1684,33 +1684,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "MUESTREO | Proporción en una población encuestada\n\nEn una muestra de 400 personas, 80 reportan una condición específica. El equipo de análisis calcula la proporción observada dentro de la muestra y aclara que la generalización a una población mayor depende de cómo se seleccionaron los participantes.",
-    "question": "¿Qué porcentaje de la muestra reportó la condición?",
+    "stimulus": "MEDIDAS DE TENDENCIA CENTRAL | Tiempos de atención\n\nUna oficina registra cinco tiempos de espera, en minutos: 4, 5, 5, 6 y 30. El último valor corresponde a una demora excepcional. El equipo quiere informar un tiempo que represente la espera habitual sin que el dato extremo distorsione demasiado el resumen.",
+    "question": "¿Qué medida describe mejor el tiempo habitual en este conjunto?",
     "options": [
       {
         "letter": "A",
-        "text": "10 %"
+        "text": "La media, que es 10 minutos y siempre es resistente a valores extremos."
       },
       {
         "letter": "B",
-        "text": "15 %"
+        "text": "La mediana, que es 5 minutos y se afecta menos por el valor extremo."
       },
       {
         "letter": "C",
-        "text": "20 %"
+        "text": "El rango, que indica que todos esperan 5 minutos."
       },
       {
         "letter": "D",
-        "text": "25 %"
+        "text": "La suma, que representa el tiempo de espera típico."
       }
     ],
-    "correct": "C",
-    "explanation": "80/400×100=20 %.",
+    "correct": "B",
+    "explanation": "La mediana es el valor central de los datos ordenados: 5 minutos. Es menos sensible que la media al valor extremo de 30.",
     "optionFeedback": [
-      "La opción A (10 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (15 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: 80/400×100=20 %.",
-      "La opción D (25 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (La media, que es 10 minutos y siempre es resistente a valores extremos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: La mediana es el valor central de los datos ordenados: 5 minutos. Es menos sensible que la media al valor extremo de 30.",
+      "La opción C (El rango, que indica que todos esperan 5 minutos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (La suma, que representa el tiempo de espera típico.) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1719,33 +1719,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "PASTIZAL | Consecuencias de la reducción de productores\n\nEn un pastizal, las gramíneas y otras plantas son productores que capturan energía y constituyen el alimento de numerosos herbívoros. Una sequía intensa reduce la cobertura vegetal durante varias temporadas. Los investigadores analizan las consecuencias que pueden extenderse desde los herbívoros hacia otros niveles de la red trófica.",
-    "question": "¿Cuál consecuencia es más probable si disminuyen de manera importante los productores?",
+    "stimulus": "EXCESO DE NUTRIENTES | Eutrofización de un lago\n\nUn lago recibe durante varios años escorrentía agrícola con cantidades elevadas de nitratos y fosfatos. Se produce un crecimiento abundante de algas y, cuando parte de esa biomasa muere, los microorganismos descomponedores consumen oxígeno durante su degradación. El fenómeno puede alterar las condiciones para peces y otros organismos acuáticos.",
+    "question": "¿Cuál consecuencia se relaciona directamente con este proceso?",
     "options": [
       {
         "letter": "A",
-        "text": "Aumenta automáticamente la energía disponible para todos los consumidores."
+        "text": "Aumento del oxígeno disuelto en todas las zonas del lago."
       },
       {
         "letter": "B",
-        "text": "Los descomponedores desaparecen de inmediato."
+        "text": "Disminución del oxígeno disuelto, que puede afectar a peces y otros organismos."
       },
       {
         "letter": "C",
-        "text": "Disminuye la energía disponible para herbívoros y niveles tróficos superiores."
+        "text": "Desaparición inmediata de todos los nutrientes del agua."
       },
       {
         "letter": "D",
-        "text": "La materia deja de circular en el ecosistema."
+        "text": "Interrupción permanente de la evaporación."
       }
     ],
-    "correct": "C",
-    "explanation": "Los productores sostienen la entrada de energía a la red alimentaria; su reducción afecta la disponibilidad de alimento para los consumidores.",
+    "correct": "B",
+    "explanation": "La descomposición de la biomasa puede consumir oxígeno disuelto y generar condiciones de hipoxia que afectan a los organismos acuáticos.",
     "optionFeedback": [
-      "La opción A (Aumenta automáticamente la energía disponible para todos los consumidores.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (Los descomponedores desaparecen de inmediato.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Los productores sostienen la entrada de energía a la red alimentaria; su reducción afecta la disponibilidad de alimento para los consumidores.",
-      "La opción D (La materia deja de circular en el ecosistema.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (Aumento del oxígeno disuelto en todas las zonas del lago.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: La descomposición de la biomasa puede consumir oxígeno disuelto y generar condiciones de hipoxia que afectan a los organismos acuáticos.",
+      "La opción C (Desaparición inmediata de todos los nutrientes del agua.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Interrupción permanente de la evaporación.) no se ajusta al principio científico o al cálculo descrito en el contexto."
     ],
     "competency": "Explicación de fenómenos"
   }
