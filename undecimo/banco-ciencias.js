@@ -377,10 +377,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "Al aumentar la temperatura, aumenta la energía cinética media. Se producen más colisiones por unidad de tiempo y una mayor proporción alcanza la energía de activación.",
     "optionFeedback": [
-      "La opción A no explica correctamente la situación: Las partículas se mueven más lentamente y chocan menos.",
-      "Correcta: Al aumentar la temperatura, aumenta la energía cinética media. Se producen más colisiones por unidad de tiempo y una mayor proporción alcanza la energía de activación.",
-      "La opción C no explica correctamente la situación: Los reactivos desaparecen antes de entrar en contacto.",
-      "La opción D no explica correctamente la situación: La temperatura no puede modificar la rapidez de una reacción."
+      "Al subir la temperatura, las partículas no se mueven más lentamente; aumenta su energía cinética media.",
+      "Correcta: aumenta la fracción de colisiones con energía suficiente para superar la energía de activación.",
+      "Los reactivos deben entrar en contacto para que ocurran las colisiones que permiten la reacción.",
+      "La temperatura sí puede modificar la rapidez de reacción al cambiar la energía y frecuencia de las colisiones."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -412,10 +412,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "La selección natural puede aumentar la frecuencia de rasgos heredables asociados con mayor éxito reproductivo en un ambiente determinado.",
     "optionFeedback": [
-      "Correcta: La selección natural puede aumentar la frecuencia de rasgos heredables asociados con mayor éxito reproductivo en un ambiente determinado.",
-      "La opción B no explica correctamente la situación: Todos los individuos cambian de color por decisión propia.",
-      "La opción C no explica correctamente la situación: El ambiente modifica de inmediato los genes de cada individuo.",
-      "La opción D no explica correctamente la situación: La variación heredable desaparece necesariamente."
+      "Correcta: si el camuflaje es heredable y favorece la reproducción, su frecuencia puede aumentar con las generaciones.",
+      "La selección natural no ocurre porque los individuos decidan cambiar; actúa sobre variaciones heredables existentes.",
+      "El ambiente no modifica de inmediato y de forma dirigida los genes de cada individuo.",
+      "La variación heredable no desaparece necesariamente; su frecuencia puede cambiar según las condiciones."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -447,10 +447,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "El número o porcentaje de semillas germinadas es la variable dependiente: la respuesta que se mide al modificar la intensidad de luz.",
     "optionFeedback": [
-      "La opción A no explica correctamente la situación: La intensidad de luz aplicada a cada grupo.",
-      "Correcta: El número o porcentaje de semillas germinadas es la variable dependiente: la respuesta que se mide al modificar la intensidad de luz.",
-      "La opción C no explica correctamente la situación: La marca del cronómetro utilizado.",
-      "La opción D no explica correctamente la situación: El color exterior de los recipientes, que se mantiene igual."
+      "La intensidad de luz es la variable independiente que el equipo modifica, no el resultado que mide.",
+      "Correcta: el número o porcentaje de semillas germinadas es la respuesta que se compara entre intensidades de luz.",
+      "La marca del cronómetro no mide el efecto de la luz sobre la germinación.",
+      "El color de los recipientes se mantiene constante; no es la variable de respuesta."
     ],
     "competency": "Indagación"
   },
@@ -517,10 +517,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "La transferencia energética entre niveles no es completamente eficiente: los organismos usan energía en sus funciones y parte se disipa como calor.",
     "optionFeedback": [
-      "Correcta: La transferencia energética entre niveles no es completamente eficiente: los organismos usan energía en sus funciones y parte se disipa como calor.",
-      "La opción B no explica correctamente la situación: La energía se crea nuevamente en cada nivel trófico.",
-      "La opción C no explica correctamente la situación: Toda la energía pasa íntegramente al siguiente nivel.",
-      "La opción D no explica correctamente la situación: Los productores no capturan energía."
+      "Correcta: los organismos usan parte de la energía en sus funciones y una parte se disipa como calor, por eso no toda pasa al siguiente nivel.",
+      "La energía no se crea en cada nivel; se transforma y se transfiere con pérdidas.",
+      "No toda la energía consumida queda disponible para el siguiente nivel trófico.",
+      "Los productores sí capturan energía, principalmente mediante la fotosíntesis."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -587,10 +587,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "Un estudio observacional puede identificar asociación, pero no demuestra por sí solo que una variable cause la otra. Es necesario considerar variables de confusión y otros diseños de investigación.",
     "optionFeedback": [
-      "La opción A no explica correctamente la situación: El uso de pantallas es la única causa posible de dormir menos.",
-      "Correcta: Un estudio observacional puede identificar asociación, pero no demuestra por sí solo que una variable cause la otra. Es necesario considerar variables de confusión y otros diseños de investigación.",
-      "La opción C no explica correctamente la situación: El resultado demuestra que todas las personas duermen menos por usar pantallas.",
-      "La opción D no explica correctamente la situación: La relación no puede estudiarse científicamente."
+      "El estudio no permite afirmar que las pantallas sean la única causa; hay otras variables que pueden influir.",
+      "Correcta: el resultado muestra asociación, pero no prueba causalidad sin controlar otras variables y considerar el diseño del estudio.",
+      "Una asociación observada en un grupo no demuestra que todas las personas tengan el mismo efecto.",
+      "Las asociaciones entre hábitos y sueño sí pueden investigarse científicamente; se debe cuidar la interpretación causal."
     ],
     "competency": "Indagación"
   },
@@ -622,10 +622,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Cada progenitor puede aportar A o a. Las combinaciones son AA, Aa, Aa y aa; una de cuatro corresponde a aa, es decir, 25 %.",
     "optionFeedback": [
-      "Correcta: Cada progenitor puede aportar A o a. Las combinaciones son AA, Aa, Aa y aa; una de cuatro corresponde a aa, es decir, 25 %.",
-      "La opción B (50 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (75 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (100 %) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: el cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro combinaciones es aa (25 %).",
+      "50 % corresponde a las dos combinaciones heterocigotas Aa, no al genotipo aa.",
+      "75 % es la probabilidad de fenotipo dominante, no del genotipo recesivo aa.",
+      "El genotipo aa no aparece en todas las combinaciones; solo en una de cuatro."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -657,10 +657,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Por la ley de Ohm, I=V/R=6/2=3 amperios.",
     "optionFeedback": [
-      "Correcta: Por la ley de Ohm, I=V/R=6/2=3 amperios.",
-      "La opción B (12 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (0,33 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (5 A) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: I=V/R=6/2=3 A.",
+      "12 A resulta de multiplicar voltaje por resistencia; para hallar corriente se divide V entre R.",
+      "0,33 A invierte la razón y calcula R/V, no V/R.",
+      "5 A no satisface la relación V=IR con 6 V y 2 Ω."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -727,10 +727,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Ec=½mv²=½×2×3²=9 joules.",
     "optionFeedback": [
-      "Correcta: Ec=½mv²=½×2×3²=9 joules.",
-      "La opción B (6 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (18 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (12 J) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: Ec=½×2×3²=9 J; la rapidez debe elevarse al cuadrado.",
+      "6 J resulta de multiplicar masa por rapidez sin aplicar el cuadrado ni el factor un medio.",
+      "18 J omite el factor un medio de la fórmula de energía cinética.",
+      "12 J no se obtiene al sustituir la masa y la rapidez en Ec=½mv²."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -762,10 +762,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Mantener constante la cantidad y concentración de los reactivos ayuda a aislar el efecto de la temperatura.",
     "optionFeedback": [
-      "Correcta: Mantener constante la cantidad y concentración de los reactivos ayuda a aislar el efecto de la temperatura.",
-      "La opción B (La temperatura de cada ensayo.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (El resultado que se desea medir.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La hipótesis orienta la investigación, pero no es una condición experimental que deba mantenerse constante."
+      "Correcta: mantener la cantidad y concentración de reactivos constantes permite atribuir mejor los cambios a la temperatura.",
+      "La temperatura es precisamente la variable independiente que se modifica entre ensayos.",
+      "El resultado medido debe variar según el efecto estudiado; no se fija de antemano.",
+      "La hipótesis orienta la investigación, pero no es una condición material del experimento."
     ],
     "competency": "Indagación"
   },
@@ -797,10 +797,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Q=mcΔT=2×4.200×10=84.000 joules.",
     "optionFeedback": [
-      "Correcta: Q=mcΔT=2×4.200×10=84.000 joules.",
-      "La opción B (20 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (42.000 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (168.000 J) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: Q=mcΔT=2×4.200×10=84.000 J.",
+      "20 J no corresponde a multiplicar masa, calor específico y cambio de temperatura.",
+      "42.000 J es la mitad del valor; no incorpora correctamente los 2 kg de agua.",
+      "168.000 J duplica el calor calculado para la masa y el cambio de temperatura indicados."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -832,10 +832,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "a=(vf−vi)/t=(15−5)/2=5 m/s².",
     "optionFeedback": [
-      "Correcta: a=(vf−vi)/t=(15−5)/2=5 m/s².",
-      "La opción B (10 m/s²) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (7,5 m/s²) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (2,5 m/s²) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: la variación de velocidad es 10 m/s y, al dividirla entre 2 s, se obtiene 5 m/s².",
+      "10 m/s² no divide la variación de velocidad entre el intervalo completo de 2 segundos.",
+      "7,5 m/s² no corresponde a (15−5)÷2.",
+      "2,5 m/s² divide la variación de velocidad entre 4 s, no entre los 2 s del enunciado."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -902,10 +902,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Los gases de efecto invernadero absorben y reemiten parte de la radiación infrarroja, modificando el balance energético.",
     "optionFeedback": [
-      "Correcta: Los gases de efecto invernadero absorben y reemiten parte de la radiación infrarroja, modificando el balance energético.",
-      "La opción B (La desaparición de la energía solar que llega a la Tierra.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (La detención total del ciclo del agua.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (La reducción de la gravedad terrestre.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: más gases de efecto invernadero absorben y reemiten radiación infrarroja y modifican el balance energético.",
+      "La energía solar no desaparece; el fenómeno se relaciona con la interacción atmosférica con radiación infrarroja.",
+      "El aumento de gases de efecto invernadero no detiene el ciclo del agua.",
+      "La gravedad terrestre no es el mecanismo explicado por el efecto invernadero."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -937,10 +937,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "30/300×100=10 %.",
     "optionFeedback": [
-      "Correcta: 30/300×100=10 %.",
-      "La opción B (1 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (30 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (90 %) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: 30÷300=0,10; al multiplicar por 100 se obtiene 10 %.",
+      "1 % representaría 3 personas de 300, no 30.",
+      "30 % representaría 90 personas de 300.",
+      "90 % representaría 270 personas de 300, no 30."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -972,10 +972,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Los productores sostienen la entrada de energía a la red trófica; su disminución puede reducir los recursos disponibles para herbívoros y consumidores superiores.",
     "optionFeedback": [
-      "Correcta: Los productores sostienen la entrada de energía a la red trófica; su disminución puede reducir los recursos disponibles para herbívoros y consumidores superiores.",
-      "La opción B (Aumenta automáticamente la energía en todos los consumidores.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (Los descomponedores dejan de existir de inmediato.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (La materia deja de circular en el ecosistema.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: al disminuir los productores, se reduce la energía que ingresa a la red alimentaria y puede afectar a los consumidores.",
+      "La disminución de productores no aumenta automáticamente la energía de los consumidores.",
+      "Los descomponedores utilizan materia orgánica; la reducción de plantas no los elimina de inmediato.",
+      "La materia continúa circulando mediante procesos biológicos y químicos del ecosistema."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1042,10 +1042,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "La resistencia equivalente es 2+4=6 Ω. Por la ley de Ohm, I=V/R=12/6=2 A.",
     "optionFeedback": [
-      "La opción A (1 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: La resistencia equivalente es 2+4=6 Ω. Por la ley de Ohm, I=V/R=12/6=2 A.",
-      "La opción C (3 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (6 A) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "1 A sería la corriente con una resistencia equivalente de 12 Ω, pero las resistencias en serie suman 6 Ω.",
+      "Correcta: en serie Req=2+4=6 Ω y la corriente es 12÷6=2 A.",
+      "3 A resultaría de usar solo la resistencia de 4 Ω, ignorando la otra resistencia en serie.",
+      "6 A confunde el valor de la resistencia equivalente con la corriente del circuito."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1077,10 +1077,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "M=n/V=0,5 mol/2 L=0,25 mol/L.",
     "optionFeedback": [
-      "Correcta: M=n/V=0,5 mol/2 L=0,25 mol/L.",
-      "La opción B (1 mol/L) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (2,5 mol/L) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (4 mol/L) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: M=0,5 mol÷2 L=0,25 mol/L.",
+      "1 mol/L sería la concentración si los 0,5 moles ocuparan 0,5 litros.",
+      "2,5 mol/L invierte la división y no corresponde a moles por litro.",
+      "4 mol/L no resulta de dividir 0,5 moles entre 2 litros."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1112,10 +1112,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "C",
     "explanation": "Ep=mgh=3×10×4=120 J.",
     "optionFeedback": [
-      "La opción A (12 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (40 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "12 J no incorpora simultáneamente la masa, la gravedad y la altura indicadas.",
+      "40 J corresponde a usar solo 1 kg o una altura distinta; los datos son 3 kg y 4 m.",
       "Correcta: Ep=mgh=3×10×4=120 J.",
-      "La opción D (300 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "300 J no se obtiene con m=3 kg, g=10 m/s² y h=4 m."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1147,10 +1147,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "Controlar temperatura y catalizador reduce explicaciones alternativas para las diferencias en la rapidez observada.",
     "optionFeedback": [
-      "La opción A (La concentración que se está modificando.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Controlar temperatura y catalizador reduce explicaciones alternativas para las diferencias en la rapidez observada.",
-      "La opción C (La rapidez de reacción que se quiere medir.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (La conclusión que se espera obtener.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La concentración es la variable independiente que el equipo cambia, por lo que no debe mantenerse igual.",
+      "Correcta: controlar temperatura y catalizador evita que esos factores expliquen las diferencias observadas.",
+      "La rapidez de reacción es la variable dependiente que se mide, no una condición que se fija.",
+      "La conclusión se obtiene después de analizar los datos; no es una condición experimental."
     ],
     "competency": "Indagación"
   },
@@ -1252,10 +1252,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "La selección natural cambia la frecuencia de variantes heredables cuando algunas dejan más descendencia bajo determinadas condiciones.",
     "optionFeedback": [
-      "Correcta: La selección natural cambia la frecuencia de variantes heredables cuando algunas dejan más descendencia bajo determinadas condiciones.",
-      "La opción B (El uso y desuso dirigido por la necesidad de cada bacteria.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (La generación espontánea de resistencia en todas las bacterias.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (La decisión individual de modificar el ADN para sobrevivir.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: las bacterias resistentes sobreviven y dejan más descendencia, por lo que aumenta la frecuencia de esa variante.",
+      "El uso de un antibiótico no produce una adaptación dirigida por necesidad individual.",
+      "La resistencia no aparece espontáneamente en todas las bacterias al mismo tiempo.",
+      "Las bacterias no deciden modificar su ADN; la selección actúa sobre variaciones heredables."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1287,10 +1287,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "El metano absorbe y reemite radiación infrarroja, alterando el balance energético de la atmósfera.",
     "optionFeedback": [
-      "La opción A (Porque aumenta la gravedad de la Tierra.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: El metano absorbe y reemite radiación infrarroja, alterando el balance energético de la atmósfera.",
-      "La opción C (Porque elimina toda la radiación solar.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Porque detiene por completo el ciclo del agua.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La gravedad terrestre no aumenta por la presencia de metano atmosférico.",
+      "Correcta: el metano absorbe y reemite radiación infrarroja, contribuyendo al efecto invernadero.",
+      "El metano no elimina toda la radiación solar; su efecto principal se relaciona con radiación infrarroja.",
+      "El metano no detiene por completo el ciclo del agua."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1357,10 +1357,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "Al reducirse los productores, disminuye la entrada de energía a la red y pueden verse afectados los consumidores.",
     "optionFeedback": [
-      "La opción A (Aumenta automáticamente la energía de todos los consumidores.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Al reducirse los productores, disminuye la entrada de energía a la red y pueden verse afectados los consumidores.",
-      "La opción C (Los descomponedores desaparecen de inmediato.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (La materia deja de circular en el ecosistema.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La reducción del fitoplancton no aumenta automáticamente la energía de los consumidores.",
+      "Correcta: al disminuir un productor fundamental, puede reducirse la energía disponible para los niveles tróficos superiores.",
+      "Los descomponedores no desaparecen de inmediato; utilizan materia orgánica disponible.",
+      "La materia sigue circulando en el ecosistema aunque disminuya el fitoplancton."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1392,10 +1392,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "El cruce heterocigoto rosado (RW) por homocigoto rojo (RR) produce 50 % RR (rojas) y 50 % RW (rosadas).",
     "optionFeedback": [
-      "La opción A (25 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: El cruce heterocigoto rosado (RW) por homocigoto rojo (RR) produce 50 % RR (rojas) y 50 % RW (rosadas).",
-      "La opción C (75 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (100 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "25 % sería una de cuatro combinaciones; el cruce RW×RR produce dos combinaciones rosadas de cuatro.",
+      "Correcta: el cruce RW×RR produce 50 % RW (rosadas) y 50 % RR (rojas).",
+      "75 % no corresponde a las dos combinaciones rosadas de las cuatro posibles.",
+      "100 % sería el resultado de un cruce que produjera únicamente heterocigotos, lo que no ocurre aquí."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1462,10 +1462,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "La neutralización depende de las cantidades químicas que reaccionan; el orden de preparación o el color del recipiente no permiten establecer el pH final.",
     "optionFeedback": [
-      "Correcta: La neutralización depende de las cantidades químicas que reaccionan; el orden de preparación o el color del recipiente no permiten establecer el pH final.",
-      "La opción B (Conocer únicamente el color de los recipientes.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (Saber cuál solución se preparó primero, sin considerar cantidades.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Conocer la masa de los recipientes vacíos.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: el pH final depende de las cantidades y concentraciones que reaccionan; se debe conocer la proporción química entre ácido y base.",
+      "El color del recipiente no permite establecer si los reactivos se neutralizaron.",
+      "El orden de preparación no sustituye la información sobre cantidades y concentraciones.",
+      "La masa de los recipientes vacíos no permite calcular el equilibrio ácido-base."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1497,10 +1497,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Sin fricción ni resistencia del aire, la energía mecánica se conserva: la disminución de energía potencial corresponde al aumento de energía cinética.",
     "optionFeedback": [
-      "Correcta: Sin fricción ni resistencia del aire, la energía mecánica se conserva: la disminución de energía potencial corresponde al aumento de energía cinética.",
-      "La opción B (Desaparece a medida que aumenta la rapidez.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (Se crea energía adicional en cada punto de la pista.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Toda la energía potencial se transforma en masa.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: sin fricción, la energía potencial que disminuye se transforma en cinética y la energía mecánica total se conserva.",
+      "La energía mecánica no desaparece; cambia de potencial a cinética.",
+      "No se crea energía adicional; se transforma entre formas.",
+      "La energía potencial gravitatoria no se transforma en masa en este modelo."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1532,10 +1532,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "La repetición permite reconocer la variabilidad, detectar valores atípicos y estimar un resultado más estable; no garantiza mediciones idénticas.",
     "optionFeedback": [
-      "Correcta: La repetición permite reconocer la variabilidad, detectar valores atípicos y estimar un resultado más estable; no garantiza mediciones idénticas.",
-      "La opción B (Porque garantiza que todas las mediciones sean idénticas.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (Porque elimina la necesidad de controlar las condiciones experimentales.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Porque permite escoger únicamente el dato que confirma la hipótesis.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: repetir permite estimar la variabilidad y reducir la influencia de un resultado atípico, aunque no garantiza valores idénticos.",
+      "Las mediciones pueden variar; repetir no garantiza que sean idénticas.",
+      "Repetir no elimina la necesidad de controlar las condiciones del procedimiento.",
+      "Seleccionar solo el dato que confirma la hipótesis introduce sesgo y no mejora la confiabilidad."
     ],
     "competency": "Indagación"
   },
@@ -1567,10 +1567,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "Q=mL=0,5×334.000=167.000 J.",
     "optionFeedback": [
-      "La opción A (83.500 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "83.500 J corresponde a la mitad de la energía necesaria para fundir 0,5 kg de hielo.",
       "Correcta: Q=mL=0,5×334.000=167.000 J.",
-      "La opción C (334.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (668.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "334.000 J sería la energía para fundir 1 kg, no 0,5 kg.",
+      "668.000 J duplica el valor para 1 kg y no corresponde a la masa indicada."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1602,10 +1602,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "C",
     "explanation": "Por la segunda ley de Newton, F=ma=4×2,5=10 N.",
     "optionFeedback": [
-      "La opción A (1,6 N) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (6,5 N) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Por la segunda ley de Newton, F=ma=4×2,5=10 N.",
-      "La opción D (16 N) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "1,6 N no resulta de multiplicar la masa por la aceleración indicada.",
+      "6,5 N suma masa y aceleración, magnitudes que no se suman para obtener fuerza.",
+      "Correcta: F=ma=4 kg×2,5 m/s²=10 N.",
+      "16 N correspondería a multiplicar 4 kg por 4 m/s², no por 2,5 m/s²."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1637,10 +1637,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "La deriva genética es el cambio aleatorio de las frecuencias alélicas, especialmente importante en poblaciones pequeñas.",
     "optionFeedback": [
-      "Correcta: La deriva genética es el cambio aleatorio de las frecuencias alélicas, especialmente importante en poblaciones pequeñas.",
-      "La opción B (La selección artificial realizada por seres humanos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción C (La fotosíntesis de los escarabajos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (La modificación intencional de genes por cada individuo.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Correcta: la deriva genética cambia frecuencias alélicas por azar, especialmente en poblaciones pequeñas.",
+      "La situación no describe selección artificial, pues no interviene una elección humana de reproductores.",
+      "Los escarabajos no realizan fotosíntesis; el cambio se debe al azar en qué individuos sobreviven.",
+      "Los individuos no modifican intencionalmente sus genes para sobrevivir."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1672,10 +1672,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "La incorporación de sustancias ácidas puede disminuir el pH del agua y modificar las condiciones para los organismos acuáticos.",
     "optionFeedback": [
-      "La opción A (Aumentar el pH y volverlo más básico.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: La incorporación de sustancias ácidas puede disminuir el pH del agua y modificar las condiciones para los organismos acuáticos.",
-      "La opción C (Eliminar todos los minerales del agua de inmediato.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Convertir el agua en una sustancia metálica.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "Una disminución del pH indica mayor acidez; la lluvia ácida no vuelve el agua más básica.",
+      "Correcta: la incorporación de sustancias ácidas puede reducir el pH del cuerpo de agua.",
+      "La lluvia ácida puede alterar la composición química, pero no elimina todos los minerales de inmediato.",
+      "El agua no se convierte en una sustancia metálica por recibir precipitación ácida."
     ],
     "competency": "Explicación de fenómenos"
   },
@@ -1707,10 +1707,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "La mediana es el valor central de los datos ordenados: 5 minutos. Es menos sensible que la media al valor extremo de 30.",
     "optionFeedback": [
-      "La opción A (La media, que es 10 minutos y siempre es resistente a valores extremos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: La mediana es el valor central de los datos ordenados: 5 minutos. Es menos sensible que la media al valor extremo de 30.",
-      "La opción C (El rango, que indica que todos esperan 5 minutos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (La suma, que representa el tiempo de espera típico.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La media de estos datos es 10 minutos, pero es sensible al valor extremo de 30; por eso no es la medida más resistente.",
+      "Correcta: la mediana es 5 minutos y representa mejor el centro cuando hay un valor extremo.",
+      "El rango es la diferencia entre el mayor y el menor valor; no indica que todos esperen 5 minutos.",
+      "La suma de los tiempos no representa el tiempo típico de espera."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1742,10 +1742,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "B",
     "explanation": "La descomposición de la biomasa puede consumir oxígeno disuelto y generar condiciones de hipoxia que afectan a los organismos acuáticos.",
     "optionFeedback": [
-      "La opción A (Aumento del oxígeno disuelto en todas las zonas del lago.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: La descomposición de la biomasa puede consumir oxígeno disuelto y generar condiciones de hipoxia que afectan a los organismos acuáticos.",
-      "La opción C (Desaparición inmediata de todos los nutrientes del agua.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (Interrupción permanente de la evaporación.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "El proceso descrito puede reducir el oxígeno disuelto por la descomposición; no implica un aumento general del oxígeno.",
+      "Correcta: los descomponedores consumen oxígeno al degradar la biomasa, lo que puede generar hipoxia.",
+      "Los nutrientes favorecen el crecimiento de algas; no desaparecen de inmediato por el proceso descrito.",
+      "La eutrofización no interrumpe permanentemente la evaporación."
     ],
     "competency": "Explicación de fenómenos"
   }
