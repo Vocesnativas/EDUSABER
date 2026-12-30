@@ -1054,42 +1054,43 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "A solution has a pH of 4. How is it classified?",
+    "stimulus": "ANÁLISIS DE UNA MUESTRA | Escala de pH\n\nEn una práctica de química, una muestra de una bebida presenta un pH de 4. Los estudiantes comparan el resultado con la escala de pH y deben clasificar la muestra. El ejercicio no solicita identificar la sustancia, sino interpretar el valor medido según su carácter ácido, neutro o básico.",
+    "question": "¿Cómo se clasifica la muestra?",
     "options": [
       {
         "letter": "A",
-        "text": "Neutra"
+        "text": "Neutra."
       },
       {
         "letter": "B",
-        "text": "Ácida"
+        "text": "Ácida."
       },
       {
         "letter": "C",
-        "text": "Básica"
+        "text": "Básica."
       },
       {
         "letter": "D",
-        "text": "Metálica"
+        "text": "Metálica."
       }
     ],
     "correct": "B",
-    "explanation": "A pH below 7 indicates an acidic solution.",
+    "explanation": "Un pH inferior a 7 indica acidez; por tanto, pH 4 corresponde a una muestra ácida.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: A pH below 7 indicates an acidic solution.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (Neutra.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Un pH inferior a 7 indica acidez; por tanto, pH 4 corresponde a una muestra ácida.",
+      "La opción C (Básica.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Metálica.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-32",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "An object with a mass of 3 kg moves at 4 m/s. What is its kinetic energy?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "ENERGÍA POTENCIAL GRAVITATORIA | Elevación de una carga\n\nUn estudiante eleva una caja de 3 kilogramos hasta una plataforma situada a 4 metros del suelo. Para el cálculo se usa g=10 m/s² y se toma el suelo como nivel de referencia de energía potencial gravitatoria. Se desprecia cualquier cambio de energía asociado con la deformación de la caja.",
+    "question": "¿Cuál es la energía potencial gravitatoria de la caja en la plataforma?",
     "options": [
       {
         "letter": "A",
@@ -1097,67 +1098,69 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "24 J"
+        "text": "40 J"
       },
       {
         "letter": "C",
-        "text": "36 J"
+        "text": "120 J"
       },
       {
         "letter": "D",
-        "text": "28 J"
+        "text": "300 J"
       }
     ],
-    "correct": "B",
-    "explanation": "Kinetic energy is ½mv² = ½ × 3 × 4² = 24 J.",
+    "correct": "C",
+    "explanation": "Ep=mgh=3×10×4=120 J.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Kinetic energy is ½mv² = ½ × 3 × 4² = 24 J.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (12 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (40 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Ep=mgh=3×10×4=120 J.",
+      "La opción D (300 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-33",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Indagación",
-    "stimulus": "",
-    "question": "An experiment changes the concentration of a reactant and measures reaction speed. Which condition should remain constant to isolate the effect of concentration?",
+    "stimulus": "REACCIÓN QUÍMICA | Efecto de la concentración\n\nUn laboratorio escolar compara la rapidez de una reacción al utilizar distintas concentraciones de un reactivo. El equipo desea aislar el efecto de esa concentración y por ello mantiene iguales la temperatura, el volumen total, la cantidad de catalizador y el procedimiento de medición. Solo cambia la concentración del reactivo estudiado.",
+    "question": "¿Qué condiciones conviene mantener constantes durante la comparación?",
     "options": [
       {
         "letter": "A",
-        "text": "The concentration being tested."
+        "text": "La concentración que se está modificando."
       },
       {
         "letter": "B",
-        "text": "The temperature and the total volume of the solution."
+        "text": "La temperatura y la cantidad de catalizador."
       },
       {
         "letter": "C",
-        "text": "The measured reaction speed."
+        "text": "La rapidez de reacción que se quiere medir."
       },
       {
         "letter": "D",
-        "text": "La conclusión que espera el investigador."
+        "text": "La conclusión que se espera obtener."
       }
     ],
     "correct": "B",
-    "explanation": "Keeping temperature and total volume constant helps isolate the effect of reactant concentration.",
+    "explanation": "Controlar temperatura y catalizador reduce explicaciones alternativas para las diferencias en la rapidez observada.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (La concentración que se está modificando.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Controlar temperatura y catalizador reduce explicaciones alternativas para las diferencias en la rapidez observada.",
+      "La opción C (La rapidez de reacción que se quiere medir.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (La conclusión que se espera obtener.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-34",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "¿Cuánto calor necesita 3 kg de agua para aumentar 15 °C? Usa c = 4.200 J/(kg·°C).",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CALORIMETRÍA | Energía transferida al agua\n\nEn un recipiente aislado se calientan 3 kilogramos de agua y su temperatura aumenta 15 °C. Para estimar la energía transferida, se utiliza el calor específico del agua, 4.200 J/(kg·°C), y se supone que no hay cambio de estado ni pérdidas significativas al entorno.",
+    "question": "¿Cuánto calor absorbió el agua?",
     "options": [
       {
         "letter": "A",
@@ -1165,33 +1168,34 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "189000 J"
+        "text": "189.000 J"
       },
       {
         "letter": "C",
-        "text": "63000 J"
+        "text": "63.000 J"
       },
       {
         "letter": "D",
-        "text": "94500 J"
+        "text": "94.500 J"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Se aplica Q = mcΔT: 4.200 × 3 × 15 = 189000 J.",
+    "explanation": "Q=mcΔT=3×4.200×15=189.000 J.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Se aplica Q = mcΔT: 4.200 × 3 × 15 = 189000 J.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (45 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Q=mcΔT=3×4.200×15=189.000 J.",
+      "La opción C (63.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (94.500 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-35",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "Un vehículo aumenta su velocidad de 6 m/s a 17 m/s en 3 s. ¿Cuál es su aceleración media?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "MOVIMIENTO DE UN CICLISTA | Aceleración media\n\nUn ciclista aumenta su velocidad de 6 m/s a 17 m/s durante 3 segundos en un tramo recto. Para describir el cambio de velocidad, se calcula la aceleración media del intervalo. Se supone que los valores registrados corresponden al inicio y al final del mismo periodo de tiempo.",
+    "question": "¿Cuál es la aceleración media del ciclista?",
     "options": [
       {
         "letter": "A",
@@ -1199,11 +1203,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "3.6666666666666665 m/s²"
+        "text": "3,67 m/s²"
       },
       {
         "letter": "C",
-        "text": "5.666666666666667 m/s²"
+        "text": "5,67 m/s²"
       },
       {
         "letter": "D",
@@ -1211,89 +1215,92 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La aceleración media es (vf − vi)/t = (17 − 6)/3 = 3.6666666666666665 m/s².",
+    "explanation": "a=(17−6)/3=11/3≈3,67 m/s².",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La aceleración media es (vf − vi)/t = (17 − 6)/3 = 3.6666666666666665 m/s².",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (11 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: a=(17−6)/3=11/3≈3,67 m/s².",
+      "La opción C (5,67 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (2 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-36",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "In a population of bacteria exposed to antibiotics, resistant individuals survive and reproduce more often. Which process explains the change?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "RESISTENCIA A ANTIBIÓTICOS | Cambio en una población bacteriana\n\nEn una población bacteriana existe variación heredable en la resistencia a un antibiótico. Al aplicar el medicamento, las bacterias sensibles disminuyen y algunas resistentes sobreviven y se reproducen. Tras varias generaciones, aumenta la proporción de bacterias resistentes. El fenómeno se interpreta considerando la variación previa y el éxito reproductivo diferencial.",
+    "question": "¿Qué proceso explica el aumento de la resistencia en la población?",
     "options": [
       {
         "letter": "A",
-        "text": "Uso y desuso dirigido por necesidad individual."
+        "text": "La selección natural, que favorece la reproducción de bacterias resistentes."
       },
       {
         "letter": "B",
-        "text": "Natural selection."
+        "text": "El uso y desuso dirigido por la necesidad de cada bacteria."
       },
       {
         "letter": "C",
-        "text": "Generación espontánea de rasgos adquiridos."
+        "text": "La generación espontánea de resistencia en todas las bacterias."
       },
       {
         "letter": "D",
-        "text": "Cambio intencional del ADN por decisión del organismo."
+        "text": "La decisión individual de modificar el ADN para sobrevivir."
       }
     ],
-    "correct": "B",
-    "explanation": "Natural selection increases the frequency of heritable traits that improve survival and reproduction in a given environment.",
+    "correct": "A",
+    "explanation": "La selección natural cambia la frecuencia de variantes heredables cuando algunas dejan más descendencia bajo determinadas condiciones.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Natural selection increases the frequency of heritable traits that improve survival and reproduction in a given environment.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: La selección natural cambia la frecuencia de variantes heredables cuando algunas dejan más descendencia bajo determinadas condiciones.",
+      "La opción B (El uso y desuso dirigido por la necesidad de cada bacteria.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (La generación espontánea de resistencia en todas las bacterias.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (La decisión individual de modificar el ADN para sobrevivir.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-37",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "An increase in atmospheric methane can contribute to global warming mainly because it:",
+    "stimulus": "METANO EN LA ATMÓSFERA | Gases de efecto invernadero\n\nEl metano es uno de los gases que participan en el efecto invernadero. Cuando aumenta su concentración atmosférica, cambia la manera en que el sistema terrestre absorbe y reemite la radiación infrarroja. Un equipo analiza este mecanismo para explicar su contribución al calentamiento del clima.",
+    "question": "¿Por qué el aumento de metano puede contribuir al calentamiento global?",
     "options": [
       {
         "letter": "A",
-        "text": "La desaparición de la energía solar."
+        "text": "Porque aumenta la gravedad de la Tierra."
       },
       {
         "letter": "B",
-        "text": "Increases the atmosphere's retention of infrared energy."
+        "text": "Porque absorbe y reemite radiación infrarroja."
       },
       {
         "letter": "C",
-        "text": "La detención total del ciclo del agua."
+        "text": "Porque elimina toda la radiación solar."
       },
       {
         "letter": "D",
-        "text": "La reducción de la gravedad terrestre."
+        "text": "Porque detiene por completo el ciclo del agua."
       }
     ],
     "correct": "B",
-    "explanation": "Methane is a greenhouse gas that absorbs and re-emits infrared radiation.",
+    "explanation": "El metano absorbe y reemite radiación infrarroja, alterando el balance energético de la atmósfera.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Methane is a greenhouse gas that absorbs and re-emits infrared radiation.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (Porque aumenta la gravedad de la Tierra.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: El metano absorbe y reemite radiación infrarroja, alterando el balance energético de la atmósfera.",
+      "La opción C (Porque elimina toda la radiación solar.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Porque detiene por completo el ciclo del agua.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-38",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "In a town, 45 of 300 people surveyed reported a particular condition. What percentage does this represent?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "RESULTADOS DE UNA ENCUESTA | Cálculo porcentual\n\nEn una encuesta local participaron 300 personas y 45 indicaron utilizar transporte público todos los días. El equipo presenta el resultado como porcentaje de las personas encuestadas. No se afirma que la muestra represente automáticamente a toda la población del municipio.",
+    "question": "¿Qué porcentaje de las personas encuestadas reportó ese uso diario?",
     "options": [
       {
         "letter": "A",
@@ -1313,33 +1320,34 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "45 ÷ 300 × 100 = 15 %.",
+    "explanation": "45/300×100=15 %.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: 45 ÷ 300 × 100 = 15 %.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (5 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: 45/300×100=15 %.",
+      "La opción C (10 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (25 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-39",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "In an aquatic ecosystem, a large decline in phytoplankton would most directly affect the food web by:",
+    "component": "Explicación de fenómenos",
+    "stimulus": "ECOSISTEMA ACUÁTICO | Disminución del fitoplancton\n\nEl fitoplancton está formado por organismos fotosintéticos que constituyen productores fundamentales en muchos ecosistemas acuáticos. Una alteración de la calidad del agua provoca una disminución importante de su abundancia. Los investigadores analizan las consecuencias para los organismos que se alimentan directa o indirectamente de él.",
+    "question": "¿Qué efecto es más probable sobre la red alimentaria?",
     "options": [
       {
         "letter": "A",
-        "text": "Aumenta automáticamente la energía en todos los consumidores."
+        "text": "Aumenta automáticamente la energía de todos los consumidores."
       },
       {
         "letter": "B",
-        "text": "Reducing the energy available to organisms at higher trophic levels."
+        "text": "Disminuye la energía disponible para organismos de niveles tróficos superiores."
       },
       {
         "letter": "C",
-        "text": "Los descomponedores dejan de existir de inmediato."
+        "text": "Los descomponedores desaparecen de inmediato."
       },
       {
         "letter": "D",
@@ -1347,55 +1355,57 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Phytoplankton are primary producers that support many aquatic food webs.",
+    "explanation": "Al reducirse los productores, disminuye la entrada de energía a la red y pueden verse afectados los consumidores.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Phytoplankton are primary producers that support many aquatic food webs.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (Aumenta automáticamente la energía de todos los consumidores.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Al reducirse los productores, disminuye la entrada de energía a la red y pueden verse afectados los consumidores.",
+      "La opción C (Los descomponedores desaparecen de inmediato.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (La materia deja de circular en el ecosistema.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-40",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "In a cross Tt × Tt, what proportion of offspring is expected to have genotype tt?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "HERENCIA MENDELIANA | Cruce de dos heterocigotos\n\nEn una especie de planta, T representa un alelo dominante y t uno recesivo. Se cruzan dos individuos heterocigotos (Tt × Tt). Cada progenitor produce gametos con uno de sus alelos. El grupo representa las cuatro combinaciones posibles para estimar la proporción de descendientes con genotipo tt.",
+    "question": "¿Qué proporción de la descendencia se espera que tenga genotipo tt?",
     "options": [
       {
         "letter": "A",
-        "text": "50 %"
+        "text": "25 %"
       },
       {
         "letter": "B",
-        "text": "75 %"
+        "text": "50 %"
       },
       {
         "letter": "C",
-        "text": "Natural selection."
+        "text": "75 %"
       },
       {
         "letter": "D",
         "text": "100 %"
       }
     ],
-    "correct": "C",
-    "explanation": "The four possible combinations are TT, Tt, Tt and tt; one is tt.",
+    "correct": "A",
+    "explanation": "Las combinaciones posibles son TT, Tt, Tt y tt. Una de cuatro corresponde a tt: 25 %.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Las combinaciones posibles son TT, Tt, Tt y tt. Una de cuatro corresponde a tt: 25 %.",
+      "La opción B (50 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (75 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (100 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-41",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "A circuit has a voltage of 10 V and a resistance of 4 Ω. What current flows through it?",
+    "stimulus": "CIRCUITO DE CORRIENTE CONTINUA | Ley de Ohm\n\nUna batería de 10 voltios se conecta a una resistencia de 4 ohmios. Se considera que el componente cumple la ley de Ohm y que la resistencia permanece constante durante la medición. El estudiante debe calcular la corriente eléctrica que circula por el circuito.",
+    "question": "¿Cuál es la corriente que circula por la resistencia?",
     "options": [
       {
         "letter": "A",
@@ -1403,135 +1413,139 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "0.4 A"
+        "text": "0,4 A"
       },
       {
         "letter": "C",
-        "text": "2.5 A"
+        "text": "2,5 A"
       },
       {
         "letter": "D",
-        "text": "4.5 A"
+        "text": "4,5 A"
       }
     ],
     "correct": "C",
-    "explanation": "Current is I = V/R: 10 ÷ 4 = 2.5 A.",
+    "explanation": "I=V/R=10/4=2,5 A.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Current is I = V/R: 10 ÷ 4 = 2.5 A.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (40 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (0,4 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: I=V/R=10/4=2,5 A.",
+      "La opción D (4,5 A) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-42",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "A solution has a pH of 5. How is it classified?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "NEUTRALIZACIÓN | Mezcla de soluciones\n\nEn una experiencia se mezclan volúmenes adecuados de una solución ácida y otra básica. Durante la reacción, los iones responsables de la acidez y la basicidad pueden reaccionar para formar agua, mientras otros iones permanecen en solución. El pH final depende de las cantidades y concentraciones utilizadas.",
+    "question": "¿Qué información es necesaria para determinar si la mezcla final queda aproximadamente neutra?",
     "options": [
       {
         "letter": "A",
-        "text": "Neutra"
+        "text": "Conocer las cantidades y concentraciones de ácido y base que reaccionan."
       },
       {
         "letter": "B",
-        "text": "Básica"
+        "text": "Conocer únicamente el color de los recipientes."
       },
       {
         "letter": "C",
-        "text": "Ácida"
+        "text": "Saber cuál solución se preparó primero, sin considerar cantidades."
       },
       {
         "letter": "D",
-        "text": "Metálica"
+        "text": "Conocer la masa de los recipientes vacíos."
       }
     ],
-    "correct": "C",
-    "explanation": "A pH below 7 indicates an acidic solution.",
+    "correct": "A",
+    "explanation": "La neutralización depende de las cantidades químicas que reaccionan; el orden de preparación o el color del recipiente no permiten establecer el pH final.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: A pH below 7 indicates an acidic solution.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: La neutralización depende de las cantidades químicas que reaccionan; el orden de preparación o el color del recipiente no permiten establecer el pH final.",
+      "La opción B (Conocer únicamente el color de los recipientes.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (Saber cuál solución se preparó primero, sin considerar cantidades.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Conocer la masa de los recipientes vacíos.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-43",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "An object with a mass of 4 kg moves at 5 m/s. What is its kinetic energy?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CONSERVACIÓN DE LA ENERGÍA | Caída de una esfera\n\nUna esfera se suelta desde el reposo en una pista ideal sin fricción. A medida que desciende, disminuye su altura y aumenta su rapidez. Se desprecia la resistencia del aire y se toma como referencia el punto más bajo de la pista para analizar la energía mecánica.",
+    "question": "¿Qué ocurre con la energía mecánica total durante el descenso en el modelo ideal?",
     "options": [
       {
         "letter": "A",
-        "text": "20 J"
+        "text": "Se conserva, aunque la energía potencial disminuye y la cinética aumenta."
       },
       {
         "letter": "B",
-        "text": "100 J"
+        "text": "Desaparece a medida que aumenta la rapidez."
       },
       {
         "letter": "C",
-        "text": "50 J"
+        "text": "Se crea energía adicional en cada punto de la pista."
       },
       {
         "letter": "D",
-        "text": "55 J"
+        "text": "Toda la energía potencial se transforma en masa."
       }
     ],
-    "correct": "C",
-    "explanation": "Kinetic energy is ½mv² = ½ × 4 × 5² = 50 J.",
+    "correct": "A",
+    "explanation": "Sin fricción ni resistencia del aire, la energía mecánica se conserva: la disminución de energía potencial corresponde al aumento de energía cinética.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Kinetic energy is ½mv² = ½ × 4 × 5² = 50 J.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Sin fricción ni resistencia del aire, la energía mecánica se conserva: la disminución de energía potencial corresponde al aumento de energía cinética.",
+      "La opción B (Desaparece a medida que aumenta la rapidez.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (Se crea energía adicional en cada punto de la pista.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Toda la energía potencial se transforma en masa.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-44",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "A researcher changes the amount of catalyst and measures reaction speed. Which factors should be controlled?",
+    "component": "Indagación",
+    "stimulus": "CATALIZADORES | Diseño de una comparación experimental\n\nUn equipo estudia cómo cambia la rapidez de una reacción al modificar la cantidad de catalizador. Para que la comparación sea válida, decide conservar las mismas cantidades iniciales de reactivos, la misma temperatura y el mismo volumen de reacción. Solo varía la cantidad de catalizador entre ensayos.",
+    "question": "¿Qué variables deben mantenerse constantes para aislar el efecto del catalizador?",
     "options": [
       {
         "letter": "A",
-        "text": "The amount of catalyst being changed."
+        "text": "La cantidad de catalizador que se está modificando."
       },
       {
         "letter": "B",
-        "text": "El resultado que se desea medir."
+        "text": "La temperatura y las concentraciones iniciales de los reactivos."
       },
       {
         "letter": "C",
-        "text": "The temperature and initial reactant concentrations."
+        "text": "La rapidez de reacción que se desea medir."
       },
       {
         "letter": "D",
-        "text": "La conclusión que espera el investigador."
+        "text": "La conclusión del experimento."
       }
     ],
-    "correct": "C",
-    "explanation": "Other conditions should remain constant so the effect of catalyst amount can be evaluated.",
+    "correct": "B",
+    "explanation": "Mantener constantes la temperatura y las concentraciones iniciales permite evaluar con mayor claridad el efecto de cambiar la cantidad de catalizador.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (La cantidad de catalizador que se está modificando.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Mantener constantes la temperatura y las concentraciones iniciales permite evaluar con mayor claridad el efecto de cambiar la cantidad de catalizador.",
+      "La opción C (La rapidez de reacción que se desea medir.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (La conclusión del experimento.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-45",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "¿Cuánto calor necesita 4 kg de agua para aumentar 20 °C? Usa c = 4.200 J/(kg·°C).",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CAMBIO DE TEMPERATURA | Calor absorbido por agua\n\nUna muestra de 4 kilogramos de agua aumenta su temperatura en 20 °C durante una práctica. Se utiliza el calor específico de 4.200 J/(kg·°C) y se supone que la energía transferida se destina al calentamiento del agua, sin cambio de estado ni pérdidas relevantes.",
+    "question": "¿Cuánto calor absorbió la muestra?",
     "options": [
       {
         "letter": "A",
@@ -1539,33 +1553,34 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "84000 J"
+        "text": "84.000 J"
       },
       {
         "letter": "C",
-        "text": "336000 J"
+        "text": "336.000 J"
       },
       {
         "letter": "D",
-        "text": "168000 J"
+        "text": "168.000 J"
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: Se aplica Q = mcΔT: 4.200 × 4 × 20 = 336000 J.",
+    "explanation": "Q=mcΔT=4×4.200×20=336.000 J.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Se aplica Q = mcΔT: 4.200 × 4 × 20 = 336000 J.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (80 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (84.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Q=mcΔT=4×4.200×20=336.000 J.",
+      "La opción D (168.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-46",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "Un vehículo aumenta su velocidad de 7 m/s a 19 m/s en 4 s. ¿Cuál es su aceleración media?",
+    "stimulus": "MOVIMIENTO DE UN VEHÍCULO | Variación de velocidad\n\nUn vehículo cambia su velocidad de 7 m/s a 19 m/s durante un intervalo de 4 segundos. Se supone que el movimiento ocurre en línea recta y se solicita la aceleración media, que relaciona el cambio de velocidad con el tiempo transcurrido.",
+    "question": "¿Cuál es la aceleración media del vehículo?",
     "options": [
       {
         "letter": "A",
@@ -1573,7 +1588,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "4.75 m/s²"
+        "text": "4,75 m/s²"
       },
       {
         "letter": "C",
@@ -1581,93 +1596,96 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "D",
-        "text": "1.75 m/s²"
+        "text": "1,75 m/s²"
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: La aceleración media es (vf − vi)/t = (19 − 7)/4 = 3 m/s².",
+    "explanation": "a=(19−7)/4=12/4=3 m/s².",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La aceleración media es (vf − vi)/t = (19 − 7)/4 = 3 m/s².",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (12 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (4,75 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: a=(19−7)/4=12/4=3 m/s².",
+      "La opción D (1,75 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-47",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "In a dry environment, plants with inherited traits that reduce water loss leave more offspring. Which process explains this pattern?",
+    "stimulus": "ADAPTACIÓN A LA SEQUÍA | Selección natural en plantas\n\nEn una región seca, algunas plantas presentan variaciones heredables que reducen la pérdida de agua. Durante varias generaciones, esas plantas dejan más descendencia que otras con menor tolerancia a la sequía. Los investigadores observan un cambio en la frecuencia de las características dentro de la población.",
+    "question": "¿Qué proceso explica mejor el patrón observado?",
     "options": [
       {
         "letter": "A",
-        "text": "Uso y desuso dirigido por necesidad individual."
+        "text": "La selección natural que favorece rasgos heredables asociados con mayor éxito reproductivo."
       },
       {
         "letter": "B",
-        "text": "Generación espontánea de rasgos adquiridos."
+        "text": "El cambio intencional del ADN porque las plantas necesitan agua."
       },
       {
         "letter": "C",
-        "text": "Natural selection."
+        "text": "La aparición espontánea de rasgos adquiridos en todos los individuos."
       },
       {
         "letter": "D",
-        "text": "Cambio intencional del ADN por decisión del organismo."
+        "text": "El uso y desuso dirigido por la necesidad individual."
       }
     ],
-    "correct": "C",
-    "explanation": "Natural selection favors heritable traits that improve reproductive success under environmental conditions.",
+    "correct": "A",
+    "explanation": "La selección natural favorece variantes heredables que aumentan la supervivencia y reproducción en las condiciones ambientales.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Natural selection favors heritable traits that improve reproductive success under environmental conditions.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: La selección natural favorece variantes heredables que aumentan la supervivencia y reproducción en las condiciones ambientales.",
+      "La opción B (El cambio intencional del ADN porque las plantas necesitan agua.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (La aparición espontánea de rasgos adquiridos en todos los individuos.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (El uso y desuso dirigido por la necesidad individual.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-48",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "Higher concentrations of carbon dioxide affect Earth's energy balance because this gas:",
+    "component": "Explicación de fenómenos",
+    "stimulus": "DIÓXIDO DE CARBONO | Interacción con radiación infrarroja\n\nEl dióxido de carbono atmosférico participa en el efecto invernadero. Este gas puede absorber parte de la radiación infrarroja que emite la superficie terrestre y reemitirla en distintas direcciones. El aumento de su concentración modifica el balance energético del sistema climático.",
+    "question": "¿Qué propiedad del dióxido de carbono contribuye al efecto invernadero?",
     "options": [
       {
         "letter": "A",
-        "text": "La desaparición de la energía solar."
+        "text": "Absorber y reemitir parte de la radiación infrarroja saliente."
       },
       {
         "letter": "B",
-        "text": "La detención total del ciclo del agua."
+        "text": "Eliminar la gravedad terrestre."
       },
       {
         "letter": "C",
-        "text": "Absorbs and re-emits part of the outgoing infrared radiation."
+        "text": "Impedir que llegue toda la luz solar."
       },
       {
         "letter": "D",
-        "text": "La reducción de la gravedad terrestre."
+        "text": "Detener la circulación del agua en la atmósfera."
       }
     ],
-    "correct": "C",
-    "explanation": "Carbon dioxide is a greenhouse gas that influences the retention of heat in the climate system.",
+    "correct": "A",
+    "explanation": "El CO₂ interactúa con radiación infrarroja mediante absorción y reemisión, lo que influye en el balance energético.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Carbon dioxide is a greenhouse gas that influences the retention of heat in the climate system.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: El CO₂ interactúa con radiación infrarroja mediante absorción y reemisión, lo que influye en el balance energético.",
+      "La opción B (Eliminar la gravedad terrestre.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción C (Impedir que llegue toda la luz solar.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción D (Detener la circulación del agua en la atmósfera.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-49",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "In a sample of 400 people, 80 reported a particular condition. What proportion of the sample is affected?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "MUESTREO | Proporción en una población encuestada\n\nEn una muestra de 400 personas, 80 reportan una condición específica. El equipo de análisis calcula la proporción observada dentro de la muestra y aclara que la generalización a una población mayor depende de cómo se seleccionaron los participantes.",
+    "question": "¿Qué porcentaje de la muestra reportó la condición?",
     "options": [
       {
         "letter": "A",
@@ -1687,33 +1705,34 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "80 ÷ 400 × 100 = 20 %.",
+    "explanation": "80/400×100=20 %.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: 80 ÷ 400 × 100 = 20 %.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (10 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (15 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: 80/400×100=20 %.",
+      "La opción D (25 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-50",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "If grasses and other producers decline sharply in a grassland, what is a likely consequence?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "PASTIZAL | Consecuencias de la reducción de productores\n\nEn un pastizal, las gramíneas y otras plantas son productores que capturan energía y constituyen el alimento de numerosos herbívoros. Una sequía intensa reduce la cobertura vegetal durante varias temporadas. Los investigadores analizan las consecuencias que pueden extenderse desde los herbívoros hacia otros niveles de la red trófica.",
+    "question": "¿Cuál consecuencia es más probable si disminuyen de manera importante los productores?",
     "options": [
       {
         "letter": "A",
-        "text": "Aumenta automáticamente la energía en todos los consumidores."
+        "text": "Aumenta automáticamente la energía disponible para todos los consumidores."
       },
       {
         "letter": "B",
-        "text": "Los descomponedores dejan de existir de inmediato."
+        "text": "Los descomponedores desaparecen de inmediato."
       },
       {
         "letter": "C",
-        "text": "Less energy becomes available to herbivores and higher trophic levels."
+        "text": "Disminuye la energía disponible para herbívoros y niveles tróficos superiores."
       },
       {
         "letter": "D",
@@ -1721,12 +1740,13 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Producers capture energy and form the base of the food web; their decline affects consumers.",
+    "explanation": "Los productores sostienen la entrada de energía a la red alimentaria; su reducción afecta la disponibilidad de alimento para los consumidores.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Producers capture energy and form the base of the food web; their decline affects consumers.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (Aumenta automáticamente la energía disponible para todos los consumidores.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "La opción B (Los descomponedores desaparecen de inmediato.) no se ajusta al principio científico o al cálculo descrito en el contexto.",
+      "Correcta: Los productores sostienen la entrada de energía a la red alimentaria; su reducción afecta la disponibilidad de alimento para los consumidores.",
+      "La opción D (La materia deja de circular en el ecosistema.) no se ajusta al principio científico o al cálculo descrito en el contexto."
+    ],
+    "competency": "Explicación de fenómenos"
   }
 ];
