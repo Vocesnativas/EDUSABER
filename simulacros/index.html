@@ -97,7 +97,7 @@ function begin(){
  answers=Array(10).fill(null);current=0;finished=false;show('quiz');render();
 }
 function render(){
- const q=questions[current];$('competency').textContent=q.component||areaName;$('qnumber').textContent='Pregunta '+(current+1)+' de '+questions.length;
+ const q=questions[current];$('competency').textContent=q.competency||q.component||areaName;$('qnumber').textContent='Pregunta '+(current+1)+' de '+questions.length;
  const context=$('context');if(q.stimulus){context.textContent=q.stimulus;context.classList.remove('hidden');}else{context.textContent='';context.classList.add('hidden');}
  $('question').textContent=q.question;
  const host=$('options');host.replaceChildren();
@@ -122,10 +122,10 @@ function finish(){
  const score=questions.filter((q,i)=>answers[i]===q.answerKey).length,percent=Math.round(score/10*100);
  $('score').textContent=score+'/10';$('percent').textContent=percent+'%';$('level').textContent=percent>=85?'Avanzado':percent>=60?'En desarrollo':'Por fortalecer';
  $('summary').textContent=percent>=85?'Demuestras un buen manejo de las habilidades evaluadas. Revisa las explicaciones para consolidar tu desempeño.':percent>=60?'Reconoces varias ideas y procedimientos, pero algunas habilidades necesitan práctica adicional.':'Este resultado es un punto de partida. Revisa las explicaciones y practica las habilidades señaladas.';
- const wrong=questions.map((q,i)=>({q,i})).filter(x=>answers[x.i]!==x.q.answerKey),skills=[...new Set(wrong.map(x=>x.q.component||areaName))];
+ const wrong=questions.map((q,i)=>({q,i})).filter(x=>answers[x.i]!==x.q.answerKey),skills=[...new Set(wrong.map(x=>x.q.competency||q.component||areaName))];
  $('strength').innerHTML='<strong>Tu resultado:</strong> '+score+' respuestas correctas y '+(10-score)+' por revisar. '+(wrong.length?'Las preguntas incorrectas o sin responder aparecen explicadas abajo.':'¡No tienes respuestas pendientes de revisión!');
  $('improve').innerHTML='<h3>Habilidades para fortalecer</h3>'+(skills.length?skills.map(x=>'<p>• '+safe(x)+'</p>').join(''):'<p>Continúa practicando para mantener y ampliar estas habilidades.</p>');
- $('review').innerHTML=questions.map((q,i)=>{const ok=answers[i]===q.answerKey,chosen=answers[i]===null?'Sin respuesta':answers[i]+'. '+q.normalizedOptions.find(o=>o.letter===answers[i]).text,correct=q.normalizedOptions.find(o=>o.letter===q.answerKey);return '<article class="review"><div class="qtop"><span class="pill">Pregunta '+(i+1)+' · '+safe(q.component||areaName)+'</span><span class="pill">'+(ok?'Correcta':'Por revisar')+'</span></div><h3>'+safe(q.question)+'</h3><p class="small"><strong>Tu respuesta:</strong> '+safe(chosen)+'</p><p class="small"><strong>Respuesta correcta:</strong> '+safe(correct.letter+'. '+correct.text)+'</p><div class="feedback '+(ok?'good':'needs')+'"><strong>Explicación</strong><p>'+safe(q.explanation||'Revisa la información y el concepto evaluado.')+'</p></div></article>';}).join('');
+ $('review').innerHTML=questions.map((q,i)=>{const ok=answers[i]===q.answerKey,chosen=answers[i]===null?'Sin respuesta':answers[i]+'. '+q.normalizedOptions.find(o=>o.letter===answers[i]).text,correct=q.normalizedOptions.find(o=>o.letter===q.answerKey);return '<article class="review"><div class="qtop"><span class="pill">Pregunta '+(i+1)+' · '+safe(q.competency||q.component||areaName)+'</span><span class="pill">'+(ok?'Correcta':'Por revisar')+'</span></div><h3>'+safe(q.question)+'</h3><p class="small"><strong>Tu respuesta:</strong> '+safe(chosen)+'</p><p class="small"><strong>Respuesta correcta:</strong> '+safe(correct.letter+'. '+correct.text)+'</p><div class="feedback '+(ok?'good':'needs')+'"><strong>Explicación</strong><p>'+safe(q.explanation||'Revisa la información y el concepto evaluado.')+'</p></div></article>';}).join('');
  try{const key='edusaberResults',data=JSON.parse(localStorage.getItem(key)||'[]');data.push({grade:gradeName,area:areaName+' · Simulacro',score,total:10,percent,date:new Date().toISOString(),source:'simulacro'});localStorage.setItem(key,JSON.stringify(data));}catch(e){}
  show('results');window.scrollTo({top:0,behavior:'smooth'});
 }
