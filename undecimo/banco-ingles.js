@@ -738,36 +738,36 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-22",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Grammar",
-    "stimulus": "WITNESS STATEMENTS | Evaluating information\n\nThe witness gave a reliable account of the event. The report includes details that can be checked against other evidence.",
-    "question": "What does “reliable” mean in the sentence “The witness gave a reliable account of the event”?",
+    "component": "Vocabulary",
+    "stimulus": "A WITNESS STATEMENT | Meaning in context\n\nThe newspaper reports that a witness gave an accurate account of the accident. The statement includes the sequence of events and details that other people can verify.",
+    "question": "What does “account” mean in this context?",
     "options": [
       {
         "letter": "A",
-        "text": "Trustworthy"
+        "text": "A bank account."
       },
       {
         "letter": "B",
-        "text": "Expensive"
+        "text": "A description or report of an event."
       },
       {
         "letter": "C",
-        "text": "Difficult to read"
+        "text": "A payment for a service."
       },
       {
         "letter": "D",
-        "text": "Unrelated"
+        "text": "A personal opinion about the weather."
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: “Reliable” means dependable or trustworthy.",
+    "correct": "B",
+    "explanation": "In this context, “account” means a description or report of what happened.",
     "optionFeedback": [
-      "Correcta: “Reliable” means dependable or trustworthy.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: In this context, “account” means a description or report of what happened.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
     ],
-    "competency": "Grammar"
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-23",
@@ -843,36 +843,36 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-25",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading comprehension",
-    "stimulus": "REPORTED SPEECH | A student's statement\n\nA student says: “I am preparing the report.” Later, another student tells the teacher what the first student said.",
-    "question": "Choose the correct reported speech: He said, “I am preparing the report.”",
+    "component": "Grammar",
+    "stimulus": "REPORTED SPEECH | A student's statement\n\nA student tells the teacher: “I am preparing the report.” Later, the teacher tells a colleague what the student said, changing the pronoun and verb tense as required by reported speech.",
+    "question": "Choose the correct reported speech.",
     "options": [
       {
         "letter": "A",
-        "text": "She said that she was studying for the exam."
+        "text": "He said that he was preparing the report."
       },
       {
         "letter": "B",
-        "text": "She said that I am studying for the exam."
+        "text": "He said that I am preparing the report."
       },
       {
         "letter": "C",
-        "text": "She said that she studying the exam."
+        "text": "He says that he were preparing the report."
       },
       {
         "letter": "D",
-        "text": "She says that she were studied."
+        "text": "He said that he preparing the report."
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: In reported speech, present continuous commonly shifts to past continuous after a past reporting verb.",
+    "explanation": "The pronoun changes from I to he, and present continuous commonly shifts to past continuous after a past reporting verb.",
     "optionFeedback": [
-      "Correcta: In reported speech, present continuous commonly shifts to past continuous after a past reporting verb.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correct: The pronoun changes from I to he, and present continuous commonly shifts to past continuous after a past reporting verb.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
     ],
-    "competency": "Reading comprehension"
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-26",
@@ -1019,16 +1019,16 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "A SCIENCE PROJECT | Explaining a consequence\n\nThe results were inconclusive. The scientists decided to repeat the experiment because the first set of observations did not provide enough evidence.",
-    "question": "Choose the connector that best completes the sentence: “The results were inconclusive; ___, the scientists repeated the experiment.”",
+    "stimulus": "PRESENTING DIFFERENT VIEWS | Contrast connector\n\nThe first survey included only a small group of participants. The researchers nevertheless decided to publish a preliminary description while clearly explaining the limitation.",
+    "question": "Choose the connector that best completes the sentence: “The sample was small; ___, the team presented the results as preliminary.”",
     "options": [
       {
         "letter": "A",
-        "text": "although"
+        "text": "therefore"
       },
       {
         "letter": "B",
-        "text": "therefore"
+        "text": "however"
       },
       {
         "letter": "C",
@@ -1036,14 +1036,14 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "D",
-        "text": "meanwhile"
+        "text": "because of"
       }
     ],
     "correct": "B",
-    "explanation": "“Therefore” introduces a consequence: the inconclusive results led the scientists to repeat the experiment.",
+    "explanation": "“However” introduces a contrast between the small sample and the decision to present preliminary results.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Therefore” introduces a consequence: the inconclusive results led the scientists to repeat the experiment.",
+      "Correct: “However” introduces a contrast between the small sample and the decision to present preliminary results.",
       "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
@@ -1158,36 +1158,36 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-34",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Grammar",
-    "stimulus": "CLASSROOM RULES | Obligation and advice\n\nA teacher explains that students are required to bring their identification cards to the examination. The rule is compulsory, not simply a suggestion or possibility.",
-    "question": "Choose the correct modal: “Students ___ bring their identification cards to the examination.”",
+    "component": "Communicative functions",
+    "stimulus": "GIVING ADVICE | Preparing for an examination\n\nA student has an important examination next week. A classmate recommends reviewing the notes every day, although this is advice rather than a compulsory school rule.",
+    "question": "Choose the modal that best expresses advice: “You ___ review your notes before the examination.”",
     "options": [
       {
         "letter": "A",
-        "text": "might"
+        "text": "mustn't"
       },
       {
         "letter": "B",
-        "text": "must"
+        "text": "should"
       },
       {
         "letter": "C",
-        "text": "would"
+        "text": "might have"
       },
       {
         "letter": "D",
-        "text": "could have"
+        "text": "would have"
       }
     ],
     "correct": "B",
-    "explanation": "“Must” expresses a strong obligation or requirement.",
+    "explanation": "“Should” is commonly used to give advice or make a recommendation.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Must” expresses a strong obligation or requirement.",
+      "Correct: “Should” is commonly used to give advice or make a recommendation.",
       "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
-    "competency": "Grammar"
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-35",
@@ -1264,31 +1264,31 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "A SCHOOL PROJECT | Understanding a phrasal verb\n\nThe students planned a recycling activity, but they had to postpone it because heavy rain flooded the schoolyard. They will organize it again next week.",
-    "question": "What does “put off” mean in the sentence “They had to put off the activity”?",
+    "stimulus": "A TEAM PROJECT | Contrast between difficulty and result\n\nThe task was difficult. The team nevertheless completed it before the deadline, showing that the difficulty did not prevent them from finishing.",
+    "question": "Choose the correct connector: “___ the task was difficult, the team completed it.”",
     "options": [
       {
         "letter": "A",
-        "text": "Cancel forever."
+        "text": "Although"
       },
       {
         "letter": "B",
-        "text": "Postpone."
+        "text": "Because of"
       },
       {
         "letter": "C",
-        "text": "Explain."
+        "text": "Therefore"
       },
       {
         "letter": "D",
-        "text": "Continue immediately."
+        "text": "Unless"
       }
     ],
-    "correct": "B",
-    "explanation": "“Put off” means to postpone or arrange something for a later time.",
+    "correct": "A",
+    "explanation": "“Although” introduces a contrasting clause followed by a subject and verb.",
     "optionFeedback": [
-      "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Put off” means to postpone or arrange something for a later time.",
+      "Correct: “Although” introduces a contrasting clause followed by a subject and verb.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
       "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
@@ -1334,31 +1334,31 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "PRESENTATION RULES | A short notice\n\nA notice at the entrance says: “Visitors are asked to turn off their phones during the presentation.” The instruction is intended to help the audience listen without interruptions.",
-    "question": "What does the notice ask visitors to do?",
+    "stimulus": "SCHOOL SCIENCE FAIR | Change of date\n\nA notice on the school website says: “The science fair scheduled for Thursday has been postponed until next Tuesday because the exhibition hall needs repairs. All student projects should remain registered.”",
+    "question": "When will the science fair take place?",
     "options": [
       {
         "letter": "A",
-        "text": "Buy a new phone."
+        "text": "On Thursday."
       },
       {
         "letter": "B",
-        "text": "Turn off their phones during the presentation."
+        "text": "Next Tuesday."
       },
       {
         "letter": "C",
-        "text": "Learn how phones are manufactured."
+        "text": "Tomorrow morning."
       },
       {
         "letter": "D",
-        "text": "Visit a phone repair service."
+        "text": "It has been cancelled permanently."
       }
     ],
     "correct": "B",
-    "explanation": "The notice directly asks visitors to turn off their phones during the presentation.",
+    "explanation": "The notice states that the fair has been postponed until next Tuesday.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Correct: The notice directly asks visitors to turn off their phones during the presentation.",
+      "Correct: The notice states that the fair has been postponed until next Tuesday.",
       "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
@@ -1439,32 +1439,32 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "THE SCHOOL SCIENTIST | Relative clauses\n\nA student is writing a report about a scientist. The sentence must identify the person who developed a method for cleaning water.",
-    "question": "Choose the correct relative pronoun: “The scientist ___ developed the method received an award.”",
+    "stimulus": "A SCIENTIST'S DISCOVERY | Possessive relative pronoun\n\nA scientist developed a new method for testing water quality. The school newspaper wants to refer to the scientist and the research that belongs to that person.",
+    "question": "Choose the correct relative pronoun: “The scientist ___ research improved water testing received an award.”",
     "options": [
       {
         "letter": "A",
-        "text": "where"
-      },
-      {
-        "letter": "B",
         "text": "who"
       },
       {
+        "letter": "B",
+        "text": "where"
+      },
+      {
         "letter": "C",
-        "text": "when"
+        "text": "whose"
       },
       {
         "letter": "D",
-        "text": "whose of"
+        "text": "when"
       }
     ],
-    "correct": "B",
-    "explanation": "“Who” is the relative pronoun used to refer to a person performing the action.",
+    "correct": "C",
+    "explanation": "“Whose” expresses possession and links the scientist with that person's research.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Who” is the relative pronoun used to refer to a person performing the action.",
-      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Whose” expresses possession and links the scientist with that person's research.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
     "competency": "Grammar"
@@ -1544,32 +1544,32 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "LABORATORY SAFETY | A compulsory rule\n\nBefore entering the school laboratory, every student must wear safety glasses. The teacher explains that this is a required safety measure.",
-    "question": "Choose the modal that expresses the rule: “Students ___ wear safety glasses in the laboratory.”",
+    "stimulus": "RESTRICTED AREA | Safety instruction\n\nA sign on a laboratory door states that only authorized staff may enter. Students must stay outside unless a teacher gives permission.",
+    "question": "Choose the modal that expresses prohibition: “Students ___ enter the laboratory without permission.”",
     "options": [
       {
         "letter": "A",
-        "text": "might"
+        "text": "mustn't"
       },
       {
         "letter": "B",
-        "text": "would"
+        "text": "should"
       },
       {
         "letter": "C",
-        "text": "must"
+        "text": "might"
       },
       {
         "letter": "D",
-        "text": "could have"
+        "text": "would"
       }
     ],
-    "correct": "C",
-    "explanation": "“Must” expresses a compulsory rule or obligation.",
+    "correct": "A",
+    "explanation": "“Mustn't” expresses prohibition: entering without permission is not allowed.",
     "optionFeedback": [
-      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Mustn't” expresses prohibition: entering without permission is not allowed.",
       "Option B does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Must” expresses a compulsory rule or obligation.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
     "competency": "Communicative functions"
@@ -1649,8 +1649,8 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "A TEAM PROJECT | Contrast\n\nThe students had very little time to prepare their presentation. They nevertheless completed the activity before the deadline.",
-    "question": "Choose the correct connector: “___ having little time, they finished the activity.”",
+    "stimulus": "A TEAM PROJECT | Contrast connector\n\nThe students had very little time to prepare their presentation. They nevertheless completed the activity before the deadline.",
+    "question": "Choose the correct connector: “___ they had little time, they finished the activity.”",
     "options": [
       {
         "letter": "A",
@@ -1658,7 +1658,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "Despite"
+        "text": "Although"
       },
       {
         "letter": "C",
@@ -1670,10 +1670,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "“Despite” introduces a contrast and is followed by a noun or gerund.",
+    "explanation": "“Although” introduces a contrasting clause with a subject and verb.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Despite” introduces a contrast and is followed by a noun or gerund.",
+      "Correct: “Although” introduces a contrasting clause with a subject and verb.",
       "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
@@ -1684,32 +1684,32 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "A RESEARCH PROJECT | Identifying a person\n\nA researcher published a study about local biodiversity. The school newspaper wants to identify the researcher in a sentence that includes a relative clause.",
-    "question": "Choose the correct relative pronoun: “The researcher ___ published the study answered questions.”",
+    "stimulus": "A RESEARCH LABORATORY | Relative pronoun for a place\n\nThe research team works in a laboratory. The laboratory has special equipment for studying local biodiversity. The sentence must identify the place where the team works.",
+    "question": "Choose the correct relative pronoun: “The laboratory ___ the team works has special equipment.”",
     "options": [
       {
         "letter": "A",
-        "text": "where"
-      },
-      {
-        "letter": "B",
-        "text": "which"
-      },
-      {
-        "letter": "C",
         "text": "who"
       },
       {
+        "letter": "B",
+        "text": "which person"
+      },
+      {
+        "letter": "C",
+        "text": "where"
+      },
+      {
         "letter": "D",
-        "text": "whose of"
+        "text": "whose"
       }
     ],
     "correct": "C",
-    "explanation": "“Who” refers to a person and functions as the subject of the relative clause.",
+    "explanation": "“Where” introduces a relative clause referring to a place.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
       "Option B does not fit the meaning or grammatical structure required by the context.",
-      "Correct: “Who” refers to a person and functions as the subject of the relative clause.",
+      "Correct: “Where” introduces a relative clause referring to a place.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
     "competency": "Grammar"
@@ -1719,32 +1719,32 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "CONFERENCE INSTRUCTIONS | Mobile phones\n\nAt the entrance to a conference hall, an instruction reads: “Keep your mobile phone silent during the conference.” The organizers want speakers and participants to avoid interruptions.",
+    "stimulus": "CONFERENCE HALL | Emergency instruction\n\nA sign near the conference hall exit reads: “Keep this emergency exit clear at all times.” The instruction is intended to make sure people can leave the building safely if an emergency occurs.",
     "question": "What is the main purpose of the instruction?",
     "options": [
       {
         "letter": "A",
-        "text": "To invite visitors to buy phones."
+        "text": "To ask people to store their bags near the exit."
       },
       {
         "letter": "B",
-        "text": "To explain how phones are manufactured."
+        "text": "To keep the emergency exit free of obstacles."
       },
       {
         "letter": "C",
-        "text": "To ask participants to keep their phones silent."
+        "text": "To announce a phone repair service."
       },
       {
         "letter": "D",
-        "text": "To announce a phone repair service."
+        "text": "To invite visitors to use the exit as a meeting point."
       }
     ],
-    "correct": "C",
-    "explanation": "The instruction asks participants to silence their phones to prevent interruptions.",
+    "correct": "B",
+    "explanation": "The instruction asks people not to block the emergency exit so it remains available in an emergency.",
     "optionFeedback": [
       "Option A does not fit the meaning or grammatical structure required by the context.",
-      "Option B does not fit the meaning or grammatical structure required by the context.",
-      "Correct: The instruction asks participants to silence their phones to prevent interruptions.",
+      "Correct: The instruction asks people not to block the emergency exit so it remains available in an emergency.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
       "Option D does not fit the meaning or grammatical structure required by the context."
     ],
     "competency": "Reading comprehension"
