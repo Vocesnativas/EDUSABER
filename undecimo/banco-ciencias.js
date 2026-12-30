@@ -957,7 +957,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Entorno físico y vivo",
     "stimulus": "",
-    "question": "En un cruce Aa × Aa, ¿qué probabilidad existe de obtener descendencia con genotipo aa?",
+    "question": "In a population of bacteria exposed to antibiotics, resistant individuals survive and reproduce more often. Which process explains the change?",
     "options": [
       {
         "letter": "A",
@@ -965,7 +965,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "25 %"
+        "text": "Natural selection."
       },
       {
         "letter": "C",
@@ -977,7 +977,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
+    "explanation": "The Punnett square gives BB, Bb, Bb and bb; one of four outcomes is bb.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
@@ -991,7 +991,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ciencia, tecnología y sociedad",
     "stimulus": "",
-    "question": "Un circuito tiene un voltaje de 8 V y una resistencia de 3 Ω. ¿Qué corriente circula?",
+    "question": "An increase in atmospheric methane can contribute to global warming mainly because it:",
     "options": [
       {
         "letter": "A",
@@ -999,7 +999,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "2.6666666666666665 A"
+        "text": "Increases the atmosphere's retention of infrared energy."
       },
       {
         "letter": "C",
@@ -1025,27 +1025,27 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
     "stimulus": "",
-    "question": "Una solución tiene pH 4. ¿Cómo se clasifica?",
+    "question": "In a town, 45 of 300 people surveyed reported a particular condition. What percentage does this represent?",
     "options": [
       {
         "letter": "A",
-        "text": "Neutra"
+        "text": "5 %"
       },
       {
         "letter": "B",
-        "text": "Ácida"
+        "text": "15 %"
       },
       {
         "letter": "C",
-        "text": "Básica"
+        "text": "10 %"
       },
       {
         "letter": "D",
-        "text": "Metálica"
+        "text": "25 %"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
+    "explanation": "45 ÷ 300 × 100 = 15 %.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
@@ -1059,7 +1059,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
     "stimulus": "",
-    "question": "Un cuerpo de 3 kg se mueve a 4 m/s. ¿Cuál es su energía cinética?",
+    "question": "In an aquatic ecosystem, a large decline in phytoplankton would most directly affect the food web by:",
     "options": [
       {
         "letter": "A",
@@ -1067,7 +1067,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "24 J"
+        "text": "Reducing the energy available to organisms at higher trophic levels."
       },
       {
         "letter": "C",
@@ -1093,19 +1093,19 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Indagación",
     "stimulus": "",
-    "question": "En un experimento se modifica la temperatura y se mide la velocidad de una reacción. ¿Qué debe mantenerse constante para evaluar el efecto de la temperatura?",
+    "question": "An experiment changes the concentration of a reactant and measures reaction speed. Which condition should remain constant to isolate the effect of concentration?",
     "options": [
       {
         "letter": "A",
-        "text": "La temperatura de cada ensayo."
+        "text": "The concentration being tested."
       },
       {
         "letter": "B",
-        "text": "La cantidad y concentración de los reactivos."
+        "text": "The temperature and the total volume of the solution."
       },
       {
         "letter": "C",
-        "text": "El resultado que se desea medir."
+        "text": "The measured reaction speed."
       },
       {
         "letter": "D",
@@ -1113,7 +1113,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
+    "explanation": "Keeping temperature and total volume constant helps isolate the effect of reactant concentration.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
@@ -1331,7 +1331,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ciencia, tecnología y sociedad",
     "stimulus": "",
-    "question": "En un cruce Aa × Aa, ¿qué probabilidad existe de obtener descendencia con genotipo aa?",
+    "question": "In a dry environment, plants with inherited traits that reduce water loss leave more offspring. Which process explains this pattern?",
     "options": [
       {
         "letter": "A",
@@ -1343,7 +1343,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "25 %"
+        "text": "Natural selection."
       },
       {
         "letter": "D",
@@ -1351,7 +1351,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
+    "explanation": "The four possible combinations are TT, Tt, Tt and tt; one is tt.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
@@ -1365,7 +1365,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
     "stimulus": "",
-    "question": "Un circuito tiene un voltaje de 10 V y una resistencia de 4 Ω. ¿Qué corriente circula?",
+    "question": "Higher concentrations of carbon dioxide affect Earth's energy balance because this gas:",
     "options": [
       {
         "letter": "A",
@@ -1377,7 +1377,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "2.5 A"
+        "text": "Absorbs and re-emits part of the outgoing infrared radiation."
       },
       {
         "letter": "D",
@@ -1399,27 +1399,27 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
     "stimulus": "",
-    "question": "Una solución tiene pH 5. ¿Cómo se clasifica?",
+    "question": "In a sample of 400 people, 80 reported a particular condition. What proportion of the sample is affected?",
     "options": [
       {
         "letter": "A",
-        "text": "Neutra"
+        "text": "10 %"
       },
       {
         "letter": "B",
-        "text": "Básica"
+        "text": "15 %"
       },
       {
         "letter": "C",
-        "text": "Ácida"
+        "text": "20 %"
       },
       {
         "letter": "D",
-        "text": "Metálica"
+        "text": "25 %"
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
+    "explanation": "80 ÷ 400 × 100 = 20 %.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
@@ -1433,7 +1433,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Indagación",
     "stimulus": "",
-    "question": "Un cuerpo de 4 kg se mueve a 5 m/s. ¿Cuál es su energía cinética?",
+    "question": "If grasses and other producers decline sharply in a grassland, what is a likely consequence?",
     "options": [
       {
         "letter": "A",
@@ -1445,7 +1445,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "50 J"
+        "text": "Less energy becomes available to herbivores and higher trophic levels."
       },
       {
         "letter": "D",
@@ -1467,11 +1467,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Entorno físico y vivo",
     "stimulus": "",
-    "question": "En un experimento se modifica la temperatura y se mide la velocidad de una reacción. ¿Qué debe mantenerse constante para evaluar el efecto de la temperatura?",
+    "question": "A researcher changes the amount of catalyst and measures reaction speed. Which factors should be controlled?",
     "options": [
       {
         "letter": "A",
-        "text": "La temperatura de cada ensayo."
+        "text": "The amount of catalyst being changed."
       },
       {
         "letter": "B",
@@ -1479,7 +1479,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "La cantidad y concentración de los reactivos."
+        "text": "The temperature and initial reactant concentrations."
       },
       {
         "letter": "D",
@@ -1487,7 +1487,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
+    "explanation": "Other conditions should remain constant so the effect of catalyst amount can be evaluated.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
