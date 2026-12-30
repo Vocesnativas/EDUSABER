@@ -660,9 +660,9 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "explanation": "“Last month” signals the past simple: decided.",
     "optionFeedback": [
       "Correct: “Last month” signals the past simple: decided.",
-      "The other forms do not agree with the past-time reference or sentence structure.",
-      "The other forms do not agree with the past-time reference or sentence structure.",
-      "The other forms do not agree with the past-time reference or sentence structure."
+      "“Decide” is the base form; the sentence needs a past-tense verb.",
+      "“Deciding” is a gerund or participle and needs a suitable auxiliary.",
+      "“Decides” is present simple and does not match “Last month”."
     ]
   },
   {
@@ -694,12 +694,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "“Our class” is treated as a group receiving the action; the past passive is “was divided.”",
+    "explanation": "The subject is “we”, so the past passive form is “were divided”: “We were divided into small teams by our teacher.”",
     "optionFeedback": [
-      "“Were” does not agree with the singular subject “our class”; the other forms do not fit the past passive.",
-      "Correct: “Our class” is treated as a group receiving the action; the past passive is “was divided.”",
-      "“Were” does not agree with the singular subject “our class”; the other forms do not fit the past passive.",
-      "“Were” does not agree with the singular subject “our class”; the other forms do not fit the past passive."
+      "“Was” is singular and does not agree with the subject “we”.",
+      "Correct: “We were divided” uses the past passive with the plural subject “we”.",
+      "“Are” is present tense, but the passage describes a past event.",
+      "“Dividing” is not a complete passive verb phrase without an auxiliary."
     ]
   },
   {
@@ -733,10 +733,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The past-tense narrative requires “received.”",
     "optionFeedback": [
-      "Correct: The past-tense narrative requires “received.”",
-      "The other options do not form the correct past-tense verb phrase.",
-      "The other options do not form the correct past-tense verb phrase.",
-      "The other options do not form the correct past-tense verb phrase."
+      "Correct: “Received” is the past form needed in the narrative.",
+      "“Receiving” is a participle and does not complete the sentence by itself.",
+      "“Receive” is the base form, not the past form required here.",
+      "“Has receive” is not grammatical; the past participle would be “received”."
     ]
   },
   {
@@ -770,10 +770,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "C",
     "explanation": "“Ask someone to do something” is followed by the infinitive with “to.”",
     "optionFeedback": [
-      "The other forms do not complete the structure “asked us to prepare.”",
-      "The other forms do not complete the structure “asked us to prepare.”",
-      "Correct: “Ask someone to do something” is followed by the infinitive with “to.”",
-      "The other forms do not complete the structure “asked us to prepare.”"
+      "“Prepare” is a bare infinitive; this structure requires “to prepare”.",
+      "“Prepared” is past tense and does not fit after “asked us”.",
+      "Correct: “Ask someone to do something” is followed by the infinitive with “to”.",
+      "“Preparing” does not complete the verb pattern “asked us to…”."
     ]
   },
   {
@@ -789,11 +789,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "options": [
       {
         "letter": "A",
-        "text": "at"
+        "text": "on"
       },
       {
         "letter": "B",
-        "text": "on"
+        "text": "over"
       },
       {
         "letter": "C",
@@ -807,10 +807,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "C",
     "explanation": "“In the library” identifies the place where the group met.",
     "optionFeedback": [
-      "“At” can refer to a point or venue, but the natural phrase here is “in the library”; “on” and “by” do not fit.",
-      "“At” can refer to a point or venue, but the natural phrase here is “in the library”; “on” and “by” do not fit.",
+      "“On the library” does not express meeting inside the building.",
+      "“Over the library” suggests a position above it, not inside it.",
       "Correct: “In the library” identifies the place where the group met.",
-      "“At” can refer to a point or venue, but the natural phrase here is “in the library”; “on” and “by” do not fit."
+      "“By the library” means near it, not necessarily inside the building."
     ]
   },
   {
@@ -844,10 +844,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "The passage narrates completed actions in the past, so “designed” is required.",
     "optionFeedback": [
-      "The other forms do not match the past-tense narrative.",
-      "Correct: The passage narrates completed actions in the past, so “designed” is required.",
-      "The other forms do not match the past-tense narrative.",
-      "The other forms do not match the past-tense narrative."
+      "“Design” is the base form, but the passage narrates completed past actions.",
+      "Correct: “Designed” is the past form parallel to the other completed actions.",
+      "“Designing” is a participle and does not complete the past-tense clause.",
+      "“Designs” is present simple and does not match the past narrative."
     ]
   },
   {
@@ -881,10 +881,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "C",
     "explanation": "“Collected” is the past form parallel to “designed.”",
     "optionFeedback": [
-      "The other forms do not match the past-tense narrative.",
-      "The other forms do not match the past-tense narrative.",
-      "Correct: “Collected” is the past form parallel to “designed.”",
-      "The other forms do not match the past-tense narrative."
+      "“Collect” is the base form; the passage requires past tense.",
+      "“Collects” is present simple and does not agree with the past-time narrative.",
+      "Correct: “Collected” is the past form parallel to “designed”.",
+      "“Collecting” is a participle and does not complete this clause."
     ]
   },
   {
@@ -918,10 +918,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "The past perfect shows the activities were completed before the later reference point in the past, Friday.",
     "optionFeedback": [
-      "The other options do not express completion before that past reference point.",
-      "Correct: The past perfect shows the activities were completed before the later reference point in the past, Friday.",
-      "The other options do not express completion before that past reference point.",
-      "The other options do not express completion before that past reference point."
+      "“Have completed” is present perfect; the sentence refers to completion before a past point.",
+      "Correct: the past perfect “had completed” shows the work was finished before Friday in the past narrative.",
+      "“Will complete” refers to the future, not a past event.",
+      "“Completing” is a participle and does not form the required verb phrase."
     ]
   },
   {
@@ -955,10 +955,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The adjective “proud” is followed by the preposition “of.”",
     "optionFeedback": [
-      "Correct: The adjective “proud” is followed by the preposition “of.”",
-      "The standard expression is “proud of”; the other prepositions are not used here.",
-      "The standard expression is “proud of”; the other prepositions are not used here.",
-      "The standard expression is “proud of”; the other prepositions are not used here."
+      "Correct: the adjective “proud” is followed by the preposition “of”.",
+      "“Proud for” is not the standard preposition in this expression.",
+      "“Proud with” is not the standard collocation here.",
+      "“Proud at” does not complete the expression “proud of”."
     ]
   },
   {
@@ -992,10 +992,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The passage says the two tanks are beside the science building.",
     "optionFeedback": [
-      "Correct: The passage says the two tanks are beside the science building.",
-      "The other locations are not mentioned in the passage.",
-      "The other locations are not mentioned in the passage.",
-      "The other locations are not mentioned in the passage."
+      "Correct: the passage locates the tanks beside the science building.",
+      "The sports stadium is not mentioned as the location of the tanks.",
+      "The passage says the tanks are outside beside the science building, not inside the library.",
+      "The main road is not identified as the location."
     ]
   },
   {
@@ -1029,10 +1029,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "Rainwater travels from the roof through pipes into the tanks.",
     "optionFeedback": [
-      "The passage does not describe windows, buckets or soil as the route.",
-      "Correct: Rainwater travels from the roof through pipes into the tanks.",
-      "The passage does not describe windows, buckets or soil as the route.",
-      "The passage does not describe windows, buckets or soil as the route."
+      "The text says rainwater travels through pipes, not through windows.",
+      "Correct: pipes carry water from the roof into the tanks.",
+      "The passage does not describe students carrying the water in buckets.",
+      "The water is collected from the roof, not filtered through garden soil."
     ]
   },
   {
@@ -1066,10 +1066,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The passage states that students check the level every Monday.",
     "optionFeedback": [
-      "Correct: The passage states that students check the level every Monday.",
-      "Friday, monthly checks and holiday-only checks are not stated.",
-      "Friday, monthly checks and holiday-only checks are not stated.",
-      "Friday, monthly checks and holiday-only checks are not stated."
+      "Correct: the science club checks the water level every Monday.",
+      "Friday is not the day stated in the passage.",
+      "The filters are cleaned monthly; the water level is checked weekly.",
+      "The passage does not limit checks to school holidays."
     ]
   },
   {
@@ -1103,10 +1103,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "C",
     "explanation": "The collected water is used to irrigate the school garden.",
     "optionFeedback": [
-      "The passage specifically says the water is not used for drinking and does not mention the other uses.",
-      "The passage specifically says the water is not used for drinking and does not mention the other uses.",
-      "Correct: The collected water is used to irrigate the school garden.",
-      "The passage specifically says the water is not used for drinking and does not mention the other uses."
+      "The passage identifies irrigation of the garden as the use of collected water.",
+      "The water is not described as being used to wash classroom floors.",
+      "Food preparation is not mentioned as a use for the collected water.",
+      "Correct: students use the collected water to irrigate the school garden."
     ]
   },
   {
@@ -1140,10 +1140,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "A maintenance worker cleans the filters once a month.",
     "optionFeedback": [
-      "The passage names the maintenance worker, not the other people.",
-      "Correct: A maintenance worker cleans the filters once a month.",
-      "The passage names the maintenance worker, not the other people.",
-      "The passage names the maintenance worker, not the other people."
+      "The science club checks the water level; the maintenance worker cleans the filters.",
+      "Correct: the passage assigns filter cleaning to a maintenance worker.",
+      "The principal is not identified as the person who cleans the filters.",
+      "Visitors are not responsible for maintaining the system."
     ]
   },
   {
@@ -1177,10 +1177,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "C",
     "explanation": "The passage states that the filters are cleaned once a month.",
     "optionFeedback": [
-      "The other time intervals do not match the information given.",
-      "The other time intervals do not match the information given.",
-      "Correct: The passage states that the filters are cleaned once a month.",
-      "The other time intervals do not match the information given."
+      "The passage says the filters are cleaned monthly, not daily.",
+      "The water level is checked every Monday; filter cleaning is less frequent.",
+      "Correct: the maintenance worker cleans the filters once a month.",
+      "The passage does not say the filters are cleaned once a year."
     ]
   },
   {
@@ -1214,10 +1214,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "C",
     "explanation": "The text clearly states that the school does not use the collected water for drinking.",
     "optionFeedback": [
-      "The passage does not describe drinking it after treatment or boiling.",
-      "The passage does not describe drinking it after treatment or boiling.",
-      "Correct: The text clearly states that the school does not use the collected water for drinking.",
-      "The passage does not describe drinking it after treatment or boiling."
+      "The text clearly says the collected water is not used for drinking.",
+      "Teachers are not described as drinking the collected water.",
+      "Correct: the school uses the collected water for irrigation, not for drinking.",
+      "Boiling is not mentioned as a way to make this water drinkable."
     ]
   },
   {
@@ -1251,10 +1251,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The final sentence says the club will compare water use before and after the system was installed.",
     "optionFeedback": [
-      "Correct: The final sentence says the club will compare water use before and after the system was installed.",
-      "The other topics are not part of the stated plan.",
-      "The other topics are not part of the stated plan.",
-      "The other topics are not part of the stated plan."
+      "Correct: the club plans to compare water use before and after the system was installed.",
+      "Uniform costs are unrelated to the stated evaluation plan.",
+      "The number of library books is not part of the project.",
+      "The project evaluates water use, not examination grades."
     ]
   },
   {
@@ -1288,10 +1288,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The students compare water samples from upstream and downstream locations.",
     "optionFeedback": [
-      "Correct: The students compare water samples from upstream and downstream locations.",
-      "The passage describes monitoring water, not road construction, counting all fish or changing the weather.",
-      "The passage describes monitoring water, not road construction, counting all fish or changing the weather.",
-      "The passage describes monitoring water, not road construction, counting all fish or changing the weather."
+      "Correct: the project compares water conditions at upstream and downstream points.",
+      "The passage does not describe building a road.",
+      "The students collected water samples; they did not count every fish.",
+      "The project does not attempt to change the weather."
     ]
   },
   {
@@ -1325,10 +1325,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "The passage identifies roads, gardens and construction areas as other possible sources.",
     "optionFeedback": [
-      "The drains did carry muddy water, and samples were collected; the passage does not say the river was clear.",
-      "Correct: The passage identifies roads, gardens and construction areas as other possible sources.",
-      "The drains did carry muddy water, and samples were collected; the passage does not say the river was clear.",
-      "The drains did carry muddy water, and samples were collected; the passage does not say the river was clear."
+      "The drains did carry muddy water, but the students recognized other possible sources too.",
+      "Correct: rainfall can wash soil from roads, gardens and construction areas into the river.",
+      "The passage reports suspended material, especially after heavy rain.",
+      "The group collected samples over three months, so it did not lack measurements."
     ]
   },
   {
@@ -1362,10 +1362,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Measurements from rainy days alone may not represent conditions during dry periods.",
     "optionFeedback": [
-      "Correct: Measurements from rainy days alone may not represent conditions during dry periods.",
-      "The passage warns against drawing a broad conclusion from limited observations.",
-      "The passage warns against drawing a broad conclusion from limited observations.",
-      "The passage warns against drawing a broad conclusion from limited observations."
+      "Correct: rainy-day measurements alone may not represent the river’s usual conditions during dry weather.",
+      "The passage does not claim that drains are the proven cause of all pollution.",
+      "Further measurements are recommended, so one set of rainy-day results is not enough.",
+      "The students observed higher suspended material after heavy rain, so rainfall may matter."
     ]
   },
   {
@@ -1399,10 +1399,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "Comparing different weather conditions can help evaluate how rainfall relates to suspended material.",
     "optionFeedback": [
-      "The aim is to gather more evidence, not remove rainfall data or replace measurements with opinions.",
-      "Correct: Comparing different weather conditions can help evaluate how rainfall relates to suspended material.",
-      "The aim is to gather more evidence, not remove rainfall data or replace measurements with opinions.",
-      "The aim is to gather more evidence, not remove rainfall data or replace measurements with opinions."
+      "The students need rainfall data to compare conditions, not to avoid recording it.",
+      "Correct: sampling in both weather conditions helps determine whether the pattern changes with rainfall.",
+      "The purpose is to examine variation, not to make all samples identical.",
+      "The project is based on measurements and evidence, not opinions."
     ]
   },
   {
@@ -1436,10 +1436,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "B",
     "explanation": "The students identify a pattern but acknowledge that several sources may contribute and further sampling is needed.",
     "optionFeedback": [
-      "The other statements claim certainty or facts that the passage does not support.",
-      "Correct: The students identify a pattern but acknowledge that several sources may contribute and further sampling is needed.",
-      "The other statements claim certainty or facts that the passage does not support.",
-      "The other statements claim certainty or facts that the passage does not support."
+      "The students explicitly avoid claiming that one drain caused every change.",
+      "Correct: the observations suggest a pattern, but other sources may contribute and further evidence is needed.",
+      "The passage does not establish that the water is safe for every use.",
+      "The downstream measurements changed after heavy rain, so the statement is unsupported."
     ]
   },
   {
@@ -1474,9 +1474,9 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "explanation": "“At the community garden” identifies the meeting place.",
     "optionFeedback": [
       "Correct: “At the community garden” identifies the meeting place.",
-      "“In” would suggest being inside the garden area; “on” and “by” do not fit the natural phrase here.",
-      "“In” would suggest being inside the garden area; “on” and “by” do not fit the natural phrase here.",
-      "“In” would suggest being inside the garden area; “on” and “by” do not fit the natural phrase here."
+      "“In” could suggest inside the garden, but the natural location phrase in this sentence is “at the community garden”.",
+      "“On the community garden” is not a natural way to identify the meeting place.",
+      "“By” means beside or near the garden, not necessarily at the meeting location."
     ]
   },
   {
@@ -1510,10 +1510,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The comparative adjective “cleaner” describes the aim of making the area more clean.",
     "optionFeedback": [
-      "Correct: The comparative adjective “cleaner” describes the aim of making the area more clean.",
-      "“Cleanest” is a superlative, while “cleanly” and “cleaning” do not fit after “make the area.”",
-      "“Cleanest” is a superlative, while “cleanly” and “cleaning” do not fit after “make the area.”",
-      "“Cleanest” is a superlative, while “cleanly” and “cleaning” do not fit after “make the area.”"
+      "Correct: “Cleaner” is the comparative adjective after “make the area”.",
+      "“Cleanest” is a superlative and would require a comparison among several areas.",
+      "“Cleanly” is an adverb, not the adjective required after “make the area”.",
+      "“Cleaning” is a gerund or participle and does not fit the object complement."
     ]
   },
   {
@@ -1547,10 +1547,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "“Which tools” asks about the particular tools needed.",
     "optionFeedback": [
-      "Correct: “Which tools” asks about the particular tools needed.",
-      "“Who” refers to people, “where” to places and “whose” to possession.",
-      "“Who” refers to people, “where” to places and “whose” to possession.",
-      "“Who” refers to people, “where” to places and “whose” to possession."
+      "Correct: “Which tools” asks about the specific objects needed.",
+      "“Who” refers to people, not tools.",
+      "“Where” asks about a place, not which objects are needed.",
+      "“Whose” asks about possession, not the identity of the tools."
     ]
   },
   {
@@ -1585,9 +1585,9 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "explanation": "“While” connects two activities happening at the same time.",
     "optionFeedback": [
       "Correct: “While” connects two activities happening at the same time.",
-      "“Because” gives a reason, “unless” introduces a condition and “therefore” introduces a result.",
-      "“Because” gives a reason, “unless” introduces a condition and “therefore” introduces a result.",
-      "“Because” gives a reason, “unless” introduces a condition and “therefore” introduces a result."
+      "“Because” would introduce a reason, not two simultaneous activities.",
+      "“Unless” introduces a condition and changes the meaning.",
+      "“Therefore” introduces a result and cannot connect the clauses in this structure."
     ]
   },
   {
@@ -1621,10 +1621,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The second clause gives the reason the work is easier.",
     "optionFeedback": [
-      "Correct: The second clause gives the reason the work is easier.",
-      "The other options express contrast, condition or replacement rather than a reason.",
-      "The other options express contrast, condition or replacement rather than a reason.",
-      "The other options express contrast, condition or replacement rather than a reason."
+      "Correct: “Because” introduces the reason the work is easier.",
+      "“Although” introduces contrast, but the second clause gives a reason.",
+      "“Unless” introduces a condition, which is not intended here.",
+      "“Instead” expresses replacement, not the cause of the easier work."
     ]
   },
   {
@@ -1658,10 +1658,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "“Last month” requires the past simple form “created.”",
     "optionFeedback": [
-      "Correct: “Last month” requires the past simple form “created.”",
-      "The other forms do not match the completed past-time reference.",
-      "The other forms do not match the completed past-time reference.",
-      "The other forms do not match the completed past-time reference."
+      "Correct: “Created” is the past simple form required by “Last month”.",
+      "“Creates” is present simple and does not match the past-time expression.",
+      "“Creating” does not form a complete past-tense verb here.",
+      "“Has create” is ungrammatical; present perfect requires “has created”."
     ]
   },
   {
@@ -1696,9 +1696,9 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "explanation": "“Explains how to do something” is followed here by an infinitive phrase.",
     "optionFeedback": [
       "Correct: “Explains how to do something” is followed here by an infinitive phrase.",
-      "The other forms do not complete the structure naturally.",
-      "The other forms do not complete the structure naturally.",
-      "The other forms do not complete the structure naturally."
+      "“Separating” does not fit the structure “explains how to…”.",
+      "“Separate” without “to” does not complete the infinitive construction used here.",
+      "“Separated” is a past participle and does not fit after “how to”."
     ]
   },
   {
@@ -1733,9 +1733,9 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "explanation": "“Which” refers to the bottles mentioned in the previous clause.",
     "optionFeedback": [
       "Correct: “Which” refers to the bottles mentioned in the previous clause.",
-      "“Who” refers to people, “where” to places and “when” to time.",
-      "“Who” refers to people, “where” to places and “when” to time.",
-      "“Who” refers to people, “where” to places and “when” to time."
+      "“Who” refers to people, not bottles.",
+      "“Where” refers to a place, not the bottles.",
+      "“When” refers to time, not the bottles."
     ]
   },
   {
@@ -1769,10 +1769,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "The first conditional uses “will” in the result clause after an if-clause about a possible future condition.",
     "optionFeedback": [
-      "Correct: The first conditional uses “will” in the result clause after an if-clause about a possible future condition.",
-      "The other forms do not express the expected future result.",
-      "The other forms do not express the expected future result.",
-      "The other forms do not express the expected future result."
+      "Correct: the first conditional uses “will” in the result clause for a possible future situation.",
+      "“Became” is past tense and does not express the expected future result.",
+      "“Becoming” is a participle and does not complete the verb phrase.",
+      "“Has become” is present perfect and does not fit the first conditional structure."
     ]
   },
   {
@@ -1806,10 +1806,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "“A significant difference” requires the adjective before the noun.",
     "optionFeedback": [
-      "Correct: “A significant difference” requires the adjective before the noun.",
-      "“Significantly” is an adverb, “significance” is a noun and “signify” is a verb.",
-      "“Significantly” is an adverb, “significance” is a noun and “signify” is a verb.",
-      "“Significantly” is an adverb, “significance” is a noun and “signify” is a verb."
+      "Correct: “Significant” is an adjective describing the noun “difference”.",
+      "“Significantly” is an adverb and cannot directly modify the noun here.",
+      "“Significance” is a noun, but the blank requires an adjective.",
+      "“Signify” is a verb, not an adjective."
     ]
   },
   {
@@ -1843,10 +1843,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "“They hope” refers to a future possibility, so “will continue” completes the meaning.",
     "optionFeedback": [
-      "Correct: “They hope” refers to a future possibility, so “will continue” completes the meaning.",
-      "The other forms do not express the expected future continuation correctly.",
-      "The other forms do not express the expected future continuation correctly.",
-      "The other forms do not express the expected future continuation correctly."
+      "Correct: “Will continue” expresses the future hope for the project.",
+      "“Continued” is past tense and does not express the future hope.",
+      "“Continuing” is a participle and does not complete the verb phrase.",
+      "“Has continue” is ungrammatical; present perfect requires “has continued”."
     ]
   }
 ];
