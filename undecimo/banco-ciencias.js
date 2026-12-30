@@ -353,47 +353,48 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "id": "D11-CI-11",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "En un experimento, al aumentar la temperatura, una reacción ocurre más rápido. ¿Cuál explicación es coherente con la teoría de colisiones?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "CINÉTICA QUÍMICA | Efecto de la temperatura\n\nEn una práctica se comparan dos recipientes con la misma cantidad y concentración de reactivos. Uno se mantiene a 20 °C y el otro a 40 °C. Se observa que, en el segundo, la reacción termina en menos tiempo. El equipo utiliza la teoría de colisiones para explicar por qué el cambio de temperatura modifica la rapidez de reacción.",
+    "question": "¿Cuál explicación es coherente con la teoría de colisiones?",
     "options": [
       {
         "letter": "A",
-        "text": "Las partículas tienen menor movimiento y chocan menos."
+        "text": "Las partículas se mueven más lentamente y chocan menos."
       },
       {
         "letter": "B",
-        "text": "Aumenta la energía cinética y la frecuencia de colisiones eficaces."
+        "text": "Aumenta la energía cinética y una mayor fracción de colisiones puede superar la energía de activación."
       },
       {
         "letter": "C",
-        "text": "Los reactivos desaparecen antes de reaccionar."
+        "text": "Los reactivos desaparecen antes de entrar en contacto."
       },
       {
         "letter": "D",
-        "text": "La temperatura no afecta las reacciones."
+        "text": "La temperatura no puede modificar la rapidez de una reacción."
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: más partículas pueden superar la energía de activación.",
+    "explanation": "Al aumentar la temperatura, aumenta la energía cinética media. Se producen más colisiones por unidad de tiempo y una mayor proporción alcanza la energía de activación.",
     "optionFeedback": [
-      "Al aumentar la temperatura, el movimiento no disminuye.",
-      "Correcta: más partículas pueden superar la energía de activación.",
-      "Los reactivos se transforman mediante la reacción.",
-      "La temperatura puede modificar la rapidez de reacción."
-    ]
+      "La opción A no explica correctamente la situación: Las partículas se mueven más lentamente y chocan menos.",
+      "Correcta: Al aumentar la temperatura, aumenta la energía cinética media. Se producen más colisiones por unidad de tiempo y una mayor proporción alcanza la energía de activación.",
+      "La opción C no explica correctamente la situación: Los reactivos desaparecen antes de entrar en contacto.",
+      "La opción D no explica correctamente la situación: La temperatura no puede modificar la rapidez de una reacción."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-12",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "Una especie presenta variación heredable en el color de su pelaje. En un ambiente donde cierto color favorece el camuflaje, ¿qué podría ocurrir a lo largo de generaciones?",
+    "stimulus": "VARIACIÓN HEREDABLE | Selección natural\n\nEn una población de mamíferos existe variación heredable en el color del pelaje. En un ambiente con suelo oscuro, los individuos cuyo pelaje ofrece mejor camuflaje son detectados con menor frecuencia por sus depredadores. A lo largo de varias generaciones, esos individuos dejan en promedio más descendientes que otros de la misma población.",
+    "question": "¿Qué cambio podría ocurrir en la población a lo largo de generaciones?",
     "options": [
       {
         "letter": "A",
-        "text": "Aumentar la frecuencia de ese rasgo si mejora la supervivencia y reproducción."
+        "text": "Aumentar la frecuencia del rasgo de camuflaje si favorece la supervivencia y reproducción."
       },
       {
         "letter": "B",
@@ -401,63 +402,65 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "La variación heredable desaparece siempre."
+        "text": "El ambiente modifica de inmediato los genes de cada individuo."
       },
       {
         "letter": "D",
-        "text": "El ambiente modifica de inmediato los genes de cada individuo."
+        "text": "La variación heredable desaparece necesariamente."
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: la selección natural puede cambiar la frecuencia de rasgos heredables.",
+    "explanation": "La selección natural puede aumentar la frecuencia de rasgos heredables asociados con mayor éxito reproductivo en un ambiente determinado.",
     "optionFeedback": [
-      "Correcta: la selección natural puede cambiar la frecuencia de rasgos heredables.",
-      "Los cambios evolutivos no ocurren por decisión individual.",
-      "La variación puede mantenerse o cambiar según presiones selectivas.",
-      "No se afirma que el ambiente altere de inmediato los genes individuales."
-    ]
+      "Correcta: La selección natural puede aumentar la frecuencia de rasgos heredables asociados con mayor éxito reproductivo en un ambiente determinado.",
+      "La opción B no explica correctamente la situación: Todos los individuos cambian de color por decisión propia.",
+      "La opción C no explica correctamente la situación: El ambiente modifica de inmediato los genes de cada individuo.",
+      "La opción D no explica correctamente la situación: La variación heredable desaparece necesariamente."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-13",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Indagación",
-    "stimulus": "",
-    "question": "Un estudiante quiere determinar si la cantidad de luz afecta la germinación. ¿Qué variable debe medir como resultado?",
+    "stimulus": "GERMINACIÓN DE SEMILLAS | Variable de respuesta\n\nUn grupo investiga si diferentes intensidades de luz afectan la germinación de semillas de fríjol. Para ello distribuye semillas de lotes equivalentes en varios grupos y modifica la intensidad de luz. Mantiene iguales la humedad, la temperatura, el tipo de recipiente y el tiempo de observación. Al finalizar registra cuántas semillas germinaron en cada grupo.",
+    "question": "¿Qué variable debe medirse como resultado del experimento?",
     "options": [
       {
         "letter": "A",
-        "text": "La cantidad de luz aplicada."
+        "text": "La intensidad de luz aplicada a cada grupo."
       },
       {
         "letter": "B",
-        "text": "El porcentaje o número de semillas germinadas."
+        "text": "El número o porcentaje de semillas germinadas."
       },
       {
         "letter": "C",
-        "text": "El color del recipiente sin relación con el ensayo."
+        "text": "La marca del cronómetro utilizado."
       },
       {
         "letter": "D",
-        "text": "La marca del cronómetro."
+        "text": "El color exterior de los recipientes, que se mantiene igual."
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: la germinación es la respuesta que se mide.",
+    "explanation": "El número o porcentaje de semillas germinadas es la variable dependiente: la respuesta que se mide al modificar la intensidad de luz.",
     "optionFeedback": [
-      "La luz es la variable que se manipula.",
-      "Correcta: la germinación es la respuesta que se mide.",
-      "El color no es la variable de resultado planteada.",
-      "La marca del cronómetro no mide germinación."
-    ]
+      "La opción A no explica correctamente la situación: La intensidad de luz aplicada a cada grupo.",
+      "Correcta: El número o porcentaje de semillas germinadas es la variable dependiente: la respuesta que se mide al modificar la intensidad de luz.",
+      "La opción C no explica correctamente la situación: La marca del cronómetro utilizado.",
+      "La opción D no explica correctamente la situación: El color exterior de los recipientes, que se mantiene igual."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-14",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "Una muestra de agua presenta pH 4. ¿Cómo se clasifica?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CALIDAD DEL AGUA | Interpretación del pH\n\nEn una salida de campo, un equipo mide el pH de una muestra de agua de una quebrada y obtiene un valor de 4. La escala de pH permite comparar la acidez o basicidad de soluciones acuosas. Para interpretar el dato, los estudiantes recuerdan que un valor de 7 se considera neutro en condiciones habituales.",
+    "question": "¿Cómo se clasifica la muestra según el valor medido?",
     "options": [
       {
         "letter": "A",
@@ -477,21 +480,22 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: un pH menor que 7 indica acidez.",
+    "explanation": "Un pH menor que 7 indica una solución ácida; por tanto, un valor de 4 corresponde a una muestra ácida.",
     "optionFeedback": [
-      "Correcta: un pH menor que 7 indica acidez.",
-      "El pH neutro es 7 a condiciones habituales.",
-      "Un pH mayor que 7 indica basicidad.",
-      "El color no es necesario para clasificar el pH."
-    ]
+      "Correcta: Un pH menor que 7 indica una solución ácida; por tanto, un valor de 4 corresponde a una muestra ácida.",
+      "La opción B no explica correctamente la situación: Neutra.",
+      "La opción C no explica correctamente la situación: Básica.",
+      "La opción D no explica correctamente la situación: No puede clasificarse sin conocer su color."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-15",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "En un ecosistema, la energía disponible disminuye al pasar de productores a consumidores de niveles superiores. ¿Cuál explicación es adecuada?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "TRANSFERENCIA DE ENERGÍA | Niveles tróficos\n\nEn un ecosistema, las plantas capturan parte de la energía solar y la almacenan en materia orgánica. Los herbívoros obtienen energía al alimentarse de ellas y los carnívoros, al consumir otros animales. Al analizar la red trófica, un grupo observa que la energía disponible suele disminuir al pasar de un nivel al siguiente.",
+    "question": "¿Cuál explicación científica permite comprender esa disminución?",
     "options": [
       {
         "letter": "A",
@@ -499,7 +503,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "La energía se crea en cada nivel trófico."
+        "text": "La energía se crea nuevamente en cada nivel trófico."
       },
       {
         "letter": "C",
@@ -511,67 +515,69 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: la transferencia energética no es completamente eficiente.",
+    "explanation": "La transferencia energética entre niveles no es completamente eficiente: los organismos usan energía en sus funciones y parte se disipa como calor.",
     "optionFeedback": [
-      "Correcta: la transferencia energética no es completamente eficiente.",
-      "La energía no se crea.",
-      "No toda la energía se transfiere al siguiente nivel.",
-      "Los productores capturan energía, por ejemplo, mediante fotosíntesis."
-    ]
+      "Correcta: La transferencia energética entre niveles no es completamente eficiente: los organismos usan energía en sus funciones y parte se disipa como calor.",
+      "La opción B no explica correctamente la situación: La energía se crea nuevamente en cada nivel trófico.",
+      "La opción C no explica correctamente la situación: Toda la energía pasa íntegramente al siguiente nivel.",
+      "La opción D no explica correctamente la situación: Los productores no capturan energía."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-16",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "Una sustancia desconocida tiene masa de 54 g y volumen de 20 cm³. ¿Qué dato permitiría identificarla mejor mediante densidad?",
+    "stimulus": "IDENTIFICACIÓN DE UN MATERIAL | Cálculo de densidad\n\nUna pieza sólida tiene una masa de 54 gramos y ocupa un volumen de 20 centímetros cúbicos. Para orientar su identificación, un grupo de laboratorio calcula la densidad y luego compara el resultado con valores de referencia de materiales conocidos, medidos en condiciones semejantes.",
+    "question": "¿Qué densidad tiene la pieza?",
     "options": [
       {
         "letter": "A",
-        "text": "2,7 g/cm³, comparada con valores de referencia bajo condiciones similares."
+        "text": "2,7 g/cm³, que puede compararse con valores de referencia."
       },
       {
         "letter": "B",
-        "text": "74 g/cm³, obtenida sumando masa y volumen."
+        "text": "74 g/cm³, obtenida al sumar masa y volumen."
       },
       {
         "letter": "C",
-        "text": "34 g/cm³, obtenida restando volumen a masa."
+        "text": "34 g/cm³, obtenida al restar el volumen de la masa."
       },
       {
         "letter": "D",
-        "text": "20 g/cm³, igual al volumen."
+        "text": "20 g/cm³, igual al valor del volumen."
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: 54/20=2,7 g/cm³; puede compararse con valores de referencia.",
+    "explanation": "La densidad es masa/volumen: 54 g÷20 cm³=2,7 g/cm³. La comparación con referencias puede orientar la identificación, aunque no basta por sí sola para confirmar la composición.",
     "optionFeedback": [
-      "Correcta: 54/20=2,7 g/cm³; puede compararse con valores de referencia.",
-      "No se suman magnitudes con unidades distintas.",
-      "La resta no calcula densidad.",
-      "La densidad no es igual al volumen."
-    ]
+      "Correcta: La densidad es masa/volumen: 54 g÷20 cm³=2,7 g/cm³. La comparación con referencias puede orientar la identificación, aunque no basta por sí sola para confirmar la composición.",
+      "La opción B no explica correctamente la situación: 74 g/cm³, obtenida al sumar masa y volumen.",
+      "La opción C no explica correctamente la situación: 34 g/cm³, obtenida al restar el volumen de la masa.",
+      "La opción D no explica correctamente la situación: 20 g/cm³, igual al valor del volumen."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-17",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "Una investigación encuentra asociación entre horas de pantalla y menor duración del sueño. ¿Qué conclusión es científicamente prudente?",
+    "component": "Indagación",
+    "stimulus": "PANTALLAS Y SUEÑO | Interpretación de una asociación\n\nUn estudio observacional encuentra que, en el grupo analizado, quienes reportan más horas de uso de pantallas antes de dormir también tienden a dormir menos tiempo. Los investigadores reconocen que pueden intervenir otros factores, como horarios escolares, consumo de cafeína, actividad física y hábitos familiares. El informe debe distinguir entre asociación estadística y causalidad.",
+    "question": "¿Cuál conclusión es científicamente prudente?",
     "options": [
       {
         "letter": "A",
-        "text": "La pantalla es la única causa posible."
+        "text": "El uso de pantallas es la única causa posible de dormir menos."
       },
       {
         "letter": "B",
-        "text": "Existe una asociación, pero se requieren más controles para establecer causalidad."
+        "text": "Existe una asociación, pero se requieren estudios y controles adicionales para establecer una relación causal."
       },
       {
         "letter": "C",
-        "text": "La investigación demuestra que todas las personas duermen menos."
+        "text": "El resultado demuestra que todas las personas duermen menos por usar pantallas."
       },
       {
         "letter": "D",
@@ -579,13 +585,14 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: pueden intervenir edad, hábitos y otras variables; se requiere controlar factores.",
+    "explanation": "Un estudio observacional puede identificar asociación, pero no demuestra por sí solo que una variable cause la otra. Es necesario considerar variables de confusión y otros diseños de investigación.",
     "optionFeedback": [
-      "La asociación no identifica una causa única.",
-      "Correcta: pueden intervenir edad, hábitos y otras variables; se requiere controlar factores.",
-      "No se puede generalizar a todas las personas.",
-      "La relación sí puede investigarse con diseños adecuados."
-    ]
+      "La opción A no explica correctamente la situación: El uso de pantallas es la única causa posible de dormir menos.",
+      "Correcta: Un estudio observacional puede identificar asociación, pero no demuestra por sí solo que una variable cause la otra. Es necesario considerar variables de confusión y otros diseños de investigación.",
+      "La opción C no explica correctamente la situación: El resultado demuestra que todas las personas duermen menos por usar pantallas.",
+      "La opción D no explica correctamente la situación: La relación no puede estudiarse científicamente."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-18",
