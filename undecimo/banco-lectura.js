@@ -583,7 +583,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "Un informe afirma que una campaña aumentó la lectura. ¿Qué evidencia permite sostener mejor la conclusión?",
+    "question": "Una biblioteca escolar desea comprobar si su plan de lectura mejoró los hábitos de los estudiantes. ¿Qué evidencia permitiría evaluar mejor el resultado?",
     "options": [
       {
         "letter": "A",
@@ -617,7 +617,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Un autor reconoce una objeción y luego explica por qué su tesis sigue siendo válida. ¿Qué función cumple ese fragmento?",
+    "question": "Durante un debate sobre movilidad, una columnista responde a una objeción antes de defender su propuesta. ¿Qué función cumple esa respuesta?",
     "options": [
       {
         "letter": "A",
@@ -651,7 +651,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "Una gráfica muestra que dos variables aumentan al mismo tiempo. ¿Qué conclusión es más rigurosa?",
+    "question": "Un estudio encuentra que el tiempo dedicado a redes sociales y las horas de sueño cambian en sentido contrario. ¿Qué conclusión es prudente?",
     "options": [
       {
         "letter": "A",
@@ -685,7 +685,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Comprensión local",
     "stimulus": "",
-    "question": "En un ensayo, el autor utiliza la expresión «sin embargo». ¿Qué relación introduce normalmente?",
+    "question": "En una columna se lee: «No obstante, la medida requiere ajustes». ¿Qué relación introduce «no obstante»?",
     "options": [
       {
         "letter": "A",
@@ -719,7 +719,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Sentido global",
     "stimulus": "",
-    "question": "Una noticia no identifica la fuente de sus cifras ni explica cómo fueron obtenidas. ¿Qué aspecto debe evaluarse primero?",
+    "question": "Una noticia publica cifras sobre desempleo sin mencionar quién las produjo ni cómo se recopilaron. ¿Qué debe examinar el lector?",
     "options": [
       {
         "letter": "A",
@@ -753,7 +753,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "Un texto presenta primero un problema, luego sus causas y finalmente varias propuestas. ¿Cómo se organiza principalmente?",
+    "question": "Un informe ambiental presenta primero el deterioro de un río, después sus causas y finalmente acciones para recuperarlo. ¿Qué estructura predomina?",
     "options": [
       {
         "letter": "A",
@@ -787,7 +787,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Una encuesta consulta solo a usuarios de una aplicación y pretende representar a toda la población. ¿Cuál es la principal dificultad?",
+    "question": "Una encuesta sobre transporte se aplica únicamente a quienes usan una aplicación de taxis, pero pretende representar a toda la ciudad. ¿Cuál es su limitación?",
     "options": [
       {
         "letter": "A",
@@ -821,7 +821,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "En un texto, la expresión «esa medida» retoma una propuesta mencionada en el párrafo anterior. ¿Qué recurso de cohesión se utiliza?",
+    "question": "En un informe, la expresión «esta iniciativa» retoma el programa mencionado en la oración anterior. ¿Qué recurso de cohesión se utiliza?",
     "options": [
       {
         "letter": "A",
@@ -855,7 +855,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Comprensión local",
     "stimulus": "",
-    "question": "Un editorial presenta una postura y utiliza datos verificables para justificarla. ¿Qué diferencia esos datos de una opinión?",
+    "question": "Un editorial sostiene una propuesta y la apoya con estadísticas que pueden consultarse en una fuente pública. ¿Qué distingue esa evidencia de una opinión?",
     "options": [
       {
         "letter": "A",
@@ -889,7 +889,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Sentido global",
     "stimulus": "",
-    "question": "Dos fuentes describen de manera distinta un mismo acontecimiento. ¿Qué procedimiento es más adecuado?",
+    "question": "Dos testimonios describen de forma distinta una protesta. ¿Qué procedimiento ayuda a comprender las diferencias?",
     "options": [
       {
         "letter": "A",
@@ -923,7 +923,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "Un párrafo desarrolla ejemplos para explicar una afirmación general. ¿Qué función cumplen los ejemplos?",
+    "question": "Un autor utiliza varios casos concretos para explicar una afirmación general. ¿Qué función cumplen esos casos?",
     "options": [
       {
         "letter": "A",
@@ -957,7 +957,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Un informe afirma que una campaña aumentó la lectura. ¿Qué evidencia permite sostener mejor la conclusión?",
+    "question": "Un municipio sostiene que sus clubes de lectura aumentaron el hábito lector. ¿Qué información respaldaría mejor esa afirmación?",
     "options": [
       {
         "letter": "A",
@@ -991,7 +991,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "Un autor reconoce una objeción y luego explica por qué su tesis sigue siendo válida. ¿Qué función cumple ese fragmento?",
+    "question": "En un artículo sobre educación, el autor presenta una crítica y luego explica por qué mantiene su tesis. ¿Qué recurso argumentativo utiliza?",
     "options": [
       {
         "letter": "A",
@@ -1025,7 +1025,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Comprensión local",
     "stimulus": "",
-    "question": "Una gráfica muestra que dos variables aumentan al mismo tiempo. ¿Qué conclusión es más rigurosa?",
+    "question": "Dos indicadores varían al mismo tiempo en una investigación. ¿Qué se puede afirmar sin exceder la evidencia?",
     "options": [
       {
         "letter": "A",
@@ -1059,7 +1059,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Sentido global",
     "stimulus": "",
-    "question": "En un ensayo, el autor utiliza la expresión «sin embargo». ¿Qué relación introduce normalmente?",
+    "question": "En un texto argumentativo aparece el conector «sin embargo». ¿Qué relación establece entre las ideas?",
     "options": [
       {
         "letter": "A",
@@ -1093,7 +1093,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "Una noticia no identifica la fuente de sus cifras ni explica cómo fueron obtenidas. ¿Qué aspecto debe evaluarse primero?",
+    "question": "Un portal difunde porcentajes sin indicar fecha, muestra ni entidad responsable. ¿Qué aspecto debe verificarse?",
     "options": [
       {
         "letter": "A",
@@ -1127,7 +1127,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Un texto presenta primero un problema, luego sus causas y finalmente varias propuestas. ¿Cómo se organiza principalmente?",
+    "question": "Un artículo expone una dificultad de transporte, analiza sus causas y propone alternativas. ¿Cómo se organiza?",
     "options": [
       {
         "letter": "A",
@@ -1161,7 +1161,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "Una encuesta consulta solo a usuarios de una aplicación y pretende representar a toda la población. ¿Cuál es la principal dificultad?",
+    "question": "Un sondeo sobre educación virtual consulta solo a estudiantes con conexión permanente. ¿Qué problema puede afectar sus conclusiones?",
     "options": [
       {
         "letter": "A",
@@ -1195,7 +1195,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Comprensión local",
     "stimulus": "",
-    "question": "En un texto, la expresión «esa medida» retoma una propuesta mencionada en el párrafo anterior. ¿Qué recurso de cohesión se utiliza?",
+    "question": "En un artículo, «dicho proceso» reemplaza una actividad explicada previamente. ¿Qué función cumple esa expresión?",
     "options": [
       {
         "letter": "A",
@@ -1229,7 +1229,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Sentido global",
     "stimulus": "",
-    "question": "Un editorial presenta una postura y utiliza datos verificables para justificarla. ¿Qué diferencia esos datos de una opinión?",
+    "question": "Una columna presenta cifras verificables para respaldar su postura. ¿Por qué esas cifras funcionan como evidencia?",
     "options": [
       {
         "letter": "A",
@@ -1263,7 +1263,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "Dos fuentes describen de manera distinta un mismo acontecimiento. ¿Qué procedimiento es más adecuado?",
+    "question": "Un historiador encuentra dos versiones sobre una decisión política. ¿Qué debe comparar antes de aceptarlas?",
     "options": [
       {
         "letter": "A",
@@ -1297,7 +1297,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Un párrafo desarrolla ejemplos para explicar una afirmación general. ¿Qué función cumplen los ejemplos?",
+    "question": "En un texto explicativo, se presentan ejemplos después de una idea central. ¿Qué aportan los ejemplos?",
     "options": [
       {
         "letter": "A",
@@ -1331,7 +1331,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "Un informe afirma que una campaña aumentó la lectura. ¿Qué evidencia permite sostener mejor la conclusión?",
+    "question": "Una institución implementó una estrategia para fortalecer la lectura. ¿Qué comparación permitiría valorar su efecto real?",
     "options": [
       {
         "letter": "A",
@@ -1365,7 +1365,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Comprensión local",
     "stimulus": "",
-    "question": "Un autor reconoce una objeción y luego explica por qué su tesis sigue siendo válida. ¿Qué función cumple ese fragmento?",
+    "question": "Al defender una propuesta ambiental, un autor considera una postura opuesta y responde sus razones. ¿Para qué lo hace?",
     "options": [
       {
         "letter": "A",
@@ -1399,7 +1399,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Sentido global",
     "stimulus": "",
-    "question": "Una gráfica muestra que dos variables aumentan al mismo tiempo. ¿Qué conclusión es más rigurosa?",
+    "question": "Una gráfica muestra una relación entre dos variables, pero no se controlaron otros factores. ¿Qué conclusión es válida?",
     "options": [
       {
         "letter": "A",
@@ -1433,7 +1433,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "En un ensayo, el autor utiliza la expresión «sin embargo». ¿Qué relación introduce normalmente?",
+    "question": "¿Qué función cumple el conector «aun así» cuando aparece después de una objeción?",
     "options": [
       {
         "letter": "A",
@@ -1467,7 +1467,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Una noticia no identifica la fuente de sus cifras ni explica cómo fueron obtenidas. ¿Qué aspecto debe evaluarse primero?",
+    "question": "Un informe presenta datos estadísticos sin explicar su procedencia. ¿Qué criterio permite valorar su confiabilidad?",
     "options": [
       {
         "letter": "A",
@@ -1501,7 +1501,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "Un texto presenta primero un problema, luego sus causas y finalmente varias propuestas. ¿Cómo se organiza principalmente?",
+    "question": "Un texto explica una problemática social, identifica factores que la producen y plantea medidas. ¿Qué organización presenta?",
     "options": [
       {
         "letter": "A",
@@ -1535,7 +1535,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Comprensión local",
     "stimulus": "",
-    "question": "Una encuesta consulta solo a usuarios de una aplicación y pretende representar a toda la población. ¿Cuál es la principal dificultad?",
+    "question": "Una investigación sobre hábitos digitales excluye a las personas sin acceso a internet. ¿Qué dificultad metodológica aparece?",
     "options": [
       {
         "letter": "A",
@@ -1569,7 +1569,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Sentido global",
     "stimulus": "",
-    "question": "En un texto, la expresión «esa medida» retoma una propuesta mencionada en el párrafo anterior. ¿Qué recurso de cohesión se utiliza?",
+    "question": "La frase «tal decisión» remite a una medida presentada en el párrafo anterior. ¿Qué mecanismo textual se observa?",
     "options": [
       {
         "letter": "A",
@@ -1603,7 +1603,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
     "stimulus": "",
-    "question": "Un editorial presenta una postura y utiliza datos verificables para justificarla. ¿Qué diferencia esos datos de una opinión?",
+    "question": "En una discusión, ¿qué característica diferencia un dato comprobable de una valoración personal?",
     "options": [
       {
         "letter": "A",
@@ -1637,7 +1637,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
     "stimulus": "",
-    "question": "Dos fuentes describen de manera distinta un mismo acontecimiento. ¿Qué procedimiento es más adecuado?",
+    "question": "Dos documentos narran un mismo acontecimiento desde posiciones diferentes. ¿Cómo debe proceder el lector crítico?",
     "options": [
       {
         "letter": "A",
@@ -1671,7 +1671,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
     "stimulus": "",
-    "question": "Un párrafo desarrolla ejemplos para explicar una afirmación general. ¿Qué función cumplen los ejemplos?",
+    "question": "¿Para qué puede utilizar un autor ejemplos concretos después de formular una afirmación amplia?",
     "options": [
       {
         "letter": "A",
