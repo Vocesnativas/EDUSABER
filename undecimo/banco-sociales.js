@@ -1404,33 +1404,33 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "grade": "Undécimo",
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
-    "stimulus": "ACCIÓN DE TUTELA | Protección inmediata\n\nUna persona afirma que una actuación de una autoridad vulneró su derecho fundamental a la salud. Busca protección judicial cuando no cuenta con otro medio eficaz o se presenta una situación que cumple los requisitos constitucionales.",
-    "question": "Un ciudadano necesita protección judicial de un derecho fundamental frente a una actuación de una autoridad. ¿Qué mecanismo puede invocar?",
+    "stimulus": "DERECHOS COLECTIVOS | Protección del ambiente\n\nUna comunidad observa que una actividad cercana está contaminando una fuente de agua utilizada por varios barrios. Los habitantes buscan una acción judicial que permita proteger derechos e intereses colectivos, como el ambiente sano y el acceso a condiciones adecuadas de salubridad.",
+    "question": "¿Qué mecanismo judicial puede utilizarse para proteger esos derechos e intereses colectivos?",
     "options": [
       {
         "letter": "A",
-        "text": "Acción de nulidad electoral en todos los casos."
+        "text": "Acción popular."
       },
       {
         "letter": "B",
-        "text": "Consulta popular."
+        "text": "Acción de tutela en todos los casos."
       },
       {
         "letter": "C",
-        "text": "Acción de tutela."
+        "text": "Habeas data."
       },
       {
         "letter": "D",
-        "text": "Cabildo abierto."
+        "text": "Consulta popular."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: La tutela protege derechos fundamentales cuando se cumplen sus requisitos constitucionales.",
+    "correct": "A",
+    "explanation": "La acción popular protege derechos e intereses colectivos, entre ellos el ambiente sano, la salubridad pública y el uso adecuado del espacio público.",
     "optionFeedback": [
-      "La nulidad electoral se refiere a controversias sobre actos o resultados electorales, no a cualquier vulneración de derechos fundamentales.",
-      "La consulta popular es un mecanismo de participación, no una acción judicial para proteger un derecho individual.",
-      "Correcta: la tutela protege derechos fundamentales cuando se cumplen sus requisitos constitucionales.",
-      "El cabildo abierto es un espacio deliberativo, no un mecanismo judicial de protección individual."
+      "Correcta: la acción popular busca proteger derechos e intereses colectivos, como el ambiente sano.",
+      "La tutela protege derechos fundamentales cuando se cumplen sus requisitos; no sustituye la acción popular para todos los conflictos colectivos.",
+      "El habeas data protege el conocimiento, actualización y rectificación de datos personales.",
+      "La consulta popular permite que la ciudadanía se pronuncie sobre una pregunta de interés público, pero no es una acción judicial de protección colectiva."
     ],
     "competency": "Pensamiento social"
   },
