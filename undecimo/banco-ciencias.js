@@ -598,9 +598,9 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "id": "D11-CI-18",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "En un cruce Aa × Aa, ¿qué probabilidad existe de obtener descendencia con genotipo aa?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "HERENCIA MENDELIANA | Cruce monohíbrido\n\nEn una especie vegetal, el alelo A domina sobre el alelo a. Dos plantas heterocigotas (Aa) se cruzan para obtener una descendencia. Se supone que los alelos se segregan durante la formación de gametos y que la fecundación ocurre al azar. El grupo representa las combinaciones posibles mediante un cuadro de Punnett.",
+    "question": "En el cruce Aa × Aa, ¿qué probabilidad tiene una descendiente de presentar el genotipo aa?",
     "options": [
       {
         "letter": "A",
@@ -620,21 +620,22 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
+    "explanation": "Cada progenitor puede aportar A o a. Las combinaciones son AA, Aa, Aa y aa; una de cuatro corresponde a aa, es decir, 25 %.",
     "optionFeedback": [
-      "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Cada progenitor puede aportar A o a. Las combinaciones son AA, Aa, Aa y aa; una de cuatro corresponde a aa, es decir, 25 %.",
+      "La opción B (50 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (75 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (100 %) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-19",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "Un circuito tiene un voltaje de 6 V y una resistencia de 2 Ω. ¿Qué corriente circula?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CIRCUITO ELÉCTRICO | Ley de Ohm\n\nEn un circuito sencillo se conecta una resistencia de 2 ohmios a una fuente de 6 voltios. Se considera que la resistencia mantiene un comportamiento óhmico y que los instrumentos de medición funcionan correctamente. El estudiante debe determinar la intensidad de corriente que circula por el componente.",
+    "question": "¿Cuál es la corriente que circula por la resistencia?",
     "options": [
       {
         "letter": "A",
@@ -646,7 +647,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "0.3333333333333333 A"
+        "text": "0,33 A"
       },
       {
         "letter": "D",
@@ -654,55 +655,57 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: La corriente se calcula con I = V/R: 6 ÷ 2 = 3 A.",
+    "explanation": "Por la ley de Ohm, I=V/R=6/2=3 amperios.",
     "optionFeedback": [
-      "Correcta: La corriente se calcula con I = V/R: 6 ÷ 2 = 3 A.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Por la ley de Ohm, I=V/R=6/2=3 amperios.",
+      "La opción B (12 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (0,33 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (5 A) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-20",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "Una solución tiene pH 3. ¿Cómo se clasifica?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "QUÍMICA DE SOLUCIONES | Clasificación del pH\n\nEn el análisis de una muestra de agua se obtiene un pH de 3. El equipo compara el valor con la escala habitual: las soluciones con pH inferior a 7 son ácidas, las cercanas a 7 son neutras y las superiores a 7 son básicas. Se solicita clasificar la muestra sin inferir otras propiedades que no fueron medidas.",
+    "question": "¿Cómo se clasifica la solución?",
     "options": [
       {
         "letter": "A",
-        "text": "Ácida"
+        "text": "Ácida."
       },
       {
         "letter": "B",
-        "text": "Neutra"
+        "text": "Neutra."
       },
       {
         "letter": "C",
-        "text": "Básica"
+        "text": "Básica."
       },
       {
         "letter": "D",
-        "text": "Metálica"
+        "text": "Metálica."
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
+    "explanation": "Un pH de 3 es menor que 7; por tanto, la solución es ácida.",
     "optionFeedback": [
-      "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Un pH de 3 es menor que 7; por tanto, la solución es ácida.",
+      "La opción B (Neutra.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (Básica.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (Metálica.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-21",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "Un cuerpo de 2 kg se mueve a 3 m/s. ¿Cuál es su energía cinética?",
+    "stimulus": "ENERGÍA DEL MOVIMIENTO | Cálculo de energía cinética\n\nUn carrito de laboratorio tiene una masa de 2 kilogramos y se desplaza a 3 metros por segundo. Para comparar su movimiento con el de otros carritos, un estudiante calcula la energía cinética, que depende de la masa y del cuadrado de la rapidez.",
+    "question": "¿Cuál es la energía cinética del carrito?",
     "options": [
       {
         "letter": "A",
@@ -722,21 +725,22 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: La energía cinética es Ec = ½mv² = ½ × 2 × 3² = 9 J.",
+    "explanation": "Ec=½mv²=½×2×3²=9 joules.",
     "optionFeedback": [
-      "Correcta: La energía cinética es Ec = ½mv² = ½ × 2 × 3² = 9 J.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Ec=½mv²=½×2×3²=9 joules.",
+      "La opción B (6 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (18 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (12 J) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-22",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "En un experimento se modifica la temperatura y se mide la velocidad de una reacción. ¿Qué debe mantenerse constante para evaluar el efecto de la temperatura?",
+    "component": "Indagación",
+    "stimulus": "VELOCIDAD DE REACCIÓN | Control de variables\n\nUn grupo investiga cómo influye la temperatura en la velocidad de una reacción química. Prepara ensayos con la misma cantidad y concentración de reactivos, utiliza recipientes iguales y mide el tiempo necesario para observar un cambio definido. La temperatura será diferente entre ensayos; las demás condiciones relevantes deben mantenerse constantes.",
+    "question": "¿Qué condición es importante mantener constante para evaluar el efecto de la temperatura?",
     "options": [
       {
         "letter": "A",
@@ -756,25 +760,26 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
+    "explanation": "Mantener constante la cantidad y concentración de los reactivos ayuda a aislar el efecto de la temperatura.",
     "optionFeedback": [
-      "Correcta: Controlar otras variables permite atribuir con mayor fundamento los cambios a la temperatura.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Mantener constante la cantidad y concentración de los reactivos ayuda a aislar el efecto de la temperatura.",
+      "La opción B (La temperatura de cada ensayo.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (El resultado que se desea medir.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (La conclusión que espera el investigador.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-23",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "¿Cuánto calor necesita 2 kg de agua para aumentar 10 °C? Usa c = 4.200 J/(kg·°C).",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "TRANSFERENCIA DE CALOR | Calentamiento de agua\n\nEn una práctica se calientan 2 kilogramos de agua y se registra un aumento de temperatura de 10 °C. Se supone que no hay cambio de estado y se utiliza el calor específico del agua, 4.200 J/(kg·°C). El grupo calcula la energía transferida mediante la relación entre masa, calor específico y variación de temperatura.",
+    "question": "¿Cuánto calor necesita el agua para aumentar 10 °C?",
     "options": [
       {
         "letter": "A",
-        "text": "84000 J"
+        "text": "84.000 J"
       },
       {
         "letter": "B",
@@ -782,29 +787,30 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "42000 J"
+        "text": "42.000 J"
       },
       {
         "letter": "D",
-        "text": "168000 J"
+        "text": "168.000 J"
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Se aplica Q = mcΔT: 4.200 × 2 × 10 = 84000 J.",
+    "explanation": "Q=mcΔT=2×4.200×10=84.000 joules.",
     "optionFeedback": [
-      "Correcta: Se aplica Q = mcΔT: 4.200 × 2 × 10 = 84000 J.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Q=mcΔT=2×4.200×10=84.000 joules.",
+      "La opción B (20 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (42.000 J) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (168.000 J) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-24",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "Un vehículo aumenta su velocidad de 5 m/s a 15 m/s en 2 s. ¿Cuál es su aceleración media?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "MOVIMIENTO RECTILÍNEO | Aceleración media\n\nUn vehículo de prueba aumenta su velocidad desde 5 m/s hasta 15 m/s durante un intervalo de 2 segundos. Para describir el cambio de movimiento, el equipo calcula la aceleración media como la variación de velocidad dividida entre el tiempo transcurrido.",
+    "question": "¿Cuál es la aceleración media del vehículo?",
     "options": [
       {
         "letter": "A",
@@ -816,29 +822,30 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "7.5 m/s²"
+        "text": "7,5 m/s²"
       },
       {
         "letter": "D",
-        "text": "2.5 m/s²"
+        "text": "2,5 m/s²"
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: La aceleración media es (vf − vi)/t = (15 − 5)/2 = 5 m/s².",
+    "explanation": "a=(vf−vi)/t=(15−5)/2=5 m/s².",
     "optionFeedback": [
-      "Correcta: La aceleración media es (vf − vi)/t = (15 − 5)/2 = 5 m/s².",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: a=(vf−vi)/t=(15−5)/2=5 m/s².",
+      "La opción B (10 m/s²) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (7,5 m/s²) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (2,5 m/s²) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-25",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "En una población de insectos, los individuos mejor adaptados al ambiente dejan más descendencia. ¿Qué proceso explica el cambio de frecuencia de rasgos?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "CAMBIO EVOLUTIVO | Selección natural\n\nEn una población de insectos existe variación heredable en una característica que favorece la supervivencia en cierto ambiente. Los individuos que poseen esa característica dejan, en promedio, más descendientes que otros. Después de varias generaciones, los investigadores observan que la característica se vuelve más frecuente en la población.",
+    "question": "¿Qué proceso explica mejor el cambio observado?",
     "options": [
       {
         "letter": "A",
@@ -858,29 +865,30 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: La selección natural favorece rasgos heredables que aumentan el éxito reproductivo en un ambiente.",
+    "explanation": "La selección natural puede aumentar la frecuencia de rasgos heredables que favorecen el éxito reproductivo en un ambiente.",
     "optionFeedback": [
-      "Correcta: La selección natural favorece rasgos heredables que aumentan el éxito reproductivo en un ambiente.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: La selección natural puede aumentar la frecuencia de rasgos heredables que favorecen el éxito reproductivo en un ambiente.",
+      "La opción B (Uso y desuso dirigido por necesidad individual.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (Generación espontánea de rasgos adquiridos.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (Cambio intencional del ADN por decisión del organismo.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-26",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "",
-    "question": "El aumento de gases de efecto invernadero produce principalmente:",
+    "component": "Explicación de fenómenos",
+    "stimulus": "EFECTO INVERNADERO | Balance energético terrestre\n\nLa atmósfera contiene gases que interactúan con la radiación emitida por la superficie terrestre. Al aumentar la concentración de algunos de estos gases por actividades humanas, cambia el balance de energía del sistema climático. Los estudiantes deben explicar cómo se relaciona este fenómeno con la radiación infrarroja.",
+    "question": "¿Qué efecto produce principalmente el aumento de gases de efecto invernadero?",
     "options": [
       {
         "letter": "A",
-        "text": "Mayor retención de radiación infrarroja en el sistema climático."
+        "text": "Mayor absorción y reemisión de radiación infrarroja en el sistema climático."
       },
       {
         "letter": "B",
-        "text": "La desaparición de la energía solar."
+        "text": "La desaparición de la energía solar que llega a la Tierra."
       },
       {
         "letter": "C",
@@ -892,21 +900,22 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Estos gases absorben y reemiten radiación infrarroja, alterando el balance energético.",
+    "explanation": "Los gases de efecto invernadero absorben y reemiten parte de la radiación infrarroja, modificando el balance energético.",
     "optionFeedback": [
-      "Correcta: Estos gases absorben y reemiten radiación infrarroja, alterando el balance energético.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Los gases de efecto invernadero absorben y reemiten parte de la radiación infrarroja, modificando el balance energético.",
+      "La opción B (La desaparición de la energía solar que llega a la Tierra.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (La detención total del ciclo del agua.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (La reducción de la gravedad terrestre.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-27",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "",
-    "question": "En una población, una enfermedad afecta a 30 de 300 personas. ¿Cuál es la proporción de personas afectadas?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "DATOS DE SALUD PÚBLICA | Cálculo de proporciones\n\nEn una población de 300 personas, un registro epidemiológico identifica 30 personas afectadas por una condición determinada. Para comunicar el resultado, el equipo expresa la cantidad de personas afectadas como porcentaje del total registrado, sin asumir que la muestra represente a otras poblaciones.",
+    "question": "¿Qué porcentaje de las personas registradas está afectado?",
     "options": [
       {
         "letter": "A",
@@ -926,21 +935,22 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: La proporción es 30/300 × 100 = 10 %.",
+    "explanation": "30/300×100=10 %.",
     "optionFeedback": [
-      "Correcta: La proporción es 30/300 × 100 = 10 %.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: 30/300×100=10 %.",
+      "La opción B (1 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (30 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (90 %) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-28",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Indagación",
-    "stimulus": "",
-    "question": "Una cadena alimentaria pierde gran parte de sus productores. ¿Qué consecuencia es más probable?",
+    "component": "Explicación de fenómenos",
+    "stimulus": "RED TRÓFICA | Disminución de productores\n\nEn un ecosistema, las plantas constituyen la base de una red alimentaria porque capturan energía y producen materia orgánica. Una sequía prolongada reduce de manera importante la cobertura vegetal. Los investigadores analizan cómo este cambio puede afectar a los organismos que se alimentan directa o indirectamente de los productores.",
+    "question": "¿Qué consecuencia es más probable si disminuyen considerablemente los productores?",
     "options": [
       {
         "letter": "A",
@@ -960,29 +970,30 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Los productores captan energía y sostienen las redes tróficas; su reducción afecta a los consumidores.",
+    "explanation": "Los productores sostienen la entrada de energía a la red trófica; su disminución puede reducir los recursos disponibles para herbívoros y consumidores superiores.",
     "optionFeedback": [
-      "Correcta: Los productores captan energía y sostienen las redes tróficas; su reducción afecta a los consumidores.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: Los productores sostienen la entrada de energía a la red trófica; su disminución puede reducir los recursos disponibles para herbívoros y consumidores superiores.",
+      "La opción B (Aumenta automáticamente la energía en todos los consumidores.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (Los descomponedores dejan de existir de inmediato.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (La materia deja de circular en el ecosistema.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-29",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Entorno físico y vivo",
-    "stimulus": "",
-    "question": "In a genetic cross Bb × Bb, what is the probability of offspring having genotype bb?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "HERENCIA MENDELIANA | Probabilidad de un genotipo\n\nEn una especie, B representa un alelo dominante y b uno recesivo. Se cruzan dos individuos heterocigotos (Bb × Bb). Cada progenitor puede aportar uno de sus dos alelos a la descendencia. Se utiliza un cuadro de Punnett para establecer las combinaciones posibles y calcular la probabilidad de obtener el genotipo bb.",
+    "question": "En el cruce Bb × Bb, ¿qué probabilidad existe de obtener descendencia con genotipo bb?",
     "options": [
       {
         "letter": "A",
-        "text": "50 %"
+        "text": "25 %"
       },
       {
         "letter": "B",
-        "text": "Natural selection."
+        "text": "50 %"
       },
       {
         "letter": "C",
@@ -993,22 +1004,23 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
         "text": "100 %"
       }
     ],
-    "correct": "B",
-    "explanation": "The Punnett square gives BB, Bb, Bb and bb; one of four outcomes is bb.",
+    "correct": "A",
+    "explanation": "El cuadro de Punnett produce BB, Bb, Bb y bb. Una de las cuatro combinaciones es bb, por lo que la probabilidad es 25 %.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: El cuadro de Punnett produce AA, Aa, Aa y aa; una de cuatro posibilidades es aa.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correcta: El cuadro de Punnett produce BB, Bb, Bb y bb. Una de las cuatro combinaciones es bb, por lo que la probabilidad es 25 %.",
+      "La opción B (50 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción C (75 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (100 %) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-30",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Ciencia, tecnología y sociedad",
-    "stimulus": "",
-    "question": "A circuit has a voltage of 8 V and a resistance of 3 Ω. What current flows through it?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "CIRCUITO ELÉCTRICO | Cálculo de corriente\n\nUna fuente de 8 voltios se conecta a una resistencia de 3 ohmios. Para estimar la corriente se aplica la ley de Ohm, suponiendo que la resistencia mantiene un comportamiento óhmico. El resultado se expresa en amperios y se aproxima a dos cifras decimales cuando es necesario.",
+    "question": "¿Qué corriente circula aproximadamente por el circuito?",
     "options": [
       {
         "letter": "A",
@@ -1016,25 +1028,26 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "2.6666666666666665 A"
+        "text": "2,67 A"
       },
       {
         "letter": "C",
-        "text": "0.375 A"
+        "text": "0,38 A"
       },
       {
         "letter": "D",
-        "text": "4.666666666666666 A"
+        "text": "4,67 A"
       }
     ],
     "correct": "B",
-    "explanation": "Current is I = V/R: 8 ÷ 3 = 2.67 A.",
+    "explanation": "I=V/R=8/3≈2,67 A.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Current is I = V/R: 8 ÷ 3 = 2.67 A.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "La opción A (24 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "Correcta: I=V/R=8/3≈2,67 A.",
+      "La opción C (0,38 A) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
+      "La opción D (4,67 A) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+    ],
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-31",
