@@ -756,7 +756,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "D",
-        "text": "La conclusión que espera el investigador."
+        "text": "La hipótesis que desea confirmar el equipo."
       }
     ],
     "correct": "A",
@@ -765,7 +765,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       "Correcta: Mantener constante la cantidad y concentración de los reactivos ayuda a aislar el efecto de la temperatura.",
       "La opción B (La temperatura de cada ensayo.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
       "La opción C (El resultado que se desea medir.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (La conclusión que espera el investigador.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "La hipótesis orienta la investigación, pero no es una condición experimental que deba mantenerse constante."
     ],
     "competency": "Indagación"
   },
