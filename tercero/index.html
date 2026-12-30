@@ -67,13 +67,13 @@ function saveAttempt(key){
 function updateDisplay(key){
  const s=state[key],lesson=document.getElementById(key);
  const done=s.questions.filter(q=>q.done).length;
- const score=s.questions.filter(q=>q.done&&q.correct).length;
+ const score=s.questions.filter(q=>q.done&&q.isCorrect).length;
  s.score=score;
  document.getElementById('counter').textContent='Respuestas correctas: '+score+' de '+s.questions.length+' · Respondidas: '+done+' de '+s.questions.length;
  document.getElementById('progress').style.width=(done/s.questions.length*100)+'%';
  const result=document.getElementById('result');
  if(done===s.questions.length){
-  saveAttempt(key);result.style.display='block';
+  saveAttempt(key);showStats();result.style.display='block';
   result.innerHTML='<strong>Actividad terminada.</strong> Lograste '+score+' de '+s.questions.length+' respuestas correctas ('+Math.round(score/s.questions.length*100)+'%). '+(score===s.questions.length?'¡Excelente trabajo!':'Revisa las explicaciones y vuelve a practicar.')+' <button type="button" class="tab" id="retry">Practicar con otras preguntas</button>';
   document.getElementById('retry').addEventListener('click',()=>startSession(key));
  }else{result.style.display='none';result.textContent='';}
@@ -88,10 +88,10 @@ function renderQuestion(key,q,index){
   const button=document.createElement('button');button.type='button';button.className='answer';button.textContent=option.letter+'. '+option.text;
   button.addEventListener('click',()=>{
    if(q.done)return;
-   q.done=true;q.correct=option.letter===q.correct;
-   holder.querySelectorAll('button').forEach(b=>{b.disabled=true;const letter=b.textContent.slice(0,1);if(letter===q.correctAnswer||letter===q.correct)b.classList.add('correct');});
-   if(!q.correct)button.classList.add('wrong');
-   const correctLetter=q.correctAnswer||q.correct;
+   q.done=true;q.isCorrect=option.letter===q.answerKey;
+   holder.querySelectorAll('button').forEach(b=>{b.disabled=true;const letter=b.textContent.slice(0,1);if(letter===q.answerKey)b.classList.add('correct');});
+   if(!q.isCorrect)button.classList.add('wrong');
+   const correctLetter=q.answerKey;
    const explanation=q.explanation||'Revisa la respuesta correcta y vuelve a intentarlo.';
    card.querySelector('.feedback').textContent=q.correct?'¡Correcto! '+explanation:'Respuesta por revisar. La opción correcta es '+correctLetter+'. '+explanation;
    updateDisplay(key);
@@ -103,7 +103,7 @@ function renderQuestion(key,q,index){
 function startSession(key){
  const bank=bankMap[key];
  if(!Array.isArray(bank)||bank.length!==50){document.getElementById(key).querySelector('.question-list').textContent='No fue posible cargar el banco de 50 preguntas. Actualiza la página.';return;}
- const selected=shuffle(bank).slice(0,10).map(q=>({...q,done:false,correct:false}));
+ const selected=shuffle(bank).slice(0,10).map(q=>({...q,answerKey:q.correctAnswer||q.correct,done:false,isCorrect:false}));
  state[key]={questions:selected,score:0,saved:false};
  const list=document.getElementById(key).querySelector('.question-list');list.replaceChildren();
  selected.forEach((q,i)=>list.appendChild(renderQuestion(key,q,i)));
