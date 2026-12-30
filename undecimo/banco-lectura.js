@@ -284,7 +284,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Un informe ambiental comienza describiendo la contaminación de una ciénaga, explica algunas causas relacionadas con residuos y vertimientos, y termina presentando propuestas de recuperación.",
+    "stimulus": "INFORME AMBIENTAL | Estado de la ciénaga\n\nEn los últimos años, habitantes de la zona han observado cambios en el color del agua y una disminución de peces en algunos sectores de la ciénaga. El informe relaciona esta situación con la acumulación de residuos, los vertimientos sin tratamiento y la pérdida de vegetación en las orillas.\n\nEl documento explica que estos factores pueden afectar la calidad del agua y los lugares donde se reproducen distintas especies. También advierte que la recuperación requiere acciones coordinadas: mejorar la disposición de residuos, vigilar los vertimientos y restaurar la vegetación ribereña.\n\nEl texto organiza la información desde la situación que preocupa a la comunidad, pasa por sus posibles causas y termina con alternativas de intervención.",
     "question": "Un texto presenta primero un problema de contaminación, luego sus causas y finalmente varias propuestas. ¿Qué organización predomina?",
     "options": [
       {
@@ -354,7 +354,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "Una columna afirma que el desempleo aumentó en una región y cita una cifra aislada. No identifica el periodo medido, la entidad responsable ni el documento del que obtuvo el dato.",
+    "stimulus": "COLUMNA | Una cifra que necesita contexto\n\nUna columna de opinión sostiene que el desempleo aumentó en una región y cita el dato «12,4 %». El autor utiliza la cifra para afirmar que la situación laboral se ha deteriorado y que las autoridades deben revisar sus programas de empleo.\n\nSin embargo, la columna no indica a qué periodo corresponde el porcentaje, qué entidad lo calculó ni dónde puede consultarse el informe original. Tampoco aclara si se trata de una tasa mensual, trimestral o anual, ni con qué periodo anterior se compara.\n\nLa cifra puede ser relevante, pero sin fecha, definición y fuente identificable el lector no puede comprobar si respalda la conclusión planteada.",
     "question": "Una columna cita una cifra de desempleo, pero no indica el año ni la entidad que la produjo. ¿Qué aspecto debilita el argumento?",
     "options": [
       {
@@ -389,7 +389,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "En un poema sobre el regreso al territorio, el hablante repite una misma expresión al mencionar el río, la lluvia y la esperanza. La repetición aparece al comienzo de varios versos.",
+    "stimulus": "POEMA | Regreso\n\nVuelve el río por la orilla,\nvuelve la lluvia al tejado,\nvuelve la voz de la semilla\nal patio que había callado.\n\nVuelve la luz a la ventana,\nvuelve el camino a la escuela,\nvuelve la memoria temprana\ncon cada historia que vuela.\n\nLa repetición de una misma palabra al inicio de varios versos acompaña las imágenes del territorio y da unidad al poema.",
     "question": "En un poema, la repetición de “vuelve el río, vuelve la lluvia, vuelve la esperanza” produce principalmente un efecto de:",
     "options": [
       {
@@ -459,7 +459,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Dos artículos analizan una reforma laboral. El primero destaca el posible ahorro para las empresas; el segundo examina los efectos que podrían experimentar los trabajadores y sus familias.",
+    "stimulus": "DOS MIRADAS SOBRE UNA REFORMA\n\nTEXTO A — «La reforma puede reducir costos administrativos y facilitar que las empresas organicen sus procesos. Para sus defensores, una estructura más flexible podría favorecer la creación de nuevos empleos».\n\nTEXTO B — «La reforma también puede modificar horarios y condiciones de contratación. Para sus críticos, es necesario examinar cómo esos cambios afectarían los ingresos y la estabilidad de los trabajadores».\n\nAmbos textos se refieren a la misma reforma laboral, pero seleccionan consecuencias diferentes. Ninguno, por sí solo, presenta todos los efectos posibles ni reemplaza la revisión de las evidencias que respaldan cada postura.",
     "question": "Dos textos describen una misma reforma: uno destaca el ahorro público y otro el posible impacto en trabajadores. ¿Qué lectura comparativa es más adecuada?",
     "options": [
       {
@@ -494,7 +494,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Una novela inicia contando el momento en que el personaje llega a su destino. Después reconstruye, mediante recuerdos, los acontecimientos que lo llevaron hasta allí.",
+    "stimulus": "FRAGMENTO NARRATIVO | La llegada\n\nCuando Elena abrió la puerta de la antigua estación, el tren ya había partido y la plaza estaba casi vacía. Se quedó mirando el reloj detenido sobre la taquilla. Aquel lugar le devolvió la imagen de la mañana en que salió del pueblo con una maleta pequeña.\n\nRecordó entonces el viaje en autobús, la despedida de su abuela y la promesa de regresar antes de que terminara la cosecha. Durante años había contado la historia desde el comienzo, pero ahora, frente a la estación, comprendía que el regreso había empezado mucho antes de llegar.\n\nLa narración presenta primero el momento de la llegada y luego reconstruye acontecimientos anteriores mediante el recuerdo del personaje.",
     "question": "Una narración comienza con el desenlace y luego reconstruye los hechos anteriores. ¿Qué recurso temporal utiliza?",
     "options": [
       {
@@ -529,7 +529,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "Una campaña comercial presenta un producto con el mensaje de que todas las personas del grupo ya lo utilizan y que quien no lo compre se quedará atrás. El anuncio busca influir en la decisión del público.",
+    "stimulus": "ANUNCIO PUBLICITARIO | «No te quedes por fuera»\n\nUna campaña promociona unos audífonos con la frase: «Todos en tu grupo ya los tienen. No te quedes atrás». La imagen muestra a un grupo de jóvenes usando el producto y a una persona apartada del conjunto.\n\nEl anuncio no ofrece comparaciones técnicas ni resultados de pruebas. En cambio, su mensaje sugiere que comprar el producto es una forma de pertenecer al grupo y evitar quedar excluido. La estrategia busca influir en la decisión del público mediante la presión social.",
     "question": "Un anuncio utiliza la frase “Todos lo hacen, no te quedes atrás” para convencer. ¿Qué estrategia persuasiva predomina?",
     "options": [
       {
@@ -564,7 +564,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Una infografía explica un problema ambiental con una secuencia de flechas: tala de árboles, pérdida de hábitats y reducción de poblaciones de animales. Las flechas conectan los hechos en ese orden.",
+    "stimulus": "INFOGRAFÍA | De la tala a la pérdida de especies\n\nLa imagen presenta tres recuadros unidos por flechas:\n\n1. DEFORESTACIÓN: disminuye la cobertura de árboles.\n2. PÉRDIDA DE HÁBITAT: varias especies encuentran menos alimento y refugio.\n3. DISMINUCIÓN DE POBLACIONES: algunas especies reducen su presencia en la zona.\n\nAl pie aparece la nota: «La intensidad de estos efectos depende de las características del ecosistema y de otros factores ambientales».\n\nLas flechas organizan los fenómenos como una secuencia de posibles consecuencias relacionadas.",
     "question": "En una infografía, una flecha conecta “deforestación” con “pérdida de hábitat” y luego con “disminución de especies”. ¿Qué relación representa?",
     "options": [
       {
