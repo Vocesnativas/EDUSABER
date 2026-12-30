@@ -285,7 +285,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Método científico",
     "stimulus": "",
-    "question": "En un experimento se cambia la cantidad de luz que recibe una planta y se mide su crecimiento. ¿Cuál es la variable independiente?",
+    "question": "En una comparación experimental, unas plantas reciben más iluminación que otras. ¿Qué factor se manipula para observar su efecto en el crecimiento?",
     "options": [
       {
         "letter": "D",
@@ -313,7 +313,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ecología",
     "stimulus": "",
-    "question": "Si disminuye notablemente la población de insectos polinizadores, ¿qué efecto podría presentarse en algunas plantas?",
+    "question": "La reducción de abejas y otros insectos que transportan polen puede afectar la reproducción vegetal. ¿Qué consecuencia es probable?",
     "options": [
       {
         "letter": "A",
@@ -341,7 +341,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Genética",
     "stimulus": "",
-    "question": "Si un rasgo recesivo se expresa únicamente cuando se heredan dos alelos recesivos, ¿qué genotipo lo manifiesta?",
+    "question": "Un organismo expresa un rasgo recesivo solo cuando recibe dos copias del alelo correspondiente. ¿Qué tipo de genotipo presenta?",
     "options": [
       {
         "letter": "B",
@@ -453,7 +453,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Sistema del cuerpo humano",
     "stimulus": "",
-    "question": "¿Qué sistema transporta oxígeno y nutrientes a las células?",
+    "question": "¿Qué sistema corporal distribuye por el organismo el oxígeno que transporta la sangre?",
     "options": [
       {
         "letter": "B",
@@ -481,7 +481,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Tierra y ambiente",
     "stimulus": "",
-    "question": "La acumulación de gases de efecto invernadero contribuye principalmente a:",
+    "question": "¿Qué efecto tiene el aumento de gases que absorben radiación infrarroja sobre la temperatura del planeta?",
     "options": [
       {
         "letter": "C",
@@ -509,7 +509,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Química",
     "stimulus": "",
-    "question": "Una solución presenta un pH de 3. ¿Cómo se clasifica?",
+    "question": "Una etiqueta de laboratorio indica que una solución tiene pH 3. ¿Qué tipo de solución es?",
     "options": [
       {
         "letter": "D",
@@ -537,7 +537,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Física",
     "stimulus": "",
-    "question": "Un móvil cambia su velocidad de 12 m/s a 18 m/s en 3 s. ¿Cuál es su aceleración media?",
+    "question": "Un ciclista pasa de 12 m/s a 18 m/s durante 3 segundos. ¿Cuál es el cambio de velocidad por segundo?",
     "options": [
       {
         "letter": "A",
@@ -565,7 +565,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Método científico",
     "stimulus": "",
-    "question": "En un experimento se cambia la cantidad de luz que recibe una planta y se mide su crecimiento. ¿Cuál es la variable independiente?",
+    "question": "Un estudiante cambia las horas de exposición solar de varias plantas y registra su desarrollo. ¿Cuál es la variable independiente?",
     "options": [
       {
         "letter": "C",
@@ -593,7 +593,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ecología",
     "stimulus": "",
-    "question": "Si disminuye notablemente la población de insectos polinizadores, ¿qué efecto podría presentarse en algunas plantas?",
+    "question": "Si una zona pierde gran parte de sus polinizadores, ¿qué proceso de algunas plantas podría disminuir?",
     "options": [
       {
         "letter": "D",
@@ -621,7 +621,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Genética",
     "stimulus": "",
-    "question": "Si un rasgo recesivo se expresa únicamente cuando se heredan dos alelos recesivos, ¿qué genotipo lo manifiesta?",
+    "question": "Si la expresión de una característica requiere dos alelos recesivos, ¿cómo se representa el genotipo que la manifiesta?",
     "options": [
       {
         "letter": "A",
@@ -705,7 +705,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Energía",
     "stimulus": "",
-    "question": "En una central hidroeléctrica, el movimiento del agua permite generar principalmente energía:",
+    "question": "En una planta hidroeléctrica, ¿qué transformación permite que el flujo de agua se convierta en electricidad?",
     "options": [
       {
         "letter": "D",
@@ -733,7 +733,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Sistema del cuerpo humano",
     "stimulus": "",
-    "question": "¿Qué sistema transporta oxígeno y nutrientes a las células?",
+    "question": "El transporte de nutrientes y oxígeno hacia los tejidos depende principalmente de cuál sistema?",
     "options": [
       {
         "letter": "A",
@@ -761,7 +761,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Tierra y ambiente",
     "stimulus": "",
-    "question": "La acumulación de gases de efecto invernadero contribuye principalmente a:",
+    "question": "¿Por qué una mayor concentración de gases de efecto invernadero puede elevar la temperatura media terrestre?",
     "options": [
       {
         "letter": "B",
@@ -789,7 +789,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Química",
     "stimulus": "",
-    "question": "Una solución presenta un pH de 4. ¿Cómo se clasifica?",
+    "question": "Al medir una muestra se obtiene un valor de pH igual a 4. ¿Cómo se clasifica químicamente?",
     "options": [
       {
         "letter": "C",
@@ -817,7 +817,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Física",
     "stimulus": "",
-    "question": "Un móvil cambia su velocidad de 14 m/s a 22 m/s en 4 s. ¿Cuál es su aceleración media?",
+    "question": "Durante una prueba, un automóvil aumenta su rapidez de 14 m/s a 22 m/s en 4 segundos. ¿Qué aceleración media presenta?",
     "options": [
       {
         "letter": "D",
@@ -845,7 +845,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Método científico",
     "stimulus": "",
-    "question": "En un experimento se cambia la cantidad de luz que recibe una planta y se mide su crecimiento. ¿Cuál es la variable independiente?",
+    "question": "Para estudiar cómo influye la iluminación en un cultivo, el investigador modifica deliberadamente la cantidad de luz. ¿Qué variable está cambiando?",
     "options": [
       {
         "letter": "B",
@@ -873,7 +873,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ecología",
     "stimulus": "",
-    "question": "Si disminuye notablemente la población de insectos polinizadores, ¿qué efecto podría presentarse en algunas plantas?",
+    "question": "En un ecosistema con menos insectos polinizadores, ¿qué efecto puede presentarse en las plantas que dependen de ellos?",
     "options": [
       {
         "letter": "C",
@@ -901,7 +901,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Genética",
     "stimulus": "",
-    "question": "Si un rasgo recesivo se expresa únicamente cuando se heredan dos alelos recesivos, ¿qué genotipo lo manifiesta?",
+    "question": "En un modelo genético donde «a» es recesivo, ¿qué combinación permite que se exprese el rasgo?",
     "options": [
       {
         "letter": "D",
@@ -985,7 +985,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Energía",
     "stimulus": "",
-    "question": "En una central hidroeléctrica, el movimiento del agua permite generar principalmente energía:",
+    "question": "¿Cómo se aprovecha la energía del agua en movimiento para producir electricidad en una central hidroeléctrica?",
     "options": [
       {
         "letter": "C",
@@ -1013,7 +1013,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Sistema del cuerpo humano",
     "stimulus": "",
-    "question": "¿Qué sistema transporta oxígeno y nutrientes a las células?",
+    "question": "¿Qué sistema permite que la sangre llegue a los órganos y lleve sustancias necesarias a las células?",
     "options": [
       {
         "letter": "D",
@@ -1041,7 +1041,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Tierra y ambiente",
     "stimulus": "",
-    "question": "La acumulación de gases de efecto invernadero contribuye principalmente a:",
+    "question": "La acumulación de dióxido de carbono y otros gases de efecto invernadero modifica el balance energético porque:",
     "options": [
       {
         "letter": "A",
@@ -1069,7 +1069,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Química",
     "stimulus": "",
-    "question": "Una solución presenta un pH de 5. ¿Cómo se clasifica?",
+    "question": "Una sustancia acuosa presenta pH 5. ¿A qué categoría corresponde según la escala de pH?",
     "options": [
       {
         "letter": "B",
@@ -1097,7 +1097,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Física",
     "stimulus": "",
-    "question": "Un móvil cambia su velocidad de 16 m/s a 26 m/s en 5 s. ¿Cuál es su aceleración media?",
+    "question": "Un móvil incrementa su velocidad de 16 m/s a 26 m/s en un intervalo de 5 segundos. ¿Cuál es su aceleración media?",
     "options": [
       {
         "letter": "C",
@@ -1125,7 +1125,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Método científico",
     "stimulus": "",
-    "question": "En un experimento se cambia la cantidad de luz que recibe una planta y se mide su crecimiento. ¿Cuál es la variable independiente?",
+    "question": "Al comparar plantas ubicadas en condiciones de luz diferentes, ¿qué factor corresponde a la variable independiente?",
     "options": [
       {
         "letter": "A",
@@ -1153,7 +1153,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ecología",
     "stimulus": "",
-    "question": "Si disminuye notablemente la población de insectos polinizadores, ¿qué efecto podría presentarse en algunas plantas?",
+    "question": "¿Qué consecuencia puede tener para ciertas especies vegetales la disminución de animales que trasladan el polen?",
     "options": [
       {
         "letter": "B",
@@ -1181,7 +1181,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Genética",
     "stimulus": "",
-    "question": "Si un rasgo recesivo se expresa únicamente cuando se heredan dos alelos recesivos, ¿qué genotipo lo manifiesta?",
+    "question": "¿Cuál de los siguientes genotipos representa un individuo homocigoto recesivo para un rasgo?",
     "options": [
       {
         "letter": "C",
@@ -1265,7 +1265,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Energía",
     "stimulus": "",
-    "question": "En una central hidroeléctrica, el movimiento del agua permite generar principalmente energía:",
+    "question": "En la generación hidroeléctrica, el movimiento del agua se utiliza para:",
     "options": [
       {
         "letter": "B",
@@ -1293,7 +1293,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Sistema del cuerpo humano",
     "stimulus": "",
-    "question": "¿Qué sistema transporta oxígeno y nutrientes a las células?",
+    "question": "¿Cuál sistema participa directamente en el transporte de oxígeno y nutrientes por el cuerpo?",
     "options": [
       {
         "letter": "C",
@@ -1321,7 +1321,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Tierra y ambiente",
     "stimulus": "",
-    "question": "La acumulación de gases de efecto invernadero contribuye principalmente a:",
+    "question": "¿Cuál es el principal efecto climático de una mayor retención de radiación infrarroja en la atmósfera?",
     "options": [
       {
         "letter": "D",
@@ -1349,7 +1349,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Química",
     "stimulus": "",
-    "question": "Una solución presenta un pH de 6. ¿Cómo se clasifica?",
+    "question": "El análisis de una solución registra pH 6. ¿Cuál es su clasificación?",
     "options": [
       {
         "letter": "A",
@@ -1377,7 +1377,7 @@ window.EDUSABER_BANK_NOVENO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Física",
     "stimulus": "",
-    "question": "Un móvil cambia su velocidad de 18 m/s a 30 m/s en 6 s. ¿Cuál es su aceleración media?",
+    "question": "Un vehículo cambia su velocidad de 18 m/s a 30 m/s en 6 segundos. ¿Qué aceleración media experimenta?",
     "options": [
       {
         "letter": "B",
