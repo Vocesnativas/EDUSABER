@@ -29,7 +29,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "A library is a place where people borrow books and often read or study.",
-    "optionFeedback": "Bakeries sell bread; airports serve travelers; hospitals provide medical care."
+    "optionFeedback": [
+      "Correct: a library lends books and provides a place to read.",
+      "A bakery sells bread and other food.",
+      "An airport is a place for air travel.",
+      "A hospital provides medical care."
+    ]
   },
   {
     "id": "D11-IN-02",
@@ -61,7 +66,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "B",
     "explanation": "An architect plans and designs buildings.",
-    "optionFeedback": "A mechanic repairs vehicles; a farmer works with crops or animals; a dentist cares for teeth."
+    "optionFeedback": [
+      "A mechanic repairs vehicles, not buildings.",
+      "Correct: an architect designs buildings.",
+      "A farmer grows crops or raises animals.",
+      "A dentist provides care for teeth."
+    ]
   },
   {
     "id": "D11-IN-03",
@@ -93,7 +103,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "C",
     "explanation": "A thermometer measures temperature.",
-    "optionFeedback": "A compass shows direction, a scale measures weight or mass, and a calendar shows dates."
+    "optionFeedback": [
+      "A compass shows direction.",
+      "A scale measures mass or weight.",
+      "Correct: a thermometer measures temperature.",
+      "A calendar organizes days and dates."
+    ]
   },
   {
     "id": "D11-IN-04",
@@ -125,7 +140,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "A veterinarian is a doctor for animals.",
-    "optionFeedback": "A journalist reports news, a pilot flies aircraft, and a waiter serves customers."
+    "optionFeedback": [
+      "Correct: a veterinarian treats sick or injured animals.",
+      "A journalist writes or reports news.",
+      "A pilot operates an aircraft.",
+      "A waiter serves food and drinks."
+    ]
   },
   {
     "id": "D11-IN-05",
@@ -157,7 +177,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "B",
     "explanation": "A museum may display paintings, sculptures and other works of art.",
-    "optionFeedback": "A factory produces goods, a garage stores or repairs vehicles, and a market sells products."
+    "optionFeedback": [
+      "A factory is a place where goods are produced.",
+      "Correct: a museum displays works of art and other collections.",
+      "A garage is used for vehicles or repairs.",
+      "A market is a place where people buy and sell goods."
+    ]
   },
   {
     "id": "D11-IN-06",
@@ -189,7 +214,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "C",
     "explanation": "A journalist writes or reports news stories.",
-    "optionFeedback": "A scientist investigates questions, a cashier handles payments, and a gardener cares for plants."
+    "optionFeedback": [
+      "A scientist investigates questions and conducts research.",
+      "A cashier receives payments in a shop.",
+      "Correct: a journalist writes reports about events for the news.",
+      "A gardener takes care of plants and gardens."
+    ]
   },
   {
     "id": "D11-IN-07",
@@ -221,7 +251,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "B",
     "explanation": "The notice asks visitors to leave umbrellas before entering a building.",
-    "optionFeedback": "The notice concerns an entrance and keeping indoor floors dry, not a pool, bus stop or kitchen."
+    "optionFeedback": [
+      "A swimming pool is not the entrance to a building where visitors leave wet umbrellas.",
+      "Correct: the notice is intended for people entering a building and keeping its floor dry.",
+      "A bus stop is outdoors and does not normally have an umbrella stand for entering.",
+      "A kitchen is not the general entrance described in the notice."
+    ]
   },
   {
     "id": "D11-IN-08",
@@ -253,7 +288,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "The notice refers directly to classroom equipment.",
-    "optionFeedback": "A train station, supermarket freezer section and beach are not the setting described."
+    "optionFeedback": [
+      "Correct: classrooms have lights and projectors that should be switched off when students leave.",
+      "A train station is not the setting named in the notice.",
+      "The notice refers to a classroom projector, not supermarket equipment.",
+      "A beach does not normally have the classroom equipment described."
+    ]
   },
   {
     "id": "D11-IN-09",
@@ -285,7 +325,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "B",
     "explanation": "Tickets are checked before passengers board public transport.",
-    "optionFeedback": "Libraries, medical offices and restaurants do not normally have boarding gates."
+    "optionFeedback": [
+      "A library lends books, not tickets for boarding transport.",
+      "Correct: passengers show tickets before boarding at a transport platform or gate.",
+      "A doctor's office does not normally have boarding gates.",
+      "A restaurant does not check boarding tickets."
+    ]
   },
   {
     "id": "D11-IN-10",
@@ -317,7 +362,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "The notice concerns sports equipment borrowed by visitors.",
-    "optionFeedback": "The other places do not normally lend balls and rackets."
+    "optionFeedback": [
+      "Correct: sports centers lend balls, rackets and other equipment.",
+      "A post office handles mail and parcels.",
+      "A cinema sells tickets for films, not sports equipment.",
+      "A bank provides financial services."
+    ]
   },
   {
     "id": "D11-IN-11",
@@ -349,7 +399,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "The notice refers to animals and their keepers, which suggests a zoo.",
-    "optionFeedback": "The other places do not usually keep animals for visitors to observe."
+    "optionFeedback": [
+      "Correct: zoos display animals and provide instructions to protect them.",
+      "A bookshop sells books and does not normally have animal keepers.",
+      "A bus station is for passenger transport, not animal visits.",
+      "A classroom door is not the likely place for instructions to zoo visitors."
+    ]
   },
   {
     "id": "D11-IN-12",
@@ -381,7 +436,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "B",
     "explanation": "The question asks for directions, so the response should explain a route.",
-    "optionFeedback": "The other options do not give directions to the bus station."
+    "optionFeedback": [
+      "This describes a past visit, not a route to the bus station.",
+      "Correct: the speaker gives clear directions using “go straight” and “turn left.”",
+      "The speaker's preference for travel does not answer the request for directions.",
+      "The price of a bus ticket does not explain how to get to the station."
+    ]
   },
   {
     "id": "D11-IN-13",
@@ -413,7 +473,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "The speaker accepts the offer politely.",
-    "optionFeedback": "The other options do not respond naturally to an offer of help."
+    "optionFeedback": [
+      "Correct: this politely accepts the offer of help.",
+      "The sentence refers to a different time and does not respond to the offer.",
+      "The verb phrase is not grammatical and does not answer the question.",
+      "The color of the boxes is unrelated to the offer."
+    ]
   },
   {
     "id": "D11-IN-14",
@@ -445,7 +510,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "B",
     "explanation": "The response accepts the apology and acknowledges the returned book.",
-    "optionFeedback": "The other options do not address the apology naturally."
+    "optionFeedback": [
+      "This does not respond to the apology or acknowledge the late return.",
+      "Correct: the response accepts the apology and thanks the person for returning the book.",
+      "The sentence has an incorrect time expression and does not fit the exchange.",
+      "A person cannot naturally “buy a new library”; the response is unrelated."
+    ]
   },
   {
     "id": "D11-IN-15",
@@ -477,7 +547,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "The response accepts the invitation and asks for practical information.",
-    "optionFeedback": "The other options are grammatically or contextually unsuitable."
+    "optionFeedback": [
+      "Correct: the speaker accepts the invitation and asks about the meeting time.",
+      "This only mentions a past visit and does not clearly accept the invitation.",
+      "The sentence is not a natural or meaningful response.",
+      "The verb forms are incorrect for accepting an invitation."
+    ]
   },
   {
     "id": "D11-IN-16",
@@ -509,7 +584,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "D",
     "explanation": "The question asks when the project must be submitted, so a time is required.",
-    "optionFeedback": "The other options give a topic, a contradictory time expression or an unrelated offer."
+    "optionFeedback": [
+      "The topic of the project does not answer when it must be submitted.",
+      "The phrase combines incompatible time references.",
+      "Offering a pencil does not answer a question about the deadline.",
+      "Correct: “By Friday afternoon” gives the required deadline."
+    ]
   },
   {
     "id": "D11-IN-17",
@@ -541,7 +621,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     ],
     "correct": "A",
     "explanation": "“Of course” politely grants permission and the rest gives a reasonable condition.",
-    "optionFeedback": "The other options do not grant permission in a natural, grammatical way."
+    "optionFeedback": [
+      "Correct: this politely grants permission and sets a reasonable return time.",
+      "The time reference is incorrect and does not answer the request naturally.",
+      "This is a comment about dictionaries, not permission to borrow one.",
+      "The sentence is not grammatical and does not grant permission."
+    ]
   },
   {
     "id": "D11-IN-18",
