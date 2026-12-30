@@ -843,36 +843,36 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "id": "D11-CI-25",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
-    "component": "Explicación de fenómenos",
-    "stimulus": "CAMBIO EVOLUTIVO | Selección natural\n\nEn una población de insectos existe variación heredable en una característica que favorece la supervivencia en cierto ambiente. Los individuos que poseen esa característica dejan, en promedio, más descendientes que otros. Después de varias generaciones, los investigadores observan que la característica se vuelve más frecuente en la población.",
-    "question": "¿Qué proceso explica mejor el cambio observado?",
+    "component": "Uso comprensivo del conocimiento científico",
+    "stimulus": "DIVISIÓN CELULAR | Número de cromosomas\n\nUna especie de planta tiene células somáticas con 12 cromosomas (2n=12). Durante la formación de gametos ocurre meiosis, proceso que reduce a la mitad el número de cromosomas para que, después de la fecundación, se recupere el número característico de la especie. El estudiante debe identificar cuántos cromosomas tendrá cada gameto normal.",
+    "question": "¿Cuántos cromosomas se esperan en un gameto de esta especie?",
     "options": [
       {
         "letter": "A",
-        "text": "Selección natural."
+        "text": "3"
       },
       {
         "letter": "B",
-        "text": "Uso y desuso dirigido por necesidad individual."
+        "text": "6"
       },
       {
         "letter": "C",
-        "text": "Generación espontánea de rasgos adquiridos."
+        "text": "12"
       },
       {
         "letter": "D",
-        "text": "Cambio intencional del ADN por decisión del organismo."
+        "text": "24"
       }
     ],
-    "correct": "A",
-    "explanation": "La selección natural puede aumentar la frecuencia de rasgos heredables que favorecen el éxito reproductivo en un ambiente.",
+    "correct": "B",
+    "explanation": "La meiosis reduce a la mitad el número diploide: n=12/2=6 cromosomas.",
     "optionFeedback": [
-      "Correcta: La selección natural puede aumentar la frecuencia de rasgos heredables que favorecen el éxito reproductivo en un ambiente.",
-      "La opción B (Uso y desuso dirigido por necesidad individual.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (Generación espontánea de rasgos adquiridos.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (Cambio intencional del ADN por decisión del organismo.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "La opción A (3) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "Correcta: La meiosis reduce a la mitad el número diploide: n=12/2=6 cromosomas.",
+      "La opción C (12) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "La opción D (24) no coincide con la relación científica o el cálculo descrito en el contexto."
     ],
-    "competency": "Explicación de fenómenos"
+    "competency": "Uso comprensivo del conocimiento científico"
   },
   {
     "id": "D11-CI-26",
@@ -984,8 +984,8 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "HERENCIA MENDELIANA | Probabilidad de un genotipo\n\nEn una especie, B representa un alelo dominante y b uno recesivo. Se cruzan dos individuos heterocigotos (Bb × Bb). Cada progenitor puede aportar uno de sus dos alelos a la descendencia. Se utiliza un cuadro de Punnett para establecer las combinaciones posibles y calcular la probabilidad de obtener el genotipo bb.",
-    "question": "En el cruce Bb × Bb, ¿qué probabilidad existe de obtener descendencia con genotipo bb?",
+    "stimulus": "GRUPOS SANGUÍNEOS | Herencia de alelos múltiples\n\nEn el sistema ABO, una persona de genotipo Iᴬi tiene grupo sanguíneo A y otra de genotipo Iᴮi tiene grupo B. Cada progenitor transmite uno de sus dos alelos. Se considera que los alelos Iᴬ e Iᴮ son codominantes entre sí y que ambos dominan sobre i. El grupo calcula las combinaciones posibles en la descendencia.",
+    "question": "¿Qué probabilidad existe de que un hijo tenga grupo sanguíneo O (genotipo ii)?",
     "options": [
       {
         "letter": "A",
@@ -1005,12 +1005,12 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "A",
-    "explanation": "El cuadro de Punnett produce BB, Bb, Bb y bb. Una de las cuatro combinaciones es bb, por lo que la probabilidad es 25 %.",
+    "explanation": "El cruce Iᴬi × Iᴮi produce IᴬIᴮ, Iᴬi, Iᴮi e ii. Una de cuatro combinaciones es ii: 25 %.",
     "optionFeedback": [
-      "Correcta: El cuadro de Punnett produce BB, Bb, Bb y bb. Una de las cuatro combinaciones es bb, por lo que la probabilidad es 25 %.",
-      "La opción B (50 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (75 %) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (100 %) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Correcta: El cruce Iᴬi × Iᴮi produce IᴬIᴮ, Iᴬi, Iᴮi e ii. Una de cuatro combinaciones es ii: 25 %.",
+      "La opción B (50 %) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "La opción C (75 %) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "La opción D (100 %) no coincide con la relación científica o el cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1159,33 +1159,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "CALORIMETRÍA | Energía transferida al agua\n\nEn un recipiente aislado se calientan 3 kilogramos de agua y su temperatura aumenta 15 °C. Para estimar la energía transferida, se utiliza el calor específico del agua, 4.200 J/(kg·°C), y se supone que no hay cambio de estado ni pérdidas significativas al entorno.",
-    "question": "¿Cuánto calor absorbió el agua?",
+    "stimulus": "ENERGÍA ELÉCTRICA | Consumo en un dispositivo\n\nUn dispositivo funciona conectado a una fuente de 12 voltios y por él circula una corriente constante de 3 amperios durante 5 segundos. Para estimar la energía eléctrica transferida, se utiliza la relación E=VIt, suponiendo que el voltaje y la corriente se mantienen constantes durante ese intervalo.",
+    "question": "¿Cuánta energía eléctrica se transfiere durante los 5 segundos?",
     "options": [
       {
         "letter": "A",
-        "text": "45 J"
+        "text": "20 J"
       },
       {
         "letter": "B",
-        "text": "189.000 J"
+        "text": "60 J"
       },
       {
         "letter": "C",
-        "text": "63.000 J"
+        "text": "180 J"
       },
       {
         "letter": "D",
-        "text": "94.500 J"
+        "text": "360 J"
       }
     ],
-    "correct": "B",
-    "explanation": "Q=mcΔT=3×4.200×15=189.000 J.",
+    "correct": "C",
+    "explanation": "E=VIt=12×3×5=180 J.",
     "optionFeedback": [
-      "La opción A (45 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: Q=mcΔT=3×4.200×15=189.000 J.",
-      "La opción C (63.000 J) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (94.500 J) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (20 J) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "La opción B (60 J) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "Correcta: E=VIt=12×3×5=180 J.",
+      "La opción D (360 J) no coincide con la relación científica o el cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1194,33 +1194,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "MOVIMIENTO DE UN CICLISTA | Aceleración media\n\nUn ciclista aumenta su velocidad de 6 m/s a 17 m/s durante 3 segundos en un tramo recto. Para describir el cambio de velocidad, se calcula la aceleración media del intervalo. Se supone que los valores registrados corresponden al inicio y al final del mismo periodo de tiempo.",
-    "question": "¿Cuál es la aceleración media del ciclista?",
+    "stimulus": "ONDAS SONORAS | Relación entre rapidez, frecuencia y longitud de onda\n\nEn una práctica se estudia una onda sonora que se propaga en el aire con una rapidez aproximada de 340 m/s. El generador produce una frecuencia de 170 Hz. Se supone que las condiciones del aire permanecen constantes y se utiliza la relación v=λf para determinar la longitud de onda.",
+    "question": "¿Cuál es la longitud de onda del sonido?",
     "options": [
       {
         "letter": "A",
-        "text": "11 m/s²"
+        "text": "0,5 m"
       },
       {
         "letter": "B",
-        "text": "3,67 m/s²"
+        "text": "2 m"
       },
       {
         "letter": "C",
-        "text": "5,67 m/s²"
+        "text": "170 m"
       },
       {
         "letter": "D",
-        "text": "2 m/s²"
+        "text": "510 m"
       }
     ],
     "correct": "B",
-    "explanation": "a=(17−6)/3=11/3≈3,67 m/s².",
+    "explanation": "λ=v/f=340/170=2 m.",
     "optionFeedback": [
-      "La opción A (11 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: a=(17−6)/3=11/3≈3,67 m/s².",
-      "La opción C (5,67 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (2 m/s²) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "La opción A (0,5 m) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "Correcta: λ=v/f=340/170=2 m.",
+      "La opción C (170 m) no coincide con la relación científica o el cálculo descrito en el contexto.",
+      "La opción D (510 m) no coincide con la relación científica o el cálculo descrito en el contexto."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
