@@ -1025,7 +1025,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Change to passive voice: “The students completed the project.”",
+    "question": "Change to passive voice: “The committee approved the proposal.”",
     "options": [
       {
         "letter": "A",
@@ -1033,7 +1033,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "The project was completed by the students."
+        "text": "The proposal was approved by the committee."
       },
       {
         "letter": "C",
@@ -1045,10 +1045,10 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: The object becomes the subject; use was/were + past participle.",
+    "explanation": "The object becomes the subject; use was/were + past participle.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The object becomes the subject; use was/were + past participle.",
+      "Correct: The object becomes the subject; use was/were + past participle.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1399,7 +1399,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Change to passive voice: “The students completed the project.”",
+    "question": "Change to passive voice: “The company launched the new service.”",
     "options": [
       {
         "letter": "A",
@@ -1411,7 +1411,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "The project was completed by the students."
+        "text": "The new service was launched by the company."
       },
       {
         "letter": "D",
@@ -1419,11 +1419,11 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: The object becomes the subject; use was/were + past participle.",
+    "explanation": "The object becomes the subject; use was/were + past participle.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The object becomes the subject; use was/were + past participle.",
+      "Correct: The object becomes the subject; use was/were + past participle.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
