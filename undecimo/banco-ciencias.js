@@ -74,35 +74,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "RECORRIDO DE UN VEHÍCULO | Relación entre distancia y tiempo\n\nUn vehículo de transporte escolar recorre una carretera recta de 150 kilómetros en 2,5 horas. Para este análisis se considera el trayecto completo y no se distingue entre los cambios de rapidez que pudieron ocurrir durante el recorrido. El informe solicita una magnitud que relacione la distancia total con el tiempo total empleado.",
-    "question": "¿Cuál fue la rapidez media del vehículo durante el recorrido?",
+    "stimulus": "MEDICIÓN DE UN RECORRIDO | Verificación de la rapidez media\n\nUn vehículo escolar recorre una ruta de 150 kilómetros. El informe indica que el trayecto completo tomó 2,5 horas y reporta una rapidez media de 60 km/h. Un grupo de estudiantes quiere comprobar ese resultado con un procedimiento de medición que considere todo el recorrido, incluidos los cambios de rapidez y las posibles detenciones.",
+    "question": "¿Qué procedimiento permite verificar de manera adecuada la rapidez media del recorrido completo?",
     "options": [
       {
         "letter": "A",
-        "text": "50 km/h"
+        "text": "Registrar únicamente la rapidez máxima alcanzada por el vehículo."
       },
       {
         "letter": "B",
-        "text": "55 km/h"
+        "text": "Medir la distancia total y el tiempo total del recorrido, y dividir la primera cantidad entre la segunda."
       },
       {
         "letter": "C",
-        "text": "60 km/h"
+        "text": "Sumar las rapideces observadas en distintos momentos sin considerar cuánto duró cada tramo."
       },
       {
         "letter": "D",
-        "text": "65 km/h"
+        "text": "Medir la rapidez al inicio y asumir que se mantuvo constante durante todo el trayecto."
       }
     ],
-    "correct": "C",
-    "explanation": "La rapidez media es distancia total dividida entre tiempo total: 150÷2,5=60 km/h.",
+    "correct": "B",
+    "explanation": "Para comprobar la rapidez media se requiere la distancia total recorrida y el tiempo total transcurrido. La razón 150 km÷2,5 h es 60 km/h.",
     "optionFeedback": [
-      "A 50 km/h, en 2,5 horas se recorrerían 125 km.",
-      "55 km/h no corresponde al cociente entre 150 km y 2,5 h.",
-      "Correcta: 150 kilómetros divididos entre 2,5 horas equivalen a 60 km/h.",
-      "65 km/h produciría una distancia mayor que los 150 km registrados."
+      "La rapidez máxima no representa el comportamiento del recorrido completo.",
+      "Correcta: la rapidez media se obtiene al dividir la distancia total entre el tiempo total.",
+      "Sumar rapideces sin ponderar por los tiempos no permite calcular la rapidez media del trayecto.",
+      "El enunciado advierte que pudieron ocurrir cambios de rapidez y detenciones; no se debe suponer rapidez constante."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-04",
@@ -144,35 +144,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "IDENTIFICACIÓN DE UN MATERIAL | Medición de densidad\n\nEn un laboratorio se recibe una pieza sólida de material desconocido. La balanza indica una masa de 200 gramos y, mediante desplazamiento de agua, se determina que su volumen es de 50 centímetros cúbicos. El equipo desea calcular una propiedad física intensiva y compararla con valores de referencia para orientar la identificación del material.",
-    "question": "¿Cuál es la densidad de la pieza?",
+    "stimulus": "DENSIDAD DE UN MATERIAL | Calidad de las mediciones\n\nUn laboratorio recibe una pieza sólida de material desconocido. Una primera medición indica una masa de 200 gramos y un volumen de 50 centímetros cúbicos. El equipo desea estimar su densidad y comparar el resultado con referencias, por lo que revisa qué procedimiento reduce los errores de medición y permite repetir la observación.",
+    "question": "¿Qué procedimiento ofrece la evidencia más confiable para estimar la densidad de la pieza?",
     "options": [
       {
         "letter": "A",
-        "text": "2 g/cm³"
+        "text": "Observar el color y asignar una densidad según su apariencia."
       },
       {
         "letter": "B",
-        "text": "3 g/cm³"
+        "text": "Medir únicamente la masa y suponer que el volumen es igual para todos los materiales."
       },
       {
         "letter": "C",
-        "text": "4 g/cm³"
+        "text": "Repetir las mediciones de masa y volumen con instrumentos adecuados y calcular en cada ensayo la razón masa/volumen."
       },
       {
         "letter": "D",
-        "text": "5 g/cm³"
+        "text": "Sumar la masa y el volumen para obtener una propiedad del material."
       }
     ],
     "correct": "C",
-    "explanation": "La densidad se calcula como masa dividida entre volumen: 200 g÷50 cm³=4 g/cm³.",
+    "explanation": "La densidad se determina mediante la razón entre masa y volumen. Repetir mediciones con instrumentos adecuados permite valorar la variabilidad y obtener una estimación más confiable.",
     "optionFeedback": [
-      "2 g/cm³ no corresponde a dividir 200 entre 50.",
-      "3 g/cm³ tampoco es el cociente de la masa y el volumen registrados.",
-      "Correcta: 200 gramos distribuidos en 50 centímetros cúbicos equivalen a 4 g/cm³.",
-      "5 g/cm³ sería el resultado de dividir 250 entre 50, no los datos del problema."
+      "El color no permite determinar cuantitativamente la densidad.",
+      "La densidad requiere conocer tanto la masa como el volumen de la muestra.",
+      "Correcta: medir ambas magnitudes y repetir el procedimiento permite calcular y contrastar la densidad.",
+      "La masa y el volumen son magnitudes distintas y no se suman para calcular densidad."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-06",
@@ -529,35 +529,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "PRESIÓN EN UN LÍQUIDO | Profundidad de una piscina\n\nUn sensor se instala a 2 metros por debajo de la superficie de una piscina. Para estimar la presión hidrostática debida al agua, se considera una densidad de 1.000 kg/m³ y una aceleración gravitatoria de 10 m/s². Se ignoran la presión atmosférica y otros efectos, por lo que se calcula únicamente la presión ejercida por la columna de agua.",
-    "question": "¿Cuál es la presión hidrostática aproximada a esa profundidad?",
+    "stimulus": "PRESIÓN HIDROSTÁTICA | Diseño de una experiencia\n\nUn grupo quiere comprobar cómo cambia la presión del agua con la profundidad. Cuenta con un recipiente transparente, agua, un sensor de presión y una regla. Para que la comparación sea válida, el equipo debe decidir qué variable modificar, cuál medir y qué condiciones mantener constantes.",
+    "question": "¿Cuál diseño permite evaluar mejor la relación entre profundidad y presión hidrostática?",
     "options": [
       {
         "letter": "A",
-        "text": "2.000 Pa"
+        "text": "Cambiar al mismo tiempo la profundidad, la temperatura y el tipo de líquido."
       },
       {
         "letter": "B",
-        "text": "10.000 Pa"
+        "text": "Mantener el sensor siempre a la misma profundidad y cambiar únicamente el color del agua."
       },
       {
         "letter": "C",
-        "text": "20.000 Pa"
+        "text": "Ubicar el sensor a distintas profundidades en el mismo líquido, mantener las demás condiciones y registrar la presión en cada punto."
       },
       {
         "letter": "D",
-        "text": "40.000 Pa"
+        "text": "Realizar una sola medición en la superficie y asumir que representa todas las profundidades."
       }
     ],
     "correct": "C",
-    "explanation": "La presión hidrostática es p=ρgh. Al sustituir: 1.000×10×2=20.000 Pa.",
+    "explanation": "Para estudiar el efecto de la profundidad se modifica esa variable, se mide la presión y se mantiene el mismo líquido y las demás condiciones. Así se reduce la influencia de variables externas.",
     "optionFeedback": [
-      "2.000 Pa resulta de usar una profundidad diez veces menor que la indicada.",
-      "10.000 Pa omite el factor de profundidad de 2 metros.",
-      "Correcta: p=ρgh=1.000×10×2=20.000 pascales.",
-      "40.000 Pa duplica la presión calculada para los 2 metros de profundidad."
+      "Cambiar varias condiciones simultáneamente impide identificar cuál produjo la diferencia.",
+      "El color del agua no es la variable que permite evaluar la relación entre profundidad y presión.",
+      "Correcta: variar la profundidad y registrar la presión, controlando las demás condiciones, permite evaluar la relación.",
+      "Una sola medición no permite establecer cómo cambia la presión con la profundidad."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-17",
@@ -669,70 +669,70 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "ESCALA DE pH | Comparación de concentración de iones\n\nEn un laboratorio se comparan dos soluciones acuosas: la solución A tiene pH 3 y la solución B tiene pH 5. La escala de pH es logarítmica; una diferencia de una unidad representa un cambio de diez veces en la concentración de iones hidrógeno. El equipo necesita interpretar la diferencia entre ambas muestras.",
-    "question": "¿Cómo se compara la concentración de iones hidrógeno de la solución A con la de la solución B?",
+    "stimulus": "ESCALA DE pH | Interpretación de una diferencia logarítmica\n\nEn un laboratorio se comparan dos soluciones acuosas: la solución A tiene pH 3 y la solución B tiene pH 5. La escala de pH es logarítmica: cada unidad representa un cambio de diez veces en la concentración de iones hidrógeno. Los estudiantes deben explicar por qué una diferencia de dos unidades no equivale a una diferencia lineal de dos veces.",
+    "question": "¿Por qué la solución A tiene una concentración de iones hidrógeno 100 veces mayor que la solución B?",
     "options": [
       {
         "letter": "A",
-        "text": "La solución A tiene 2 veces más concentración."
+        "text": "Porque cada unidad de pH representa un factor de diez y la diferencia entre las muestras es de dos unidades."
       },
       {
         "letter": "B",
-        "text": "La solución A tiene 10 veces más concentración."
+        "text": "Porque la escala de pH aumenta de manera lineal y se multiplica por dos."
       },
       {
         "letter": "C",
-        "text": "La solución A tiene 100 veces más concentración."
+        "text": "Porque el pH mide directamente la cantidad total de agua en cada solución."
       },
       {
         "letter": "D",
-        "text": "Ambas tienen la misma concentración."
+        "text": "Porque las soluciones con pH diferente siempre tienen la misma concentración de iones."
       }
     ],
-    "correct": "C",
-    "explanation": "La diferencia es de dos unidades de pH. Cada unidad representa un factor de 10, por lo que la diferencia es 10²=100. La solución de pH 3 tiene 100 veces más concentración de iones hidrógeno que la de pH 5.",
+    "correct": "A",
+    "explanation": "La escala es logarítmica. Una diferencia de dos unidades equivale a 10×10=100; por eso la solución de pH 3 presenta una concentración de iones hidrógeno 100 veces mayor que la de pH 5.",
     "optionFeedback": [
-      "Una unidad de pH representa un factor de 10; aquí la diferencia es de dos unidades.",
-      "10 veces correspondería a una diferencia de una unidad de pH.",
-      "Correcta: dos unidades de diferencia representan 10×10=100 veces más concentración de iones hidrógeno en la solución de pH 3.",
-      "Los valores de pH distintos indican concentraciones de iones hidrógeno diferentes."
+      "Correcta: dos unidades de diferencia representan dos factores de diez, es decir, 100 veces.",
+      "La escala de pH no es lineal; cada unidad representa un cambio multiplicativo de diez.",
+      "El pH se relaciona con la concentración de iones hidrógeno, no con la cantidad total de agua.",
+      "Valores distintos de pH corresponden a concentraciones diferentes de iones hidrógeno."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Explicación de fenómenos"
   },
   {
     "id": "D11-CI-21",
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "ENERGÍA DEL MOVIMIENTO | Cálculo de energía cinética\n\nUn carrito de laboratorio tiene una masa de 2 kilogramos y se desplaza a 3 metros por segundo. Para comparar su movimiento con el de otros carritos, un estudiante calcula la energía cinética, que depende de la masa y del cuadrado de la rapidez.",
-    "question": "¿Cuál es la energía cinética del carrito?",
+    "stimulus": "ENERGÍA CINÉTICA | Comprobación de una relación\n\nUn equipo quiere investigar cómo depende la energía cinética de la rapidez de un carrito. Dispone de carritos con masas iguales, una pista, sensores de movimiento y un sistema para estimar la energía. La hipótesis plantea que, si la masa permanece constante, aumentar la rapidez incrementa la energía cinética según el cuadrado de esa rapidez.",
+    "question": "¿Qué procedimiento permite poner a prueba la hipótesis de manera adecuada?",
     "options": [
       {
         "letter": "A",
-        "text": "9 J"
+        "text": "Mantener la masa constante, producir varias rapideces, medirlas y comparar la energía cinética calculada en cada ensayo."
       },
       {
         "letter": "B",
-        "text": "6 J"
+        "text": "Cambiar simultáneamente la masa y la rapidez sin registrar cuál varió."
       },
       {
         "letter": "C",
-        "text": "18 J"
+        "text": "Medir solo la masa y concluir cómo cambia la energía cinética."
       },
       {
         "letter": "D",
-        "text": "12 J"
+        "text": "Realizar un único ensayo y afirmar que la relación se cumple para cualquier rapidez."
       }
     ],
     "correct": "A",
-    "explanation": "Ec=½mv²=½×2×3²=9 joules.",
+    "explanation": "La masa debe mantenerse constante y la rapidez debe variar de manera controlada. Al medir cada rapidez y calcular Ec=½mv², se puede comparar la relación entre rapidez y energía cinética.",
     "optionFeedback": [
-      "Correcta: Ec=½×2×3²=9 J; la rapidez debe elevarse al cuadrado.",
-      "6 J resulta de multiplicar masa por rapidez sin aplicar el cuadrado ni el factor un medio.",
-      "18 J omite el factor un medio de la fórmula de energía cinética.",
-      "12 J no se obtiene al sustituir la masa y la rapidez en Ec=½mv²."
+      "Correcta: controlar la masa y variar la rapidez permite estudiar el efecto de esta última sobre la energía cinética.",
+      "Cambiar dos variables a la vez impide aislar el efecto de la rapidez.",
+      "La masa por sí sola no permite determinar la energía cinética; también se necesita la rapidez.",
+      "Un solo ensayo no permite comparar cómo cambia la energía al variar la rapidez."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-22",
@@ -774,35 +774,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "TRANSFERENCIA DE CALOR | Calentamiento de agua\n\nEn una práctica se calientan 2 kilogramos de agua y se registra un aumento de temperatura de 10 °C. Se supone que no hay cambio de estado y se utiliza el calor específico del agua, 4.200 J/(kg·°C). El grupo calcula la energía transferida mediante la relación entre masa, calor específico y variación de temperatura.",
-    "question": "¿Cuánto calor necesita el agua para aumentar 10 °C?",
+    "stimulus": "CALOR ESPECÍFICO DEL AGUA | Verificación experimental\n\nUn grupo desea comprobar la relación Q=mcΔT para el calentamiento del agua. Cuenta con una balanza, un recipiente aislante, un termómetro y una fuente de calor. El equipo debe organizar ensayos que permitan comparar la energía transferida con la masa de agua y el cambio de temperatura, reduciendo pérdidas de energía al entorno.",
+    "question": "¿Qué procedimiento produce datos adecuados para evaluar la relación entre calor, masa y cambio de temperatura?",
     "options": [
       {
         "letter": "A",
-        "text": "84.000 J"
+        "text": "Cambiar la masa, la temperatura inicial y la fuente de calor al mismo tiempo, sin medirlas."
       },
       {
         "letter": "B",
-        "text": "20 J"
+        "text": "Registrar solo el tiempo de calentamiento y asumir que representa directamente el calor transferido."
       },
       {
         "letter": "C",
-        "text": "42.000 J"
+        "text": "Usar recipientes abiertos distintos y no medir la temperatura final."
       },
       {
         "letter": "D",
-        "text": "168.000 J"
+        "text": "Medir la masa y las temperaturas inicial y final en un recipiente aislante, manteniendo controlada la fuente de calor y registrando la energía suministrada."
       }
     ],
-    "correct": "A",
-    "explanation": "Q=mcΔT=2×4.200×10=84.000 joules.",
+    "correct": "D",
+    "explanation": "Para evaluar Q=mcΔT se necesitan masa y cambio de temperatura medidos, además de una estimación de la energía suministrada. El aislamiento reduce pérdidas hacia el entorno.",
     "optionFeedback": [
-      "Correcta: Q=mcΔT=2×4.200×10=84.000 J.",
-      "20 J no corresponde a multiplicar masa, calor específico y cambio de temperatura.",
-      "42.000 J es la mitad del valor; no incorpora correctamente los 2 kg de agua.",
-      "168.000 J duplica el calor calculado para la masa y el cambio de temperatura indicados."
+      "Modificar varias variables sin medirlas impide comparar los ensayos.",
+      "El tiempo por sí solo no indica el calor transferido si no se conoce la potencia y las condiciones del sistema.",
+      "Sin medir la temperatura final no se puede calcular ΔT; los recipientes abiertos aumentan las pérdidas.",
+      "Correcta: el procedimiento mide las variables de la relación y controla las pérdidas de energía."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-24",
@@ -914,35 +914,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "DATOS DE SALUD PÚBLICA | Cálculo de proporciones\n\nEn una población de 300 personas, un registro epidemiológico identifica 30 personas afectadas por una condición determinada. Para comunicar el resultado, el equipo expresa la cantidad de personas afectadas como porcentaje del total registrado, sin asumir que la muestra represente a otras poblaciones.",
-    "question": "¿Qué porcentaje de las personas registradas está afectado?",
+    "stimulus": "ESTUDIO EPIDEMIOLÓGICO | Selección de una muestra\n\nUn municipio quiere estimar qué proporción de sus habitantes presenta una condición de salud. En un registro inicial aparecen 30 personas afectadas entre 300 atendidas en un centro de salud. El equipo advierte que las personas que acuden al centro pueden no representar a todos los habitantes y debe elegir un procedimiento de recolección de datos más adecuado.",
+    "question": "¿Qué estrategia permite obtener una estimación más representativa para el municipio?",
     "options": [
       {
         "letter": "A",
-        "text": "10 %"
+        "text": "Entrevistar únicamente a las personas que acuden al centro de salud en una mañana."
       },
       {
         "letter": "B",
-        "text": "1 %"
+        "text": "Preguntar solo a familiares de las personas ya registradas."
       },
       {
         "letter": "C",
-        "text": "30 %"
+        "text": "Seleccionar una muestra aleatoria de habitantes de distintos sectores y aplicar el mismo criterio de diagnóstico."
       },
       {
         "letter": "D",
-        "text": "90 %"
+        "text": "Elegir a las personas que voluntariamente quieran responder en una sola red social."
       }
     ],
-    "correct": "A",
-    "explanation": "30/300×100=10 %.",
+    "correct": "C",
+    "explanation": "Una muestra aleatoria de distintos sectores reduce el sesgo de selección. Aplicar el mismo criterio de diagnóstico permite comparar los datos de manera consistente y estimar mejor la proporción municipal.",
     "optionFeedback": [
-      "Correcta: 30÷300=0,10; al multiplicar por 100 se obtiene 10 %.",
-      "1 % representaría 3 personas de 300, no 30.",
-      "30 % representaría 90 personas de 300.",
-      "90 % representaría 270 personas de 300, no 30."
+      "Quienes acuden al centro de salud pueden diferir del conjunto de habitantes y generar sesgo.",
+      "Los familiares no constituyen una muestra aleatoria de la población municipal.",
+      "Correcta: una selección aleatoria y diversa, con criterios uniformes, mejora la representatividad.",
+      "Una convocatoria voluntaria en una red social puede excluir a grupos que no participan allí."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-28",
@@ -1054,35 +1054,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "PREPARACIÓN DE UNA SOLUCIÓN | Concentración molar\n\nEn el laboratorio se disuelven 0,5 moles de una sustancia hasta completar un volumen final de 2 litros de solución. Para describir la composición, se utiliza la concentración molar, definida como la cantidad de moles de soluto dividida entre el volumen de solución expresado en litros.",
-    "question": "¿Cuál es la concentración molar de la solución?",
+    "stimulus": "PREPARACIÓN DE UNA SOLUCIÓN | Control del volumen final\n\nEn un laboratorio se necesita preparar una solución de concentración 0,25 mol/L a partir de 0,5 moles de soluto. El procedimiento debe garantizar que la concentración corresponda al volumen final de la solución y no simplemente al volumen de agua agregado. El grupo dispone de balanza, material volumétrico y agua destilada.",
+    "question": "¿Qué procedimiento permite preparar correctamente la solución solicitada?",
     "options": [
       {
         "letter": "A",
-        "text": "0,25 mol/L"
+        "text": "Disolver los 0,5 moles de soluto y completar con agua hasta alcanzar un volumen final de 2 litros."
       },
       {
         "letter": "B",
-        "text": "1 mol/L"
+        "text": "Agregar 2 litros de agua al soluto sin comprobar el volumen final de la mezcla."
       },
       {
         "letter": "C",
-        "text": "2,5 mol/L"
+        "text": "Usar 0,25 moles de soluto y completar hasta 0,5 litros."
       },
       {
         "letter": "D",
-        "text": "4 mol/L"
+        "text": "Disolver 2 moles de soluto en 0,5 litros de agua."
       }
     ],
     "correct": "A",
-    "explanation": "M=n/V=0,5 mol/2 L=0,25 mol/L.",
+    "explanation": "La concentración molar es M=n/V. Para 0,5 mol y 0,25 mol/L, el volumen final debe ser V=0,5÷0,25=2 L. Se disuelve el soluto y se completa hasta ese volumen final.",
     "optionFeedback": [
-      "Correcta: M=0,5 mol÷2 L=0,25 mol/L.",
-      "1 mol/L sería la concentración si los 0,5 moles ocuparan 0,5 litros.",
-      "2,5 mol/L invierte la división y no corresponde a moles por litro.",
-      "4 mol/L no resulta de dividir 0,5 moles entre 2 litros."
+      "Correcta: 0,5 mol÷2 L=0,25 mol/L, y el volumen indicado es el volumen final de solución.",
+      "Agregar 2 litros de agua no garantiza un volumen final de 2 litros.",
+      "0,25 mol en 0,5 L produce 0,5 mol/L, no 0,25 mol/L.",
+      "2 mol en 0,5 L produce 4 mol/L, una concentración mucho mayor."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-32",
@@ -1159,35 +1159,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "ENERGÍA ELÉCTRICA | Consumo en un dispositivo\n\nUn dispositivo funciona conectado a una fuente de 12 voltios y por él circula una corriente constante de 3 amperios durante 5 segundos. Para estimar la energía eléctrica transferida, se utiliza la relación E=VIt, suponiendo que el voltaje y la corriente se mantienen constantes durante ese intervalo.",
-    "question": "¿Cuánta energía eléctrica se transfiere durante los 5 segundos?",
+    "stimulus": "POTENCIA ELÉCTRICA | Comprobación de una relación\n\nUn grupo desea comprobar la relación P=VI en varios dispositivos. Cuenta con un voltímetro, un amperímetro y una fuente regulable. Para comparar los resultados debe medir simultáneamente la diferencia de potencial y la corriente en cada montaje, modificar la carga de manera controlada y registrar las condiciones de cada ensayo.",
+    "question": "¿Qué procedimiento permite evaluar experimentalmente la relación entre potencia, voltaje y corriente?",
     "options": [
       {
         "letter": "A",
-        "text": "20 J"
+        "text": "Medir únicamente el voltaje y asumir que todos los dispositivos consumen la misma corriente."
       },
       {
         "letter": "B",
-        "text": "60 J"
+        "text": "Medir voltaje y corriente en cada ensayo, variar la carga de forma controlada y calcular P=VI."
       },
       {
         "letter": "C",
-        "text": "180 J"
+        "text": "Cambiar el voltaje y la carga sin registrar las mediciones."
       },
       {
         "letter": "D",
-        "text": "360 J"
+        "text": "Sumar los valores de voltaje y corriente para obtener la potencia."
       }
     ],
-    "correct": "C",
-    "explanation": "E=VIt=12×3×5=180 J.",
+    "correct": "B",
+    "explanation": "La potencia eléctrica se obtiene del producto P=VI. Medir ambas magnitudes en cada ensayo y variar la carga de forma controlada permite contrastar la relación.",
     "optionFeedback": [
-      "La opción A (20 J) no coincide con la relación científica o el cálculo descrito en el contexto.",
-      "La opción B (60 J) no coincide con la relación científica o el cálculo descrito en el contexto.",
-      "Correcta: E=VIt=12×3×5=180 J.",
-      "La opción D (360 J) no coincide con la relación científica o el cálculo descrito en el contexto."
+      "El voltaje por sí solo no permite calcular potencia sin conocer la corriente.",
+      "Correcta: medir V e I en cada condición permite calcular y comparar la potencia.",
+      "Sin registrar los valores no se puede evaluar la relación entre las magnitudes.",
+      "Voltaje y corriente se multiplican para obtener potencia; no se suman."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-35",
@@ -1299,35 +1299,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "CONSERVACIÓN DE LA MASA | Reacción en un recipiente cerrado\n\nEn un experimento se mezclan 12 gramos de una sustancia A con 8 gramos de una sustancia B dentro de un recipiente hermético. Ambas reaccionan y forman productos nuevos. El recipiente permanece cerrado durante todo el proceso, de modo que no entra ni sale materia. Se aplica el principio de conservación de la masa.",
-    "question": "¿Cuál será la masa total de los productos al finalizar la reacción?",
+    "stimulus": "CONSERVACIÓN DE LA MASA | Diseño de una prueba\n\nUn equipo mezcla dos sustancias que reaccionan y producen un gas. Quiere comprobar si la masa total se conserva durante la reacción. Sabe que, si el gas escapa, la masa medida en el recipiente puede disminuir aunque la materia no haya desaparecido. Por ello debe seleccionar un procedimiento que permita medir el sistema completo antes y después.",
+    "question": "¿Qué procedimiento permite comprobar mejor la conservación de la masa?",
     "options": [
       {
         "letter": "A",
-        "text": "4 g"
+        "text": "Realizar la reacción en un recipiente hermético y medir la masa del sistema completo antes y después."
       },
       {
         "letter": "B",
-        "text": "12 g"
+        "text": "Dejar escapar el gas y pesar únicamente el líquido al finalizar."
       },
       {
         "letter": "C",
-        "text": "20 g"
+        "text": "Pesar solo uno de los reactivos antes de mezclarlos."
       },
       {
         "letter": "D",
-        "text": "96 g"
+        "text": "Comparar el color de los productos sin medir la masa."
       }
     ],
-    "correct": "C",
-    "explanation": "En un sistema cerrado, la masa total se conserva. La masa inicial es 12 g+8 g=20 g, por lo que la masa total de los productos será 20 gramos.",
+    "correct": "A",
+    "explanation": "Un sistema cerrado evita el intercambio de materia con el entorno. Comparar la masa total del recipiente y su contenido antes y después permite evaluar la conservación de la masa.",
     "optionFeedback": [
-      "4 g es la diferencia entre las masas, no la masa total del sistema.",
-      "12 g corresponde solo a la masa de la sustancia A; falta incluir la sustancia B.",
-      "Correcta: la masa total inicial es 12+8=20 g y se conserva en el recipiente cerrado.",
-      "96 g resulta de multiplicar las masas, operación que no representa la conservación de la masa."
+      "Correcta: el sistema hermético conserva todos los productos y permite comparar la masa total inicial y final.",
+      "Si el gas escapa, no se está midiendo el sistema completo y la masa registrada puede parecer menor.",
+      "Pesar un solo reactivo no permite comparar la masa total de todos los componentes.",
+      "El color no permite comprobar cuantitativamente la conservación de la masa."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-39",
@@ -1439,35 +1439,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "NEUTRALIZACIÓN | Mezcla de soluciones\n\nEn una experiencia se mezclan volúmenes adecuados de una solución ácida y otra básica. Durante la reacción, los iones responsables de la acidez y la basicidad pueden reaccionar para formar agua, mientras otros iones permanecen en solución. El pH final depende de las cantidades y concentraciones utilizadas.",
-    "question": "¿Qué información es necesaria para determinar si la mezcla final queda aproximadamente neutra?",
+    "stimulus": "NEUTRALIZACIÓN | Información para analizar una mezcla\n\nEn una experiencia se mezclan una solución ácida y otra básica. El grupo desea determinar si la mezcla final queda aproximadamente neutra. Sabe que el resultado depende de la cantidad de sustancia que aporta cada solución y que el pH puede comprobarse al terminar la mezcla. Debe decidir qué datos registrar para sustentar su conclusión.",
+    "question": "¿Qué conjunto de datos permite evaluar de manera más confiable si ocurrió una neutralización aproximada?",
     "options": [
       {
         "letter": "A",
-        "text": "Conocer las cantidades y concentraciones de ácido y base que reaccionan."
+        "text": "El color de los recipientes y el orden en que se prepararon las soluciones."
       },
       {
         "letter": "B",
-        "text": "Conocer únicamente el color de los recipientes."
+        "text": "La masa de los recipientes vacíos y el nombre de quien hizo la mezcla."
       },
       {
         "letter": "C",
-        "text": "Saber cuál solución se preparó primero, sin considerar cantidades."
+        "text": "Las concentraciones y volúmenes de ambas soluciones, junto con el pH medido al final."
       },
       {
         "letter": "D",
-        "text": "Conocer la masa de los recipientes vacíos."
+        "text": "Solo el volumen total, sin conocer la concentración ni medir el pH."
       }
     ],
-    "correct": "A",
-    "explanation": "La neutralización depende de las cantidades químicas que reaccionan; el orden de preparación o el color del recipiente no permiten establecer el pH final.",
+    "correct": "C",
+    "explanation": "Las concentraciones y los volúmenes permiten estimar las cantidades que reaccionan; medir el pH final aporta evidencia directa sobre el carácter ácido, neutro o básico de la mezcla.",
     "optionFeedback": [
-      "Correcta: el pH final depende de las cantidades y concentraciones que reaccionan; se debe conocer la proporción química entre ácido y base.",
-      "El color del recipiente no permite establecer si los reactivos se neutralizaron.",
-      "El orden de preparación no sustituye la información sobre cantidades y concentraciones.",
-      "La masa de los recipientes vacíos no permite calcular el equilibrio ácido-base."
+      "El color del recipiente y el orden de preparación no indican las cantidades químicas que reaccionan.",
+      "La masa de los recipientes vacíos no informa sobre la neutralización.",
+      "Correcta: los datos de concentración y volumen permiten analizar la reacción y el pH final verifica el resultado.",
+      "El volumen total por sí solo no permite saber cuánta sustancia ácida o básica hay en la mezcla."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-43",
@@ -1684,35 +1684,35 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "MEDIDAS DE TENDENCIA CENTRAL | Tiempos de atención\n\nUna oficina registra cinco tiempos de espera, en minutos: 4, 5, 5, 6 y 30. El último valor corresponde a una demora excepcional. El equipo quiere informar un tiempo que represente la espera habitual sin que el dato extremo distorsione demasiado el resumen.",
-    "question": "¿Qué medida describe mejor el tiempo habitual en este conjunto?",
+    "stimulus": "TIEMPOS DE ATENCIÓN | Diseño de una recolección de datos\n\nUna oficina desea estimar el tiempo habitual de espera de sus usuarios. En un registro preliminar aparecen los tiempos 4, 5, 5, 6 y 30 minutos, pero el equipo reconoce que una sola jornada podría no representar todos los días ni horarios de atención. Debe elegir una estrategia para obtener datos más confiables antes de resumirlos con una medida de tendencia central.",
+    "question": "¿Qué estrategia de recolección de datos mejora la representatividad del estudio?",
     "options": [
       {
         "letter": "A",
-        "text": "La media, que es 10 minutos y siempre es resistente a valores extremos."
+        "text": "Registrar únicamente los tiempos más cortos para evitar valores extremos."
       },
       {
         "letter": "B",
-        "text": "La mediana, que es 5 minutos y se afecta menos por el valor extremo."
+        "text": "Tomar mediciones en distintos días y horarios, seleccionar usuarios de manera sistemática y conservar todos los registros válidos."
       },
       {
         "letter": "C",
-        "text": "El rango, que indica que todos esperan 5 minutos."
+        "text": "Medir solo durante una hora de baja demanda y generalizar el resultado a toda la semana."
       },
       {
         "letter": "D",
-        "text": "La suma, que representa el tiempo de espera típico."
+        "text": "Eliminar cualquier tiempo que sea diferente de la mediana antes de analizar los datos."
       }
     ],
     "correct": "B",
-    "explanation": "La mediana es el valor central de los datos ordenados: 5 minutos. Es menos sensible que la media al valor extremo de 30.",
+    "explanation": "Medir en distintos días y horarios y seleccionar usuarios de manera sistemática reduce el sesgo de una sola jornada. Conservar los registros válidos evita eliminar datos solo porque sean extremos.",
     "optionFeedback": [
-      "La media de estos datos es 10 minutos, pero es sensible al valor extremo de 30; por eso no es la medida más resistente.",
-      "Correcta: la mediana es 5 minutos y representa mejor el centro cuando hay un valor extremo.",
-      "El rango es la diferencia entre el mayor y el menor valor; no indica que todos esperen 5 minutos.",
-      "La suma de los tiempos no representa el tiempo típico de espera."
+      "Elegir solo los tiempos cortos sesga la muestra y subestima la espera.",
+      "Correcta: ampliar días y horarios y usar un criterio sistemático mejora la representatividad sin descartar datos válidos.",
+      "Una sola hora de baja demanda no representa necesariamente otros horarios ni días.",
+      "Eliminar automáticamente los valores distintos de la mediana puede borrar observaciones válidas y sesgar el análisis."
     ],
-    "competency": "Uso comprensivo del conocimiento científico"
+    "competency": "Indagación"
   },
   {
     "id": "D11-CI-50",
