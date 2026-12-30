@@ -3,7 +3,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-01",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
+    "component": "Reading comprehension",
     "stimulus": "SCHOOL NOTICE | The science laboratory\n\nThe school posts a notice on its website: “The science lab will be closed on Friday because new equipment is being installed.” Students are advised to use the regular classrooms for their science activities that day.",
     "question": "Read: “The science lab will be closed on Friday because new equipment is being installed.” Why will it be closed?",
     "options": [
@@ -32,7 +32,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "No holiday is mentioned.",
       "The notice does not say the lab moved."
     ],
-    "competency": "Reading"
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-02",
@@ -178,7 +178,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-06",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
+    "component": "Reading comprehension",
     "stimulus": "PERSONAL INFORMATION | Living in a town\n\nShe moved to the town in 2019 and still lives there. She is talking about the starting point of an activity that continues in the present.",
     "question": "Complete: “She has lived in this town ___ 2019.”",
     "options": [
@@ -207,7 +207,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: “since” introduces the starting point.",
       "“From” requires a different construction here."
     ],
-    "competency": "Reading"
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-07",
@@ -353,7 +353,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-11",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
+    "component": "Reading comprehension",
     "stimulus": "ACADEMIC WRITING | Choosing a source\n\nA student is preparing a report and needs a source that provides accurate information and can be trusted. The teacher recommends checking the author's expertise and the evidence presented.",
     "question": "What is the closest meaning of “reliable” in this sentence: “We need a reliable source for the report.”?",
     "options": [
@@ -382,7 +382,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Difficulty is unrelated.",
       "A source may be recent but not reliable."
     ],
-    "competency": "Reading"
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-12",
@@ -528,7 +528,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-16",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
+    "component": "Reading comprehension",
     "stimulus": "EXPRESSING INTEREST | A student's sentence\n\nA student writes about a school subject she enjoys: “I am interested on environmental science.” The teacher asks her to correct the preposition.",
     "question": "A student writes: “I am interested on environmental science.” Which correction is appropriate?",
     "options": [
@@ -557,7 +557,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "“Interesting” describes something that causes interest.",
       "The sentence needs “am” and the preposition “in”."
     ],
-    "competency": "Reading"
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-17",
@@ -622,7 +622,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: The past perfect describes an action completed before another past action.",
     "optionFeedback": [
-      "Correcta: The past perfect describes an action completed before another past action.",
+      "Correct: The past perfect describes an action completed before another past action.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
@@ -657,7 +657,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
     "optionFeedback": [
-      "Correcta: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
+      "Correct: “Therefore” introduces a logical result: limited evidence led to a cautious conclusion.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
@@ -703,7 +703,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-21",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
+    "component": "Reading comprehension",
     "stimulus": "URBAN TRANSPORT | A possible change\n\nIf cities built more bike lanes, traffic pollution would improve because more people might choose bicycles for short journeys.",
     "question": "Complete the conditional: “If cities built more bike lanes, traffic pollution ____.”",
     "options": [
@@ -727,12 +727,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: The second conditional uses if + past simple and would + base verb.",
     "optionFeedback": [
-      "Correcta: The second conditional uses if + past simple and would + base verb.",
+      "Correct: The second conditional uses if + past simple and would + base verb.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ],
-    "competency": "Reading"
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-22",
@@ -797,7 +797,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: “Must” expresses a strong obligation or requirement.",
     "optionFeedback": [
-      "Correcta: “Must” expresses a strong obligation or requirement.",
+      "Correct: “Must” expresses a strong obligation or requirement.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
@@ -832,7 +832,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: The passage directly states that clean-water access was the reason for support.",
     "optionFeedback": [
-      "Correcta: The passage directly states that clean-water access was the reason for support.",
+      "Correct: The passage directly states that clean-water access was the reason for support.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
@@ -878,7 +878,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "id": "D11-IN-26",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
+    "component": "Reading comprehension",
     "stimulus": "A CONCERT IN THE RAIN | Unexpected conditions\n\nDespite the heavy rain, the outdoor concert continued. The organizers had prepared a safe covered area for the musicians.",
     "question": "Which sentence expresses contrast? “____ the heavy rain, the outdoor concert continued.”",
     "options": [
@@ -902,12 +902,12 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: “Despite” introduces a contrasting condition.",
     "optionFeedback": [
-      "Correcta: “Despite” introduces a contrasting condition.",
+      "Correct: “Despite” introduces a contrasting condition.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ],
-    "competency": "Reading"
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-27",
@@ -937,7 +937,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: “Who” refers to a person performing the action.",
     "optionFeedback": [
-      "Correcta: “Who” refers to a person performing the action.",
+      "Correct: “Who” refers to a person performing the action.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
@@ -972,7 +972,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "correct": "A",
     "explanation": "Correcta: The notice gives a rule intended to prevent interruptions during the presentation.",
     "optionFeedback": [
-      "Correcta: The notice gives a rule intended to prevent interruptions during the presentation.",
+      "Correct: The notice gives a rule intended to prevent interruptions during the presentation.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
