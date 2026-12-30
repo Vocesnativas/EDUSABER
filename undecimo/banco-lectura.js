@@ -1194,7 +1194,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Un sondeo sobre educación virtual consulta únicamente a estudiantes que cuentan con conexión permanente. Sus resultados se presentan como si representaran a todos los estudiantes de la región.",
+    "stimulus": "FICHA DE RESULTADOS | Acceso a educación virtual\n\nUna secretaría de educación quiso conocer las condiciones de acceso a cursos virtuales en varios municipios. Para recoger la información, difundió un formulario digital y recibió respuestas únicamente de estudiantes que contaban con conexión permanente a internet. En el informe final presentó los resultados como si describieran a todos los jóvenes de la región.\n\nLa ficha metodológica reconoce que no se consultó a quienes dependen de conexiones ocasionales, comparten un dispositivo o no tienen servicio en sus hogares. Esas condiciones pueden influir precisamente en la posibilidad de participar en la educación virtual.\n\nPor tanto, los resultados describen las respuestas del grupo consultado, pero su generalización a toda la población requiere cautela. La selección de participantes puede dejar por fuera experiencias relevantes.",
     "question": "Un sondeo sobre educación virtual consulta solo a estudiantes con conexión permanente. ¿Qué problema puede afectar sus conclusiones?",
     "options": [
       {
@@ -1229,7 +1229,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "En un informe, el autor describe cómo se desarrolló una campaña de vacunación y luego utiliza la expresión «dicho proceso» para referirse a esa actividad sin repetir toda la explicación.",
+    "stimulus": "INFORME DE SALUD PÚBLICA | Jornada de vacunación\n\nEl municipio organizó una campaña de vacunación en centros de salud, escuelas y puestos móviles. El informe describe la preparación de los equipos, la distribución de los puntos de atención y el registro de las dosis aplicadas. En el párrafo siguiente, el autor utiliza la expresión «dicho proceso» para referirse a toda la campaña que acaba de explicar.\n\nLa expresión permite continuar el informe sin repetir la descripción completa. Su significado depende de la información que aparece antes y ayuda a mantener el mismo referente a lo largo del texto.\n\nEste tipo de relación entre expresiones contribuye a la cohesión: el lector reconoce que se sigue hablando de la campaña de vacunación y no de una actividad distinta.",
     "question": "En un artículo, «dicho proceso» reemplaza una actividad explicada previamente. ¿Qué función cumple esa expresión?",
     "options": [
       {
@@ -1264,7 +1264,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Una columna defiende una política pública y acompaña su postura con cifras verificables. El lector puede contrastar esos datos con registros de una entidad independiente.",
+    "stimulus": "COLUMNA | Una política pública bajo revisión\n\nUna columna defiende una política de recuperación de espacios públicos y sostiene que puede mejorar la convivencia en los barrios. Para respaldar esa postura, cita cifras de un observatorio independiente, identifica el periodo de medición y señala dónde consultar los registros originales.\n\nLa posibilidad de revisar esos datos permite que otros lectores comprueben si corresponden al lugar y al periodo mencionados. También pueden examinar el método utilizado y comparar los resultados con otras fuentes. Esto no obliga a aceptar automáticamente la conclusión de la columnista: la interpretación y la propuesta siguen siendo discutibles.\n\nLas cifras funcionan como evidencia en la medida en que pueden contrastarse y evaluarse. Su valor no depende de que apoyen una opinión, sino de que exista un procedimiento para comprobarlas.",
     "question": "Una columna presenta cifras verificables para respaldar su postura. ¿Por qué esas cifras funcionan como evidencia?",
     "options": [
       {
@@ -1299,7 +1299,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Un historiador encuentra dos documentos que ofrecen versiones diferentes de una decisión política. Cada documento fue producido en una época y desde una posición institucional particular.",
+    "stimulus": "ARCHIVO HISTÓRICO | Una decisión política en dos documentos\n\nUn historiador estudia una decisión tomada por el gobierno de una región décadas atrás. El primer documento es un comunicado oficial que presenta la medida como necesaria para mantener el orden. El segundo fue elaborado por una organización comunitaria que cuestionó sus efectos sobre las familias del sector.\n\nLos textos fueron escritos en momentos cercanos, pero sus autores ocupaban posiciones diferentes y perseguían propósitos distintos. El comunicado explica las razones institucionales; el documento comunitario recoge experiencias y críticas de los habitantes. Ninguno debe aceptarse o descartarse únicamente por su extensión o por haber sido publicado primero.\n\nPara construir una interpretación, el historiador debe examinar quién produjo cada fuente, en qué contexto, con qué intención y qué evidencias aporta.",
     "question": "Un historiador encuentra dos versiones sobre una decisión política. ¿Qué debe comparar antes de aceptarlas?",
     "options": [
       {
@@ -1334,7 +1334,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Un texto explica que la lectura frecuente fortalece el vocabulario. Después de formular esa idea, presenta ejemplos de actividades escolares en las que los estudiantes amplían el significado de nuevas palabras.",
+    "stimulus": "ARTÍCULO PEDAGÓGICO | Leer para ampliar el vocabulario\n\nLa lectura frecuente puede fortalecer el vocabulario porque expone a los estudiantes a palabras y expresiones que aparecen en contextos variados. El artículo explica que encontrar una palabra nueva dentro de una narración, una noticia o un texto científico permite observar cómo se relaciona con otras ideas.\n\nPara desarrollar esta afirmación, el autor presenta ejemplos de actividades escolares: comparar el significado de una palabra en dos textos, inferir su sentido a partir del párrafo y utilizarla después en una explicación propia. Estos casos muestran distintas maneras en que la lectura contribuye al aprendizaje del vocabulario.\n\nLos ejemplos no reemplazan la idea central ni introducen un tema ajeno. La hacen más concreta y permiten comprender cómo puede manifestarse en situaciones de aula.",
     "question": "En un texto explicativo, se presentan ejemplos después de una idea central. ¿Qué aportan los ejemplos?",
     "options": [
       {
@@ -1369,8 +1369,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Una institución aplicó una estrategia para fortalecer la lectura durante un semestre. Quiere saber si la estrategia produjo cambios y no solamente si se realizaron las actividades programadas.",
-    "question": "Una institución implementó una estrategia para fortalecer la lectura. ¿Qué comparación permitiría valorar su efecto real?",
+    "stimulus": "INFORME DE EVALUACIÓN | Estrategia institucional de lectura\n\nDurante un semestre, una institución desarrolló círculos de lectura, préstamo de libros y encuentros de conversación sobre textos. Al finalizar, el equipo directivo quiso determinar si la estrategia estuvo relacionada con cambios en los hábitos lectores y no limitarse a contar cuántas actividades se realizaron.\n\nEl informe propone aplicar al inicio y al cierre preguntas equivalentes sobre frecuencia de lectura, tiempo dedicado y tipos de textos consultados. También recomienda registrar quiénes participaron en ambas mediciones y describir las condiciones de aplicación. La comparación permitiría identificar cambios en el grupo observado, aunque por sí sola no demostraría que la estrategia fue la única causa de esos cambios.\n\nEl número de afiches o fotografías puede documentar la campaña, pero no mide directamente el hábito lector.",
+    "question": "Una institución implementó una estrategia para fortalecer la lectura. ¿Qué comparación permitiría identificar cambios en los hábitos lectores del grupo participante?",
     "options": [
       {
         "letter": "A",
@@ -1390,11 +1390,11 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: Comparar mediciones equivalentes permite valorar cambios y evitar confundir actividades con resultados.",
+    "explanation": "Correcta: comparar mediciones equivalentes al inicio y al cierre permite identificar cambios, aunque no demuestra por sí sola que la estrategia sea su única causa.",
     "optionFeedback": [
       "Los afiches indican que hubo difusión, pero no muestran si cambió el hábito lector.",
       "La opinión del coordinador no sustituye una comparación de resultados con criterios equivalentes.",
-      "Correcta: comparar hábitos antes y después permite valorar cambios atribuibles a la estrategia con mayor fundamento.",
+      "Correcta: comparar hábitos antes y después con criterios equivalentes permite identificar cambios en el grupo participante.",
       "Las fotografías registran la inauguración, no los resultados de lectura."
     ],
     "competency": "Reflexión y evaluación"
@@ -1404,7 +1404,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "En un artículo sobre conservación, el autor reconoce que algunas comunidades temen perder ingresos por nuevas restricciones ambientales. Después responde que los acuerdos pueden incluir alternativas económicas sostenibles.",
+    "stimulus": "ARTÍCULO DE OPINIÓN | Conservación y economía local\n\nEl autor propone establecer acuerdos para proteger una zona de bosque cercana a varias comunidades. Sostiene que conservarla ayuda a cuidar las fuentes de agua y la biodiversidad. Reconoce que algunos habitantes temen que las nuevas restricciones reduzcan sus ingresos, pues ciertas actividades económicas dependen del uso del territorio.\n\nEn lugar de ignorar esa preocupación, el artículo la presenta como una objeción que debe ser atendida. Luego propone construir acuerdos con las comunidades, apoyar actividades productivas sostenibles y ofrecer acompañamiento técnico para reducir los costos de la transición.\n\nAl responder a la postura contraria, el autor muestra que ha considerado posibles consecuencias de su propuesta. La respuesta no elimina el desacuerdo, pero fortalece la argumentación al incorporar otra perspectiva y explicar cómo podría abordarse.",
     "question": "Al defender una propuesta ambiental, un autor considera una postura opuesta y responde sus razones. ¿Para qué lo hace?",
     "options": [
       {
@@ -1439,7 +1439,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Una gráfica muestra que el consumo de energía y la temperatura aumentaron en los mismos meses. El estudio no controló otros factores, como el número de usuarios ni los cambios en los equipos.",
+    "stimulus": "GRÁFICA DE ANÁLISIS | Consumo de energía y temperatura\n\nUn equipo comparó los registros mensuales de consumo eléctrico y temperatura de un edificio. La gráfica muestra que, durante varios meses, ambos indicadores aumentaron al mismo tiempo. El informe describe esa coincidencia y señala que los datos permiten observar una asociación entre las variables.\n\nSin embargo, el estudio no controló otros factores que también podrían influir en el consumo: el número de personas que utilizaron el edificio, los horarios de funcionamiento o la instalación de nuevos equipos. Tampoco realizó pruebas para determinar qué mecanismo explicaría el comportamiento observado.\n\nPor esa razón, los autores recomiendan ampliar el análisis antes de afirmar que el aumento de temperatura causó el incremento del consumo. La relación visible en una gráfica no demuestra por sí sola una relación de causa y efecto.",
     "question": "Una gráfica muestra una relación entre dos variables, pero no se controlaron otros factores. ¿Qué conclusión es válida?",
     "options": [
       {
@@ -1474,7 +1474,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "En una discusión, un autor presenta una objeción a su propuesta y luego escribe «aun así» antes de reafirmar su posición con razones adicionales.",
+    "stimulus": "FRAGMENTO DE DEBATE | Una propuesta de transporte\n\nEn una reunión ciudadana, una participante propone ampliar los horarios de las rutas que conectan los barrios con el hospital. Otro asistente objeta que mantener buses durante más horas puede elevar los costos y que quizá haya pocos pasajeros en ciertos recorridos.\n\nLa primera participante reconoce que el costo debe estudiarse y que no todas las rutas necesitan el mismo horario. A continuación, responde: «Aun así, la conexión con el hospital debe garantizarse; por eso propongo priorizar los recorridos con mayor demanda y evaluar los demás mediante registros de uso».\n\nLa expresión «aun así» introduce una concesión: la hablante reconoce la dificultad señalada, pero mantiene la importancia de su propuesta y continúa sustentándola con razones.",
     "question": "¿Qué función cumple el conector «aun así» cuando aparece después de una objeción?",
     "options": [
       {
@@ -1509,7 +1509,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Un informe presenta resultados estadísticos sobre calidad del agua, pero no explica quién tomó las muestras, en qué lugares ni qué procedimiento de análisis utilizó.",
+    "stimulus": "INFORME TÉCNICO | Calidad del agua en tres sectores\n\nUn documento presenta resultados de laboratorio sobre la calidad del agua en tres sectores de una comunidad. Incluye una tabla con valores de turbidez y otros indicadores, y concluye que es necesario revisar las condiciones de abastecimiento. Sin embargo, no informa quién tomó las muestras, en qué puntos exactos se recogieron ni qué procedimiento se siguió para conservarlas y analizarlas.\n\nTampoco identifica el laboratorio responsable ni permite consultar los registros originales. Sin esos elementos, otros lectores no pueden reproducir la medición ni establecer si los resultados corresponden a las condiciones descritas.\n\nPara valorar la confiabilidad de los datos es necesario conocer su procedencia y el método utilizado. La presentación ordenada de una tabla no reemplaza la información que permite rastrear y verificar los resultados.",
     "question": "Un informe presenta datos estadísticos sin explicar su procedencia. ¿Qué criterio permite valorar su confiabilidad?",
     "options": [
       {
@@ -1544,7 +1544,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Un documento sobre una problemática social describe sus manifestaciones, identifica factores que contribuyen a ella y presenta acciones que podrían disminuir sus efectos.",
+    "stimulus": "DOCUMENTO DE ANÁLISIS | Una problemática social\n\nEl documento estudia las dificultades de acceso al transporte en una zona rural. Primero describe las manifestaciones del problema: rutas poco frecuentes, trayectos largos y dificultades para llegar a centros de salud y educación. Después identifica factores que contribuyen a esa situación, como la distancia entre veredas, el estado de algunas vías y la baja coordinación de los horarios.\n\nEn la última parte presenta posibles medidas: revisar los recorridos, coordinar servicios con las instituciones locales y priorizar los sectores con mayores barreras de acceso. El autor también señala que las propuestas requieren recursos y seguimiento para conocer sus resultados.\n\nLa organización del documento conduce desde la descripción de una situación problemática hacia la explicación de factores relacionados y la exposición de alternativas.",
     "question": "Un texto explica una problemática social, identifica factores que la producen y plantea medidas. ¿Qué organización presenta?",
     "options": [
       {
@@ -1579,7 +1579,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "Una investigación sobre hábitos digitales aplica un cuestionario solo a personas que tienen conexión a internet. El equipo reconoce que no incluyó a quienes carecen de ese servicio.",
+    "stimulus": "ESTUDIO SOBRE HÁBITOS DIGITALES | Alcance de la encuesta\n\nUn grupo de investigadores diseñó un cuestionario para conocer cómo utilizan internet los habitantes de una región. El formulario se distribuyó en línea y solo pudieron responder quienes tenían conexión y un dispositivo disponible. En el informe, el equipo reconoce que no logró consultar a personas que viven en zonas sin cobertura o que no cuentan con equipos propios.\n\nLa exclusión es importante porque el estudio pretende describir los hábitos digitales de toda la población. Las personas que no tienen acceso pueden experimentar barreras distintas y sus respuestas serían relevantes para comprender el fenómeno.\n\nLos resultados pueden describir a quienes participaron, pero no necesariamente representan a todos los habitantes. La muestra debe analizarse teniendo en cuenta a los grupos que quedaron por fuera.",
     "question": "Una investigación sobre hábitos digitales excluye a las personas sin acceso a internet. ¿Qué dificultad metodológica aparece?",
     "options": [
       {
@@ -1614,7 +1614,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "En un texto sobre participación ciudadana, el autor describe una decisión tomada por el concejo municipal. En el párrafo siguiente utiliza la expresión «tal decisión» para retomarla.",
+    "stimulus": "CRÓNICA CIUDADANA | Una decisión del concejo\n\nEl concejo municipal aprobó una medida para reorganizar el uso de una plaza central. La decisión establece horarios para actividades comerciales y culturales, además de reglas para el cuidado de las zonas verdes. En el párrafo siguiente, la crónica utiliza la expresión «tal decisión» para volver a mencionar la medida sin copiar su descripción completa.\n\nLa expresión recupera un referente que ya apareció en el texto. Gracias a esa relación, el lector puede seguir el tema y comprender que la crónica continúa hablando de la decisión del concejo, no de una medida nueva.\n\nLa referencia a información previa evita repeticiones innecesarias y contribuye a conectar las oraciones y los párrafos.",
     "question": "La frase «tal decisión» remite a una medida presentada en el párrafo anterior. ¿Qué mecanismo textual se observa?",
     "options": [
       {
@@ -1649,7 +1649,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Durante una discusión sobre una obra pública, una persona afirma que el proyecto es inconveniente porque considera que alterará la vida del barrio. No aporta mediciones ni documentos que permitan comprobar esa valoración.",
+    "stimulus": "FRAGMENTO DE DISCUSIÓN | Una obra pública en el barrio\n\nDurante una reunión comunitaria, una persona afirma que la construcción de una nueva vía será inconveniente porque, según su percepción, alterará la tranquilidad del barrio. Otra participante pregunta qué datos respaldan esa afirmación y si existen estudios sobre ruido, tránsito o cambios en los recorridos peatonales.\n\nLa primera intervención expresa una valoración: comunica una preocupación legítima, pero no presenta mediciones ni documentos que permitan comprobar sus efectos. Para convertir la discusión en un análisis más completo, sería necesario consultar estudios, registros y observaciones que puedan contrastarse.\n\nUna opinión puede orientar preguntas importantes, pero se diferencia de un dato verificable porque este último debe poder examinarse mediante fuentes y procedimientos de comprobación.",
     "question": "En una discusión, ¿qué característica diferencia un dato comprobable de una valoración personal?",
     "options": [
       {
@@ -1684,7 +1684,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Dos documentos relatan un mismo acontecimiento: uno fue escrito por una autoridad y otro por una organización comunitaria. Sus propósitos y perspectivas son diferentes.",
+    "stimulus": "DOS DOCUMENTOS | La transformación de un espacio público\n\nUna autoridad municipal publica un informe sobre la remodelación de una plaza. Explica los objetivos del proyecto, los recursos asignados y las decisiones administrativas. Una organización comunitaria elabora otro documento sobre el mismo acontecimiento; recoge opiniones de residentes, describe cambios en las actividades cotidianas y plantea preocupaciones sobre el acceso al lugar.\n\nLos documentos no tienen el mismo propósito ni parten de la misma posición. El primero presenta la actuación institucional; el segundo destaca la experiencia de los habitantes. Sus diferencias no bastan para declarar que uno es verdadero y el otro falso.\n\nEl lector puede contrastar la autoría, el contexto de producción, los intereses, las afirmaciones y las evidencias de cada texto. Así identifica coincidencias, tensiones y aspectos que requieren comprobación adicional.",
     "question": "Dos documentos narran un mismo acontecimiento desde posiciones diferentes. ¿Cómo debe proceder el lector crítico?",
     "options": [
       {
@@ -1719,7 +1719,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Un artículo sostiene que los huertos escolares fortalecen el aprendizaje ambiental. A continuación, describe experiencias concretas en las que los estudiantes observaron el crecimiento de las plantas y registraron cambios.",
+    "stimulus": "ARTÍCULO ESCOLAR | Aprender ciencias en el huerto\n\nLos huertos escolares pueden fortalecer el aprendizaje ambiental porque permiten observar procesos naturales y relacionarlos con contenidos trabajados en clase. El artículo explica que cultivar no consiste únicamente en sembrar: también implica formular preguntas, registrar cambios, comparar condiciones y discutir por qué unas plantas crecen de manera diferente a otras.\n\nPara desarrollar la afirmación, el autor describe experiencias concretas. En un curso, los estudiantes registraron semanalmente la altura de las plantas; en otro, compararon el crecimiento en zonas con distinta exposición a la luz. Esos casos muestran cómo una actividad práctica puede convertirse en una oportunidad para observar, recoger datos y elaborar explicaciones.\n\nLos ejemplos ilustran y precisan la idea general del artículo: hacen visible cómo se puede desarrollar el aprendizaje ambiental en situaciones escolares.",
     "question": "¿Para qué puede utilizar un autor ejemplos concretos después de formular una afirmación amplia?",
     "options": [
       {
