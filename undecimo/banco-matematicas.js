@@ -529,33 +529,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "DISEÑO DE UNA ZONA CIRCULAR | Jardín escolar\n\nEn el patio de una institución se proyecta construir un jardín circular. El plano indica que el radio de la zona será de 3 centímetros en el dibujo, equivalente a 3 unidades de longitud en el modelo de cálculo. Para estimar la superficie que ocupará el jardín, se debe utilizar la relación matemática entre el radio y el área del círculo.",
-    "question": "El área de un círculo de radio 3 cm es:",
+    "stimulus": "DISEÑO DE UN JARDÍN | Perímetro de una región\n\nUna institución delimita un jardín rectangular de 12 metros de largo y 7 metros de ancho. Para instalar una cerca alrededor de todo el espacio, el equipo debe calcular la longitud total del contorno. El plano también muestra una diagonal, pero esta no forma parte del borde que se desea cercar.",
+    "question": "¿Cuántos metros de cerca se necesitan para rodear el jardín?",
     "options": [
       {
         "letter": "A",
-        "text": "3π cm²"
+        "text": "19 m"
       },
       {
         "letter": "B",
-        "text": "6π cm²"
+        "text": "38 m"
       },
       {
         "letter": "C",
-        "text": "9π cm²"
+        "text": "84 m"
       },
       {
         "letter": "D",
-        "text": "12π cm²"
+        "text": "24 m"
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: A=πr²=π×9=9π cm².",
+    "correct": "B",
+    "explanation": "El perímetro de un rectángulo es 2(largo+ancho)=2(12+7)=38 metros.",
     "optionFeedback": [
-      "Usa el radio, no su cuadrado.",
-      "Corresponde a otra operación.",
-      "Correcta: A=πr²=π×9=9π cm².",
-      "No corresponde a la fórmula del área."
+      "19 m es la suma de largo y ancho, pero falta duplicarla para incluir los cuatro lados.",
+      "Correcta: suma dos lados distintos y multiplica por dos para contar el contorno completo.",
+      "84 m corresponde al área en metros cuadrados, no al perímetro.",
+      "24 m cuenta dos veces el largo y omite los dos lados de 7 m."
     ],
     "competency": "Interpretación y representación"
   },
@@ -599,33 +599,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "EVALUACIÓN DE UNA FUNCIÓN | Sustitución de valores\n\nUn modelo sencillo representa la relación entre una cantidad de elementos producidos y un puntaje asignado. La regla es f(x)=2x+3. Para registrar el resultado de una situación particular, se necesita reemplazar la variable x por el valor 4 y efectuar las operaciones respetando el orden correspondiente.",
-    "question": "Si f(x) = 2x + 3, ¿cuál es el valor de f(4)?",
+    "stimulus": "TARIFA POR TRAMOS | Función definida por partes\n\nUna empresa de mensajería cobra $8.000 por un envío de hasta 2 kg. Si el peso supera 2 kg y no excede 5 kg, cobra $8.000 más $2.000 por cada kilogramo que exceda los 2 kg. Para un paquete de 4 kg, el área de facturación debe seleccionar el tramo correspondiente y aplicar la regla sin cobrar dos veces el valor base.",
+    "question": "¿Cuál es el costo de enviar un paquete de 4 kg?",
     "options": [
       {
         "letter": "A",
-        "text": "11"
+        "text": "$8.000"
       },
       {
         "letter": "B",
-        "text": "13"
+        "text": "$10.000"
       },
       {
         "letter": "C",
-        "text": "5"
+        "text": "$12.000"
       },
       {
         "letter": "D",
-        "text": "9"
+        "text": "$16.000"
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: Se sustituye x por 4: 2 × 4 + 3 = 11.",
+    "correct": "C",
+    "explanation": "El paquete supera 2 kg en 2 kg. Se cobra 8.000+2×2.000=$12.000.",
     "optionFeedback": [
-      "Correcta: Se sustituye x por 4: 2 × 4 + 3 = 11.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "No incorpora el cobro por los 2 kg que exceden el límite inicial.",
+      "Suma solo un kilogramo adicional, aunque el paquete excede en 2 kg.",
+      "Correcta: aplica el tramo de 2 a 5 kg y suma dos cargos adicionales de $2.000.",
+      "Multiplica los 4 kg por $4.000, tarifa que no establece el enunciado."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -669,33 +669,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "CRECIMIENTO DE UNA POBLACIÓN | Duplicación por periodo\n\nEn un modelo simplificado, una población de organismos inicia con 100 individuos. Las condiciones del experimento hacen que la cantidad se duplique al finalizar cada hora. Se desea proyectar el tamaño de la población después de dos horas, suponiendo que el patrón de crecimiento se mantiene constante durante ese intervalo.",
-    "question": "Una población inicia con 100 individuos y se duplica cada hora. ¿Cuántos habrá después de 2 horas?",
+    "stimulus": "DEPRECIACIÓN DE UN EQUIPO | Modelo exponencial\n\nUna institución compra un equipo cuyo valor inicial es de $2.000.000. Para un ejercicio contable se utiliza un modelo simplificado según el cual el valor del equipo conserva el 80 % de su valor al final de cada año. Se supone que el mismo factor se aplica sucesivamente y se desea estimar el valor al terminar dos años.",
+    "question": "Según el modelo, ¿cuál será el valor del equipo después de dos años?",
     "options": [
       {
         "letter": "A",
-        "text": "400"
+        "text": "$1.280.000"
       },
       {
         "letter": "B",
-        "text": "200"
+        "text": "$1.600.000"
       },
       {
         "letter": "C",
-        "text": "300"
+        "text": "$800.000"
       },
       {
         "letter": "D",
-        "text": "500"
+        "text": "$1.200.000"
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Se aplica crecimiento exponencial: 100 × 2^2 = 400.",
+    "explanation": "Después de dos años: 2.000.000×0,8²=2.000.000×0,64=$1.280.000.",
     "optionFeedback": [
-      "Correcta: Se aplica crecimiento exponencial: 100 × 2^2 = 400.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Correcta: aplica dos veces el factor de conservación del 80 %.",
+      "Este es el valor después de un año, no de dos.",
+      "Supone una reducción acumulada del 60 %, no dos aplicaciones del factor 0,8.",
+      "Resta una cantidad fija que no corresponde al modelo porcentual."
     ],
     "competency": "Interpretación y representación"
   },
@@ -739,33 +739,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "SELECCIÓN AL AZAR | Fichas en una bolsa\n\nPara una actividad de probabilidad se colocan cinco fichas en una bolsa: dos rojas y tres azules. Las fichas tienen la misma forma y no pueden distinguirse al tacto. Una persona extrae una sin mirar y se registra el evento de obtener una ficha roja.",
-    "question": "En una caja hay 2 fichas rojas y 3 azules. ¿Cuál es la probabilidad de extraer una roja?",
+    "stimulus": "LECTURA DE UNA TABLA | Distribución de datos\n\nEn una encuesta sobre horas diarias de lectura se registraron estos resultados: 1 hora, 8 estudiantes; 2 horas, 12 estudiantes; 3 horas, 6 estudiantes; y 4 horas, 4 estudiantes. La coordinación desea comunicar qué porcentaje de los participantes declaró leer al menos 2 horas al día. Se considera que cada estudiante respondió una sola vez.",
+    "question": "¿Qué porcentaje de los estudiantes encuestados lee al menos 2 horas al día?",
     "options": [
       {
         "letter": "A",
-        "text": "2/5"
+        "text": "40 %"
       },
       {
         "letter": "B",
-        "text": "3/5"
+        "text": "60 %"
       },
       {
         "letter": "C",
-        "text": "1/5"
+        "text": "73,3 %"
       },
       {
         "letter": "D",
-        "text": "2/3"
+        "text": "80 %"
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: La probabilidad corresponde a casos favorables sobre el total: 2 de 5.",
+    "correct": "C",
+    "explanation": "El total es 8+12+6+4=30. Al menos 2 horas: 12+6+4=22. Porcentaje: 22/30×100≈73,3 %.",
     "optionFeedback": [
-      "Correcta: La probabilidad corresponde a casos favorables sobre el total: 2 de 5.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "40 % corresponde a 12 de 30, es decir, solo quienes reportaron exactamente 2 horas.",
+      "60 % no se obtiene al sumar las frecuencias de 2, 3 y 4 horas.",
+      "Correcta: 22 de 30 estudiantes cumplen la condición; 22/30×100≈73,3 %.",
+      "80 % no corresponde a la razón 22/30."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -809,33 +809,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "SECUENCIA DE PRODUCCIÓN | Aumento regular\n\nUn taller organiza la cantidad de piezas que fabrica en una secuencia. El primer registro es de 4 piezas y en cada nuevo periodo se producen 3 piezas más que en el anterior. Para planificar el sexto periodo, se necesita identificar el término que corresponde a esa posición.",
-    "question": "Una sucesión aritmética inicia en 4 y aumenta 3 en cada término. ¿Cuál es el término 6?",
+    "stimulus": "TRIÁNGULO EN EL PLANO | Distancia entre dos puntos\n\nEn un mapa cartesiano, dos estaciones de monitoreo se ubican en los puntos A(1,2) y B(7,10). Para instalar un cable recto entre ellas, se necesita calcular la distancia euclidiana. La diferencia horizontal y la diferencia vertical forman los catetos de un triángulo rectángulo, por lo que puede utilizarse el teorema de Pitágoras.",
+    "question": "¿Cuál es la distancia entre las dos estaciones?",
     "options": [
       {
         "letter": "A",
-        "text": "19"
+        "text": "8 unidades"
       },
       {
         "letter": "B",
-        "text": "22"
+        "text": "10 unidades"
       },
       {
         "letter": "C",
-        "text": "16"
+        "text": "12 unidades"
       },
       {
         "letter": "D",
-        "text": "25"
+        "text": "14 unidades"
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
+    "correct": "B",
+    "explanation": "Las diferencias son 6 y 8. La distancia es √(6²+8²)=√100=10 unidades.",
     "optionFeedback": [
-      "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "8 es solo la diferencia vertical entre las coordenadas.",
+      "Correcta: aplica Pitágoras a los catetos 6 y 8 y obtiene 10.",
+      "12 resulta de sumar las diferencias horizontal y vertical, no de calcular la distancia recta.",
+      "14 no corresponde a la raíz de 6²+8²."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -857,11 +857,11 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "C",
-        "text": "6.28 cm²"
+        "text": "6,28 cm²"
       },
       {
         "letter": "D",
-        "text": "25.12 cm²"
+        "text": "25,12 cm²"
       }
     ],
     "correct": "A",
@@ -1019,33 +1019,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "RESOLUCIÓN DE UNA ECUACIÓN | Diseño de un rectángulo\n\nAl plantear un modelo para las dimensiones de una figura, se obtiene la ecuación x²−9x+18=0. Para encontrar los valores posibles de x, se busca factorizar el trinomio y comprobar cuáles números suman 9 y cuyo producto es 18.",
-    "question": "La ecuación x² − 9x + 18 = 0 tiene como raíces:",
+    "stimulus": "MODELO CUADRÁTICO | Altura de un objeto\n\nLa altura de un objeto lanzado verticalmente se aproxima, en metros, mediante h(t)=−5t²+20t+1, donde t es el tiempo en segundos desde el lanzamiento. El equipo quiere identificar el instante en que el objeto alcanza su altura máxima. Como la gráfica es una parábola que abre hacia abajo, el máximo se encuentra en la coordenada temporal del vértice.",
+    "question": "¿En qué instante alcanza el objeto su altura máxima?",
     "options": [
       {
         "letter": "A",
-        "text": "3 y 7"
+        "text": "1 segundo"
       },
       {
         "letter": "B",
-        "text": "3 y 6"
+        "text": "2 segundos"
       },
       {
         "letter": "C",
-        "text": "4 y 6"
+        "text": "4 segundos"
       },
       {
         "letter": "D",
-        "text": "2 y 5"
+        "text": "5 segundos"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La suma de las raíces es 9 y su producto es 18.",
+    "explanation": "Para h(t)=at²+bt+c, la coordenada del vértice es t=−b/(2a)=−20/(2×−5)=2 segundos.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La suma de las raíces es 9 y su producto es 18.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "No corresponde al instante del vértice.",
+      "Correcta: calcula t=−b/(2a) y obtiene 2 segundos.",
+      "4 segundos es el instante en que el modelo vuelve a la altura inicial aproximada, no el máximo.",
+      "5 segundos no se obtiene de la coordenada temporal del vértice."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1089,33 +1089,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "COMPRA DE EQUIPOS | Descuento porcentual\n\nUna institución adquiere un equipo cuyo precio de lista es de $150.000. El proveedor aplica una rebaja del 15 % por compra institucional. Para registrar el gasto, la persona encargada debe calcular el valor del descuento y restarlo del precio original.",
-    "question": "Un producto de $150.000 tiene un descuento del 15 %. ¿Cuál es el precio final?",
+    "stimulus": "INTERÉS COMPUESTO | Ahorro programado\n\nUna persona deposita $1.000.000 en una cuenta que reconoce una tasa del 10 % anual, capitalizable una vez al año. Para este ejercicio no realiza retiros ni depósitos adicionales. El interés de cada año se calcula sobre el saldo acumulado al comienzo de ese año, por lo que el crecimiento se modela mediante una potencia.",
+    "question": "¿Cuál será el saldo al finalizar dos años?",
     "options": [
       {
         "letter": "A",
-        "text": "$149.985"
+        "text": "$1.100.000"
       },
       {
         "letter": "B",
-        "text": "$127.500"
+        "text": "$1.200.000"
       },
       {
         "letter": "C",
-        "text": "$172.500"
+        "text": "$1.210.000"
       },
       {
         "letter": "D",
-        "text": "$22.500"
+        "text": "$1.300.000"
       }
     ],
-    "correct": "B",
-    "explanation": "Correcta: Se calcula el descuento y se resta al precio inicial.",
+    "correct": "C",
+    "explanation": "El saldo es 1.000.000×(1+0,10)²=1.000.000×1,21=$1.210.000.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Se calcula el descuento y se resta al precio inicial.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
+      "Es el saldo al finalizar el primer año.",
+      "Suma intereses simples de $100.000 por año e ignora que el segundo interés se calcula sobre el saldo acumulado.",
+      "Correcta: aplica la tasa sobre el capital inicial y luego sobre el saldo del primer año.",
+      "Suma $300.000 al capital inicial, pero el interés compuesto de dos años genera un saldo de $1.210.000."
     ],
     "competency": "Formulación y ejecución"
   },
