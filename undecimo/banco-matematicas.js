@@ -4,7 +4,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "SITUACIÓN FINANCIERA | Ajuste de una tarifa\n\nUna empresa de transporte actualizó el valor de un servicio. En el registro administrativo aparece que la tarifa anterior era de $80.000 y que, después del ajuste, el usuario debe pagar $92.000. La oficina de atención quiere expresar el cambio como porcentaje respecto del valor inicial para informar a sus clientes.",
     "question": "Una tarifa pasó de $80.000 a $92.000. ¿Cuál fue el aumento porcentual?",
     "options": [
       {
@@ -31,14 +31,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: 12.000 ÷ 80.000 × 100 = 15 %.",
       "18 % supera el aumento real.",
       "20 % no corresponde a la razón calculada."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-02",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "REPRESENTACIÓN ALGEBRAICA | Costo de un servicio\n\nUna compañía cobra un valor variable según la cantidad de unidades utilizadas. El modelo que relaciona el costo adicional con el número de unidades es f(x)=3x−4. En una reunión, el equipo analiza el significado de cada coeficiente para explicar cómo cambia el resultado cuando la variable independiente aumenta una unidad.",
     "question": "Si f(x)=3x−4, ¿qué representa el coeficiente 3?",
     "options": [
       {
@@ -65,14 +66,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "f(0) es −4.",
       "Correcta: 3 es la pendiente o tasa de cambio.",
       "La función no establece un máximo de x."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-03",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "ENCUESTA ESCOLAR | Preferencias de transporte\n\nEn una consulta realizada a 60 estudiantes sobre su medio de transporte preferido, 18 señalaron que utilizan bicicleta. El equipo organizador necesita expresar esa cantidad como una fracción del total y simplificarla para comparar los resultados con los de otros cursos.",
     "question": "En una encuesta, 18 de 60 estudiantes prefieren bicicleta. ¿Qué fracción simplificada representa esa proporción?",
     "options": [
       {
@@ -99,14 +101,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "2/5 equivale a 24/60.",
       "3/5 equivale a 36/60.",
       "1/5 equivale a 12/60."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-04",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "TARIFAS DE TRANSPORTE | Cobro por distancia\n\nUna empresa de transporte local establece un cobro fijo de $12.000 por cada servicio y añade $3.500 por cada kilómetro recorrido. El área de facturación necesita representar el costo total para cualquier distancia, usando x para indicar el número de kilómetros del recorrido.",
     "question": "Una empresa cobra $12.000 fijos más $3.500 por kilómetro. ¿Qué expresión representa el costo de x kilómetros?",
     "options": [
       {
@@ -133,14 +136,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: se suma la tarifa fija al costo por kilómetro.",
       "Suma valores como si ambos dependieran de x.",
       "No incluye el costo por distancia."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-05",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "EXPERIMENTO ALEATORIO | Fichas de colores\n\nEn una actividad de aula se introducen en una bolsa 12 fichas indistinguibles al tacto: 4 rojas, 3 azules y 5 verdes. Un participante extrae una ficha sin mirar y debe calcular la posibilidad de obtener un color que no sea verde, considerando que todas las fichas tienen la misma probabilidad de salir.",
     "question": "Hay 4 fichas rojas, 3 azules y 5 verdes. ¿Probabilidad de extraer una que no sea verde?",
     "options": [
       {
@@ -167,14 +171,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: 7 fichas no verdes de 12 en total.",
       "Solo cuenta las azules.",
       "No representa casos favorables sobre el total."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-06",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "MOVIMIENTO A RAPIDEZ CONSTANTE | Recorrido de prueba\n\nDurante una práctica de ciencias, un objeto se desplaza en línea recta y mantiene una rapidez constante. El registro indica que recorrió 120 metros en 20 segundos. Se desea estimar qué distancia habrá recorrido después de 35 segundos si las condiciones del movimiento no cambian.",
     "question": "Un objeto recorre 120 m en 20 s a rapidez constante. ¿Qué distancia recorre en 35 s?",
     "options": [
       {
@@ -201,14 +206,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "200 m no conserva la razón.",
       "Correcta: rapidez 6 m/s; en 35 s recorre 210 m.",
       "240 m correspondería a 40 s."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-07",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "COMPRA CON DESCUENTO | Precio de un artículo\n\nUna tienda anuncia una promoción para un artículo cuyo precio antes de la oferta es de $150.000. La publicidad informa que el descuento será del 20 % sobre ese precio. El comprador quiere conocer cuánto dinero pagará finalmente y no confundir el valor descontado con el precio que debe cancelar.",
     "question": "Una tienda descuenta 20 % a un artículo de $150.000. ¿Cuál es el precio final?",
     "options": [
       {
@@ -235,14 +241,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Representa un descuento menor.",
       "Equivale a un descuento de 13,3 %.",
       "Equivale a un descuento de 10 %."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-08",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "FUNCIÓN LINEAL | Variación entre dos puntos\n\nUn modelo lineal relaciona el tiempo de operación de una máquina con una variable de producción. En el plano cartesiano se identifican dos puntos de la recta: (2, 7) y (5, 16). Para interpretar el modelo, se necesita determinar cuánto cambia la variable dependiente por cada unidad que aumenta la independiente.",
     "question": "Una función lineal pasa por los puntos (2, 7) y (5, 16). ¿Cuál es su pendiente?",
     "options": [
       {
@@ -269,14 +276,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: (16−7)/(5−2)=9/3=3.",
       "El cociente calculado no es 4.",
       "El cociente calculado no es 5."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-09",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "CONTROL DE CALIDAD | Bombillos de una caja\n\nUn almacén recibe una caja con 6 bombillos. Durante una revisión se determina que 2 no funcionan y que los otros sí encienden. Si se selecciona un bombillo al azar para una prueba, se desea expresar la probabilidad de que el elegido esté en condiciones de funcionar.",
     "question": "En una caja hay 6 bombillos, de los cuales 2 están defectuosos. Si se elige uno al azar, ¿cuál es la probabilidad de que funcione?",
     "options": [
       {
@@ -303,14 +311,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "1/2 no corresponde a cuatro favorables de seis.",
       "Correcta: 4 de 6 funcionan; 4/6=2/3.",
       "5/6 supone cinco bombillos funcionales."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-10",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "PATRÓN NUMÉRICO | Secuencia de ahorro\n\nUna estudiante registra el ahorro semanal en una tabla de valores que comienza con 5, 9, 13 y 17 unidades. Observa que la cantidad aumenta siempre en la misma diferencia. Para proyectar el patrón, necesita escribir una expresión que permita calcular el valor correspondiente a cualquier posición n de la secuencia.",
     "question": "Una sucesión inicia 5, 9, 13, 17… ¿Cuál es el término que ocupa la posición n?",
     "options": [
       {
@@ -337,14 +346,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Para n=1 da 4.",
       "Para n=1 da 3.",
       "Para n=1 da 9."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-11",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "VARIACIÓN DE UN DEPÓSITO | Pérdida constante de agua\n\nUn tanque contiene inicialmente 240 litros de agua. Debido a una fuga controlada para una práctica, el volumen disminuye a razón constante de 8 litros por minuto. Se requiere representar el volumen que queda después de t minutos, mientras el depósito no se haya vaciado.",
     "question": "Un depósito contiene 240 litros y pierde 8 litros por minuto. ¿Qué expresión representa el volumen después de t minutos, mientras haya agua?",
     "options": [
       {
@@ -371,14 +381,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: se parte de 240 y se restan 8 litros por minuto.",
       "La expresión no representa el valor inicial ni la tasa.",
       "Multiplica el volumen inicial por el tiempo."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-12",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "RESUMEN ESTADÍSTICO | Resultados de una evaluación\n\nUn conjunto de calificaciones fue resumido mediante dos medidas estadísticas: la media aritmética es 12 y la mediana es 10. El docente desea interpretar qué información expresa cada medida y evitar conclusiones que no se desprenden necesariamente de esos dos valores.",
     "question": "Un conjunto de datos tiene media 12 y mediana 10. ¿Qué puede afirmarse con certeza?",
     "options": [
       {
@@ -405,14 +416,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "La mediana no significa que la mitad valga exactamente 10.",
       "Correcta: esa es la definición de media aritmética.",
       "La media no determina el valor máximo."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-13",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "PLANO A ESCALA | Diseño de una pared\n\nEn el plano de una vivienda, una pared aparece dibujada con una longitud de 6 centímetros. La escala indicada en el documento es 1:50, lo que significa que cada unidad medida en el plano representa cincuenta unidades de la misma medida en la construcción real. El maestro necesita convertir la longitud representada a metros.",
     "question": "Un plano usa escala 1:50. Una pared mide 6 cm en el plano. ¿Cuál es su longitud real?",
     "options": [
       {
@@ -439,14 +451,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "La conversión no da 1,5 m.",
       "Correcta: 6×50=300 cm=3 m.",
       "30 m sería diez veces mayor."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-14",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "PRONÓSTICO DEL TIEMPO | Evento complementario\n\nUn modelo meteorológico asigna una probabilidad de 0,3 a que llueva durante una jornada. Para comunicar el pronóstico de manera completa, el equipo también desea conocer la probabilidad del evento contrario: que no se presente lluvia, suponiendo que las dos posibilidades consideradas son complementarias.",
     "question": "La probabilidad de lluvia es 0,3. ¿Cuál es la probabilidad de que no llueva, según el modelo?",
     "options": [
       {
@@ -473,14 +486,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "No es el complemento.",
       "Correcta: 1−0,3=0,7.",
       "Una probabilidad no puede ser 1,3."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-15",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "PRODUCCIÓN DIARIA | Incremento porcentual\n\nUna pequeña fábrica elabora 80 unidades de un producto por día. Después de reorganizar un turno de trabajo, estima que podrá aumentar su producción diaria en un 15 % respecto de la cantidad inicial. La administración necesita calcular el nuevo número de unidades que se producirán cada día.",
     "question": "Una empresa produce 80 unidades por día y aumenta la producción 15 %. ¿Cuántas unidades produce ahora por día?",
     "options": [
       {
@@ -507,14 +521,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "90 representa un aumento de 12,5 %.",
       "Correcta: 80×1,15=92.",
       "95 representa un aumento mayor."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-16",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "DISEÑO DE UNA ZONA CIRCULAR | Jardín escolar\n\nEn el patio de una institución se proyecta construir un jardín circular. El plano indica que el radio de la zona será de 3 centímetros en el dibujo, equivalente a 3 unidades de longitud en el modelo de cálculo. Para estimar la superficie que ocupará el jardín, se debe utilizar la relación matemática entre el radio y el área del círculo.",
     "question": "El área de un círculo de radio 3 cm es:",
     "options": [
       {
@@ -541,14 +556,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Corresponde a otra operación.",
       "Correcta: A=πr²=π×9=9π cm².",
       "No corresponde a la fórmula del área."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-17",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "RESULTADOS ACADÉMICOS | Porcentaje de aprobación\n\nEn un grupo de 40 estudiantes, 24 aprobaron una prueba de cierre. El equipo académico quiere presentar el resultado en porcentaje para compararlo con los datos de otros grupos, manteniendo como referencia el total de estudiantes que presentaron la evaluación.",
     "question": "En un grupo de 40 estudiantes, 24 aprobaron una prueba. ¿Qué porcentaje aprobó?",
     "options": [
       {
@@ -575,14 +591,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "20 de 40 sería 50 %.",
       "Correcta: 24/40×100=60 %.",
       "30 de 40 sería 75 %."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-18",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "EVALUACIÓN DE UNA FUNCIÓN | Sustitución de valores\n\nUn modelo sencillo representa la relación entre una cantidad de elementos producidos y un puntaje asignado. La regla es f(x)=2x+3. Para registrar el resultado de una situación particular, se necesita reemplazar la variable x por el valor 4 y efectuar las operaciones respetando el orden correspondiente.",
     "question": "Si f(x) = 2x + 3, ¿cuál es el valor de f(4)?",
     "options": [
       {
@@ -609,14 +626,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-19",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "MODELACIÓN ALGEBRAICA | Dos condiciones de una cantidad\n\nEn un problema de optimización, una variable debe cumplir una ecuación cuadrática. El modelo obtenido es x²−7x+10=0. Para interpretar las soluciones, se buscan dos valores que, al multiplicarse, produzcan 10 y, al sumarse, produzcan 7, de acuerdo con la factorización del trinomio.",
     "question": "La ecuación x² − 7x + 10 = 0 tiene como raíces:",
     "options": [
       {
@@ -643,14 +661,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-20",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "CRECIMIENTO DE UNA POBLACIÓN | Duplicación por periodo\n\nEn un modelo simplificado, una población de organismos inicia con 100 individuos. Las condiciones del experimento hacen que la cantidad se duplique al finalizar cada hora. Se desea proyectar el tamaño de la población después de dos horas, suponiendo que el patrón de crecimiento se mantiene constante durante ese intervalo.",
     "question": "Una población inicia con 100 individuos y se duplica cada hora. ¿Cuántos habrá después de 2 horas?",
     "options": [
       {
@@ -677,14 +696,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-21",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "PROMOCIÓN COMERCIAL | Rebaja de temporada\n\nUn almacén ofrece un descuento del 10 % sobre un producto cuyo precio marcado es de $100.000. La etiqueta de la promoción muestra el porcentaje, pero el cliente necesita distinguir entre el valor que se resta y el precio final que debe pagar después de aplicar la rebaja.",
     "question": "Un producto de $100.000 tiene un descuento del 10 %. ¿Cuál es el precio final?",
     "options": [
       {
@@ -711,14 +731,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-22",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "SELECCIÓN AL AZAR | Fichas en una bolsa\n\nPara una actividad de probabilidad se colocan cinco fichas en una bolsa: dos rojas y tres azules. Las fichas tienen la misma forma y no pueden distinguirse al tacto. Una persona extrae una sin mirar y se registra el evento de obtener una ficha roja.",
     "question": "En una caja hay 2 fichas rojas y 3 azules. ¿Cuál es la probabilidad de extraer una roja?",
     "options": [
       {
@@ -745,14 +766,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-23",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "PROMEDIO DE CALIFICACIONES | Seguimiento de actividades\n\nUna estudiante obtuvo las siguientes calificaciones en cinco actividades: 3, 4, 5, 4 y 4. El docente quiere calcular una medida que represente el resultado promedio del conjunto, sumando los cinco valores y dividiendo el total entre la cantidad de actividades realizadas.",
     "question": "Las calificaciones de cinco actividades son 3, 4, 5, 4, 4. ¿Cuál es el promedio?",
     "options": [
       {
@@ -779,14 +801,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-24",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "SECUENCIA DE PRODUCCIÓN | Aumento regular\n\nUn taller organiza la cantidad de piezas que fabrica en una secuencia. El primer registro es de 4 piezas y en cada nuevo periodo se producen 3 piezas más que en el anterior. Para planificar el sexto periodo, se necesita identificar el término que corresponde a esa posición.",
     "question": "Una sucesión aritmética inicia en 4 y aumenta 3 en cada término. ¿Cuál es el término 6?",
     "options": [
       {
@@ -813,14 +836,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-25",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "CÁLCULO DE SUPERFICIE | Mesa circular\n\nUna mesa de diseño circular tiene un radio de 2 centímetros en el esquema de cálculo. Para estimar su superficie, se utiliza la constante π aproximada a 3,14. El procedimiento requiere elevar el radio al cuadrado y multiplicar el resultado por π, expresando el área en unidades cuadradas.",
     "question": "Un círculo tiene radio 2 cm. Usando π = 3,14, ¿cuál es su área aproximada?",
     "options": [
       {
@@ -847,14 +871,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-26",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "SISTEMA DE ECUACIONES | Dos cantidades relacionadas\n\nEn una actividad de razonamiento, dos cantidades desconocidas se representan con x e y. La información disponible establece que su suma es 12 y que la diferencia entre ellas es 4. Ambas condiciones deben cumplirse al mismo tiempo, por lo que se representan mediante un sistema de dos ecuaciones lineales.",
     "question": "En un sistema se cumple x + y = 12 y x − y = 4. ¿Cuál es el valor de x?",
     "options": [
       {
@@ -881,14 +906,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-27",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "PRUEBA DE RECORRIDO | Rapidez media\n\nUn vehículo de servicio recorre 120 kilómetros durante un trayecto de 2 horas. Para comparar su desempeño con el de otros recorridos, el equipo necesita calcular la rapidez media, entendida como la distancia total recorrida dividida entre el tiempo empleado.",
     "question": "Un vehículo recorre 120 km en 2 horas a rapidez constante. ¿Cuál es su rapidez media?",
     "options": [
       {
@@ -915,14 +941,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-28",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "ANÁLISIS DE UNA FUNCIÓN | Cambio instantáneo\n\nLa altura de una planta se modela mediante la función g(x)=x²+2x, donde x representa el tiempo en una escala determinada. El equipo desea conocer la tasa de cambio instantánea cuando x=3. Para ello, utiliza la derivada de la función y evalúa el resultado en ese punto.",
     "question": "La función g(x) = x² + 2x. ¿Cuál es su tasa de cambio instantánea en x = 3?",
     "options": [
       {
@@ -949,14 +976,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-29",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "MODELO DE COSTO | Evaluación para cinco unidades\n\nUn servicio utiliza la función f(x)=3x+4 para representar un costo en unidades monetarias, donde x corresponde al número de elementos solicitados. El usuario necesita conocer el valor del modelo cuando se requieren cinco unidades, sustituyendo x por 5 y realizando las operaciones indicadas.",
     "question": "Si f(x) = 3x + 4, ¿cuál es el valor de f(5)?",
     "options": [
       {
@@ -983,14 +1011,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: Se sustituye x por 5: 3 × 5 + 4 = 19.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-30",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "RESOLUCIÓN DE UNA ECUACIÓN | Diseño de un rectángulo\n\nAl plantear un modelo para las dimensiones de una figura, se obtiene la ecuación x²−9x+18=0. Para encontrar los valores posibles de x, se busca factorizar el trinomio y comprobar cuáles números suman 9 y cuyo producto es 18.",
     "question": "La ecuación x² − 9x + 18 = 0 tiene como raíces:",
     "options": [
       {
@@ -1017,14 +1046,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: La suma de las raíces es 9 y su producto es 18.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-31",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "MODELO DE CRECIMIENTO | Reproducción de organismos\n\nEn un cultivo experimental se inicia el seguimiento con 200 individuos. Bajo las condiciones controladas, la población se duplica al terminar cada hora. El equipo necesita proyectar cuántos individuos habrá después de tres horas, aplicando el mismo factor de crecimiento en cada periodo.",
     "question": "Una población inicia con 200 individuos y se duplica cada hora. ¿Cuántos habrá después de 3 horas?",
     "options": [
       {
@@ -1051,14 +1081,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: Se aplica crecimiento exponencial: 200 × 2^3 = 1600.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-32",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "COMPRA DE EQUIPOS | Descuento porcentual\n\nUna institución adquiere un equipo cuyo precio de lista es de $150.000. El proveedor aplica una rebaja del 15 % por compra institucional. Para registrar el gasto, la persona encargada debe calcular el valor del descuento y restarlo del precio original.",
     "question": "Un producto de $150.000 tiene un descuento del 15 %. ¿Cuál es el precio final?",
     "options": [
       {
@@ -1085,14 +1116,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: Se calcula el descuento y se resta al precio inicial.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-33",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "JUEGO DE PROBABILIDAD | Extracción de una ficha\n\nEn una bolsa se guardan siete fichas del mismo tamaño: tres rojas y cuatro azules. Se mezclan y se extrae una ficha al azar, sin reemplazarla porque solo se realizará una extracción. La actividad busca calcular la probabilidad de que la ficha seleccionada sea roja.",
     "question": "En una caja hay 3 fichas rojas y 4 azules. ¿Cuál es la probabilidad de extraer una roja?",
     "options": [
       {
@@ -1119,14 +1151,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: La probabilidad corresponde a casos favorables sobre el total: 3 de 7.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-34",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "PROMEDIO DE RESULTADOS | Registro de cinco tareas\n\nUn estudiante obtuvo las calificaciones 4, 5, 6, 5 y 5 en cinco tareas. Para elaborar el informe del periodo, se necesita calcular la media aritmética de esos resultados, considerando que cada actividad tiene el mismo peso en la valoración.",
     "question": "Las calificaciones de cinco actividades son 4, 5, 6, 5, 5. ¿Cuál es el promedio?",
     "options": [
       {
@@ -1153,14 +1186,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: Se suman las cinco calificaciones (25) y se divide entre 5.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-35",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "PROGRESIÓN ARITMÉTICA | Ahorro semanal\n\nUna persona comienza un plan de ahorro con 5 unidades monetarias durante la primera semana y aumenta el aporte en 4 unidades cada semana. El patrón se mantiene sin cambios. Para organizar su presupuesto, necesita conocer cuánto aportará en la séptima semana.",
     "question": "Una sucesión aritmética inicia en 5 y aumenta 4 en cada término. ¿Cuál es el término 7?",
     "options": [
       {
@@ -1187,14 +1221,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-36",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "GEOMETRÍA EN EL PATIO | Zona circular\n\nUn espacio del patio se delimita con una circunferencia de radio 3 metros. Antes de instalar el material de cobertura, se debe estimar el área interior. Para el cálculo se utiliza π aproximado a 3,14 y la fórmula del área de un círculo.",
     "question": "Un círculo tiene radio 3 cm. Usando π = 3,14, ¿cuál es su área aproximada?",
     "options": [
       {
@@ -1221,14 +1256,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: El área es πr² = 3,14 × 3² = 28.26 cm².",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Interpretación y representación"
   },
   {
     "id": "D11-MA-37",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "SISTEMA DE DOS ECUACIONES | Distribución de cantidades\n\nEn un inventario se registran dos tipos de paquetes, representados por x e y. El total de paquetes es 14 y la diferencia entre los dos tipos es 4. Para conocer cuántos paquetes corresponden a x, se deben resolver simultáneamente las dos condiciones.",
     "question": "En un sistema se cumple x + y = 14 y x − y = 4. ¿Cuál es el valor de x?",
     "options": [
       {
@@ -1255,14 +1291,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: Al sumar las ecuaciones se obtiene 2x = 18, por lo que x = 9.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-38",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "TRANSPORTE INTERMUNICIPAL | Cálculo de rapidez\n\nUn vehículo recorre 150 kilómetros entre dos poblaciones en un tiempo de 3 horas, manteniendo una rapidez constante durante el trayecto. El conductor registra la información para calcular la rapidez media y compararla con el límite operativo establecido para la ruta.",
     "question": "Un vehículo recorre 150 km en 3 horas a rapidez constante. ¿Cuál es su rapidez media?",
     "options": [
       {
@@ -1289,14 +1326,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: La rapidez media es distancia dividida entre tiempo: 150 ÷ 3 = 50 km/h.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-39",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "MODELO DE CRECIMIENTO | Tasa instantánea\n\nLa cantidad de una sustancia en un proceso experimental se representa mediante la función g(x)=x²+3x. El equipo de análisis necesita determinar la tasa de cambio instantánea en x=4, utilizando la derivada como herramienta para estudiar cómo varía el modelo en ese punto.",
     "question": "La función g(x) = x² + 3x. ¿Cuál es su tasa de cambio instantánea en x = 4?",
     "options": [
       {
@@ -1323,14 +1361,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Correcta: La derivada es g'(x)=2x+3; al evaluar en 4 se obtiene 11.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-40",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "FUNCIÓN DE INGRESOS | Sustitución en un modelo\n\nUn pequeño emprendimiento estima sus ingresos mediante la expresión f(x)=4x+5, donde x representa la cantidad de artículos vendidos y f(x) el ingreso en unidades simplificadas. Para completar el registro de una jornada, se requiere evaluar el modelo cuando se venden seis artículos.",
     "question": "Si f(x) = 4x + 5, ¿cuál es el valor de f(6)?",
     "options": [
       {
@@ -1357,14 +1396,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Se sustituye x por 6: 4 × 6 + 5 = 29.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-41",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "ECUACIÓN CUADRÁTICA | Dimensiones de un terreno\n\nUn modelo geométrico conduce a la ecuación x²−11x+28=0 para determinar una dimensión desconocida. Las soluciones deben cumplir que su suma sea 11 y su producto 28. El equipo compara las parejas propuestas para identificar cuáles satisfacen simultáneamente ambas condiciones.",
     "question": "La ecuación x² − 11x + 28 = 0 tiene como raíces:",
     "options": [
       {
@@ -1391,14 +1431,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La suma de las raíces es 11 y su producto es 28.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-42",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "CRECIMIENTO EXPONENCIAL | Registro de una colonia\n\nUna colonia inicia con 300 individuos y, según el modelo del experimento, duplica su tamaño al finalizar cada hora. Para planificar el espacio requerido, el equipo necesita estimar la población después de cuatro horas, suponiendo que no hay pérdidas ni cambios en las condiciones.",
     "question": "Una población inicia con 300 individuos y se duplica cada hora. ¿Cuántos habrá después de 4 horas?",
     "options": [
       {
@@ -1425,14 +1466,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Se aplica crecimiento exponencial: 300 × 2^4 = 4800.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Formulación y ejecución"
   },
   {
     "id": "D11-MA-43",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "PRESUPUESTO DE COMPRA | Descuento del veinte por ciento\n\nUna institución compra materiales cuyo valor total antes de la promoción es de $200.000. El proveedor ofrece un descuento del 20 % sobre el precio inicial. La persona responsable debe establecer cuánto se ahorra y cuál será el valor final que debe registrar en el presupuesto.",
     "question": "Un producto de $200.000 tiene un descuento del 20 %. ¿Cuál es el precio final?",
     "options": [
       {
@@ -1459,14 +1501,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Se calcula el descuento y se resta al precio inicial.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-44",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "EXPERIMENTO CON FICHAS | Probabilidad de un color\n\nEn una bolsa hay nueve fichas de igual tamaño: cuatro rojas y cinco azules. Una persona extrae una ficha al azar. Como cada ficha tiene la misma posibilidad de ser seleccionada, la probabilidad del evento se calcula comparando el número de casos favorables con el total de fichas.",
     "question": "En una caja hay 4 fichas rojas y 5 azules. ¿Cuál es la probabilidad de extraer una roja?",
     "options": [
       {
@@ -1493,14 +1536,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La probabilidad corresponde a casos favorables sobre el total: 4 de 9.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-45",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "PROMEDIO DE CALIFICACIONES | Registro de actividades\n\nEn cinco actividades de una asignatura, un estudiante obtuvo 5, 6, 7, 6 y 6. El informe académico requiere calcular la media aritmética, suponiendo que las cinco actividades tienen la misma ponderación y que cada calificación se suma antes de dividir por el número de registros.",
     "question": "Las calificaciones de cinco actividades son 5, 6, 7, 6, 6. ¿Cuál es el promedio?",
     "options": [
       {
@@ -1527,14 +1571,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Se suman las cinco calificaciones (30) y se divide entre 5.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-46",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "",
+    "stimulus": "SECUENCIA DE PRODUCCIÓN | Incremento constante\n\nUna máquina produce 6 piezas durante el primer ciclo. En cada ciclo siguiente, la producción aumenta en 5 piezas respecto del ciclo anterior. Si la regularidad se mantiene, el equipo de planeación necesita conocer la cantidad correspondiente al octavo ciclo.",
     "question": "Una sucesión aritmética inicia en 6 y aumenta 5 en cada término. ¿Cuál es el término 8?",
     "options": [
       {
@@ -1561,14 +1606,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-47",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "",
+    "stimulus": "GEOMETRÍA Y MEDICIÓN | Superficie de una fuente\n\nUna fuente del parque tiene forma circular y un radio de 4 metros. Para estimar la cantidad de material necesario para cubrir su superficie, se utiliza π aproximado a 3,14 y la fórmula que relaciona el área con el cuadrado del radio.",
     "question": "Un círculo tiene radio 4 cm. Usando π = 3,14, ¿cuál es su área aproximada?",
     "options": [
       {
@@ -1595,14 +1641,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: El área es πr² = 3,14 × 4² = 50.24 cm².",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-48",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Argumentación",
-    "stimulus": "",
+    "stimulus": "SISTEMA DE ECUACIONES | Dos valores desconocidos\n\nEn una situación de inventario, dos cantidades x e y cumplen dos condiciones: al sumarlas se obtiene 16 y al restar la segunda de la primera se obtiene 4. Para determinar el valor de x, se deben combinar las dos ecuaciones y verificar que la solución satisfaga ambas relaciones.",
     "question": "En un sistema se cumple x + y = 16 y x − y = 4. ¿Cuál es el valor de x?",
     "options": [
       {
@@ -1629,14 +1676,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Al sumar las ecuaciones se obtiene 2x = 20, por lo que x = 10.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-49",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Álgebra y funciones",
-    "stimulus": "",
+    "stimulus": "RECORRIDO POR CARRETERA | Rapidez media\n\nUn vehículo de carga recorre 180 kilómetros en un trayecto de 4 horas. Se supone que la rapidez se mantiene constante para este ejercicio. El equipo de logística necesita calcular la rapidez media, expresada en kilómetros por hora, a partir de la relación entre distancia y tiempo.",
     "question": "Un vehículo recorre 180 km en 4 horas a rapidez constante. ¿Cuál es su rapidez media?",
     "options": [
       {
@@ -1663,14 +1711,15 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La rapidez media es distancia dividida entre tiempo: 180 ÷ 4 = 45 km/h.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   },
   {
     "id": "D11-MA-50",
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Estadística y probabilidad",
-    "stimulus": "",
+    "stimulus": "ANÁLISIS DE UNA FUNCIÓN | Tasa de cambio instantánea\n\nEn un modelo de crecimiento, una variable se representa mediante la función g(x)=x²+4x. Para estudiar cómo cambia el valor del modelo alrededor de x=5, se solicita calcular la tasa de cambio instantánea mediante la derivada y evaluar esa expresión en el punto indicado.",
     "question": "La función g(x) = x² + 4x. ¿Cuál es su tasa de cambio instantánea en x = 5?",
     "options": [
       {
@@ -1697,6 +1746,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La derivada es g'(x)=2x+4; al evaluar en 5 se obtiene 14.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Argumentación"
   }
 ];
