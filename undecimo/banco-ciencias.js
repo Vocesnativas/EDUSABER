@@ -991,7 +991,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ciencia, tecnología y sociedad",
     "stimulus": "",
-    "question": "An increase in atmospheric methane can contribute to global warming mainly because it:",
+    "question": "A circuit has a voltage of 8 V and a resistance of 3 Ω. What current flows through it?",
     "options": [
       {
         "letter": "A",
@@ -999,7 +999,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "Increases the atmosphere's retention of infrared energy."
+        "text": "2.6666666666666665 A"
       },
       {
         "letter": "C",
@@ -1011,10 +1011,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La corriente se calcula con I = V/R: 8 ÷ 3 = 2.6666666666666665 A.",
+    "explanation": "Current is I = V/R: 8 ÷ 3 = 2.67 A.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La corriente se calcula con I = V/R: 8 ÷ 3 = 2.6666666666666665 A.",
+      "Correcta: Current is I = V/R: 8 ÷ 3 = 2.67 A.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1025,30 +1025,30 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
     "stimulus": "",
-    "question": "In a town, 45 of 300 people surveyed reported a particular condition. What percentage does this represent?",
+    "question": "A solution has a pH of 4. How is it classified?",
     "options": [
       {
         "letter": "A",
-        "text": "5 %"
+        "text": "Neutra"
       },
       {
         "letter": "B",
-        "text": "15 %"
+        "text": "Ácida"
       },
       {
         "letter": "C",
-        "text": "10 %"
+        "text": "Básica"
       },
       {
         "letter": "D",
-        "text": "25 %"
+        "text": "Metálica"
       }
     ],
     "correct": "B",
-    "explanation": "45 ÷ 300 × 100 = 15 %.",
+    "explanation": "A pH below 7 indicates an acidic solution.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
+      "Correcta: A pH below 7 indicates an acidic solution.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1059,7 +1059,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
     "stimulus": "",
-    "question": "In an aquatic ecosystem, a large decline in phytoplankton would most directly affect the food web by:",
+    "question": "An object with a mass of 3 kg moves at 4 m/s. What is its kinetic energy?",
     "options": [
       {
         "letter": "A",
@@ -1067,7 +1067,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "Reducing the energy available to organisms at higher trophic levels."
+        "text": "48 J"
       },
       {
         "letter": "C",
@@ -1079,10 +1079,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La energía cinética es Ec = ½mv² = ½ × 3 × 4² = 24 J.",
+    "explanation": "Kinetic energy is ½mv² = ½ × 3 × 4² = 24 J.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La energía cinética es Ec = ½mv² = ½ × 3 × 4² = 24 J.",
+      "Correcta: Kinetic energy is ½mv² = ½ × 3 × 4² = 24 J.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1365,7 +1365,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
     "stimulus": "",
-    "question": "Higher concentrations of carbon dioxide affect Earth's energy balance because this gas:",
+    "question": "A circuit has a voltage of 10 V and a resistance of 4 Ω. What current flows through it?",
     "options": [
       {
         "letter": "A",
@@ -1377,7 +1377,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "Absorbs and re-emits part of the outgoing infrared radiation."
+        "text": "2.5 A"
       },
       {
         "letter": "D",
@@ -1385,11 +1385,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: La corriente se calcula con I = V/R: 10 ÷ 4 = 2.5 A.",
+    "explanation": "Current is I = V/R: 10 ÷ 4 = 2.5 A.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La corriente se calcula con I = V/R: 10 ÷ 4 = 2.5 A.",
+      "Correcta: Current is I = V/R: 10 ÷ 4 = 2.5 A.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1399,31 +1399,31 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
     "stimulus": "",
-    "question": "In a sample of 400 people, 80 reported a particular condition. What proportion of the sample is affected?",
+    "question": "A solution has a pH of 5. How is it classified?",
     "options": [
       {
         "letter": "A",
-        "text": "10 %"
+        "text": "Neutra"
       },
       {
         "letter": "B",
-        "text": "15 %"
+        "text": "Básica"
       },
       {
         "letter": "C",
-        "text": "20 %"
+        "text": "Ácida"
       },
       {
         "letter": "D",
-        "text": "25 %"
+        "text": "Metálica"
       }
     ],
     "correct": "C",
-    "explanation": "80 ÷ 400 × 100 = 20 %.",
+    "explanation": "A pH below 7 indicates an acidic solution.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Un pH menor que 7 es ácido, 7 es neutro y mayor que 7 es básico.",
+      "Correcta: A pH below 7 indicates an acidic solution.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1433,7 +1433,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Indagación",
     "stimulus": "",
-    "question": "If grasses and other producers decline sharply in a grassland, what is a likely consequence?",
+    "question": "An object with a mass of 4 kg moves at 5 m/s. What is its kinetic energy?",
     "options": [
       {
         "letter": "A",
@@ -1445,7 +1445,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "Less energy becomes available to herbivores and higher trophic levels."
+        "text": "55 J"
       },
       {
         "letter": "D",
@@ -1453,11 +1453,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: La energía cinética es Ec = ½mv² = ½ × 4 × 5² = 50 J.",
+    "explanation": "Kinetic energy is ½mv² = ½ × 4 × 5² = 50 J.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La energía cinética es Ec = ½mv² = ½ × 4 × 5² = 50 J.",
+      "Correcta: Kinetic energy is ½mv² = ½ × 4 × 5² = 50 J.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
