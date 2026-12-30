@@ -4,7 +4,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading",
-    "stimulus": "",
+    "stimulus": "SCHOOL NOTICE | The science laboratory\n\nThe school posts a notice on its website: “The science lab will be closed on Friday because new equipment is being installed.” Students are advised to use the regular classrooms for their science activities that day.",
     "question": "Read: “The science lab will be closed on Friday because new equipment is being installed.” Why will it be closed?",
     "options": [
       {
@@ -31,14 +31,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: the notice gives this reason directly.",
       "No holiday is mentioned.",
       "The notice does not say the lab moved."
-    ]
+    ],
+    "competency": "Reading"
   },
   {
     "id": "D11-IN-02",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
+    "stimulus": "SCHOOL CLUBS | A student's plans\n\nA student is interested in joining the debate club but has a busy schedule. She explains that having more free time would allow her to participate in the weekly meetings.",
     "question": "Choose the correct option: “If I ___ more time, I would join the debate club.”",
     "options": [
       {
@@ -65,14 +66,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "“Will have” is not used in this if-clause.",
       "Correct: “had” forms the second conditional.",
       "“Having” is not the required finite verb."
-    ]
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-03",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
+    "stimulus": "SPORTS REPORT | A rainy afternoon\n\nAlthough it was raining, the football match continued. The players wore suitable clothing and the referee decided that the field was safe.",
     "question": "What does “although” express in this sentence: “Although it was raining, the match continued.”?",
     "options": [
       {
@@ -99,14 +101,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "It does not introduce the cause.",
       "It does not introduce instructions.",
       "It signals contrast, not a result."
-    ]
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-04",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "",
+    "stimulus": "EVERYDAY REQUESTS | At home\n\nA person is working near an open window. Another person politely asks: “Would you mind opening the window?” The first person agrees to help.",
     "question": "Choose the best response: “Would you mind opening the window?”",
     "options": [
       {
@@ -133,14 +136,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "The tense is incorrect.",
       "The expression is not grammatical.",
       "The verb form is incorrect."
-    ]
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-05",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
+    "stimulus": "PUBLIC SIGNS | School garden\n\nA sign at the entrance to the school garden says: “Keep off the grass.” Visitors must follow the instruction while walking through the area.",
     "question": "A sign says: “Keep off the grass.” What does it mean?",
     "options": [
       {
@@ -167,14 +171,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "It gives no watering instructions.",
       "It does not request mowing.",
       "It does not invite people to play."
-    ]
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-06",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading",
-    "stimulus": "",
+    "stimulus": "PERSONAL INFORMATION | Living in a town\n\nShe moved to the town in 2019 and still lives there. She is talking about the starting point of an activity that continues in the present.",
     "question": "Complete: “She has lived in this town ___ 2019.”",
     "options": [
       {
@@ -201,14 +206,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "“During” does not fit this structure.",
       "Correct: “since” introduces the starting point.",
       "“From” requires a different construction here."
-    ]
+    ],
+    "competency": "Reading"
   },
   {
     "id": "D11-IN-07",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
+    "stimulus": "A SHORT JOURNEY | Marta's afternoon\n\nMarta missed the bus, so she walked to the library. Fortunately, it was only ten minutes away. She arrived before the library closed.",
     "question": "Read: “Marta missed the bus, so she walked to the library. Fortunately, it was only ten minutes away.” Why did she walk?",
     "options": [
       {
@@ -235,14 +241,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "The library was not said to be closed.",
       "Correct: missing the bus led her to walk, and the short distance made it possible.",
       "Forgotten books are not mentioned."
-    ]
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-08",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
+    "stimulus": "AN INTERRUPTION | Dinner time\n\nThey were having dinner when the lights went out. They stopped eating for a moment and waited for the electricity to return.",
     "question": "Choose the correct option: “They ___ dinner when the lights went out.”",
     "options": [
       {
@@ -269,14 +276,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: past continuous describes the ongoing action.",
       "Present continuous does not fit the past time reference.",
       "The subject and tense do not match."
-    ]
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-09",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "",
+    "stimulus": "LIBRARY RULES | Borrowed books\n\nA notice says: “Please return borrowed books within two weeks. Late returns may result in a fine.” The rule applies to every library user.",
     "question": "Read: “Please return borrowed books within two weeks. Late returns may result in a fine.” What is the notice mainly about?",
     "options": [
       {
@@ -303,14 +311,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "No competition is mentioned.",
       "Opening hours are not given.",
       "No authors are listed."
-    ]
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-10",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
+    "stimulus": "CLASSROOM DATA | Comparing numbers\n\nA teacher compares the number of students in the classroom today with the number recorded yesterday. The sentence describes a smaller number of countable people.",
     "question": "Complete: “There are ___ students in the classroom today than yesterday.”",
     "options": [
       {
@@ -337,14 +346,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "“Few” does not complete the comparative structure.",
       "Correct: “fewer” compares a smaller number of countable students.",
       "“Little” is used with uncountable nouns."
-    ]
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-11",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading",
-    "stimulus": "",
+    "stimulus": "ACADEMIC WRITING | Choosing a source\n\nA student is preparing a report and needs a source that provides accurate information and can be trusted. The teacher recommends checking the author's expertise and the evidence presented.",
     "question": "What is the closest meaning of “reliable” in this sentence: “We need a reliable source for the report.”?",
     "options": [
       {
@@ -371,14 +381,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Price is not the meaning.",
       "Difficulty is unrelated.",
       "A source may be recent but not reliable."
-    ]
+    ],
+    "competency": "Reading"
   },
   {
     "id": "D11-IN-12",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
+    "stimulus": "TRAVEL EXPERIENCES | Cartagena\n\nA student is interviewing classmates about places they have visited at any time in their lives. The question asks whether a person has visited Cartagena.",
     "question": "Choose the correct question: “___ you ever visited Cartagena?”",
     "options": [
       {
@@ -405,14 +416,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: present perfect uses “Have you ever visited…?”",
       "“Are” does not form this question.",
       "“Do” requires the base form and a different structure."
-    ]
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-13",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
+    "stimulus": "TRAIN INFORMATION | A delay\n\nAlthough the train was delayed, passengers remained calm because staff provided regular updates. The announcements explained the situation and the estimated waiting time.",
     "question": "Read: “Although the train was delayed, passengers remained calm because staff provided regular updates.” Why did passengers remain calm?",
     "options": [
       {
@@ -439,14 +451,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "The train was delayed.",
       "No instruction to leave is mentioned.",
       "The text explicitly says it was delayed."
-    ]
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-14",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "",
+    "stimulus": "WATER CONSERVATION | A community response\n\nThe town has limited water resources. As a result, residents have started collecting rainwater and using it to water their gardens.",
     "question": "Choose the best connector: “The town has limited water resources. ___, residents have started collecting rainwater.”",
     "options": [
       {
@@ -473,14 +486,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: “As a result” introduces a consequence or response.",
       "“In contrast” signals opposition.",
       "“Meanwhile” indicates simultaneous events, not the logical relation."
-    ]
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-15",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
+    "stimulus": "WEATHER PLANS | An outdoor event\n\nThe organizers are planning an outdoor event for tomorrow. They will hold it if the weather improves.",
     "question": "Complete: “If the weather improves tomorrow, we ___ the outdoor event.”",
     "options": [
       {
@@ -507,14 +521,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "“Would held” is grammatically incorrect.",
       "Correct: “will hold” expresses the likely future result.",
       "A gerund cannot complete this clause."
-    ]
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-16",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading",
-    "stimulus": "",
+    "stimulus": "EXPRESSING INTEREST | A student's sentence\n\nA student writes about a school subject she enjoys: “I am interested on environmental science.” The teacher asks her to correct the preposition.",
     "question": "A student writes: “I am interested on environmental science.” Which correction is appropriate?",
     "options": [
       {
@@ -541,14 +556,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: the adjective “interested” takes “in”.",
       "“Interesting” describes something that causes interest.",
       "The sentence needs “am” and the preposition “in”."
-    ]
+    ],
+    "competency": "Reading"
   },
   {
     "id": "D11-IN-17",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
+    "stimulus": "COMMUNITY PROJECTS | A shared garden\n\nThe community garden was created to provide fresh vegetables and a place where neighbors could work together. Families share the tasks and harvest the vegetables.",
     "question": "Read: “The community garden was created to provide fresh vegetables and a place where neighbors could work together.” What are the two purposes?",
     "options": [
       {
@@ -575,14 +591,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Correct: the text states food production and shared community activity.",
       "Housing and traffic are not mentioned.",
       "Music and painting are not mentioned."
-    ]
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-18",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
+    "stimulus": "SCHOOL MEETING | Arriving late\n\nThe principal arrived at the school meeting after the scheduled starting time. The meeting had already begun before the principal entered the room.",
     "question": "By the time the principal arrived, the meeting ____.",
     "options": [
       {
@@ -609,14 +626,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-19",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "",
+    "stimulus": "RESEARCH METHODS | A small sample\n\nThe sample was too small to support a strong conclusion. Therefore, the research team collected more data before writing its final report.",
     "question": "The sample was too small; ____, the research team collected more data.",
     "options": [
       {
@@ -643,14 +661,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-20",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
+    "stimulus": "COMMUNITY WORK | Repairing a bridge\n\nThe volunteers repaired the bridge after a storm damaged it. The local community thanked them for restoring the crossing.",
     "question": "Change to passive voice: “The volunteers repaired the bridge.”",
     "options": [
       {
@@ -677,14 +696,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-21",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading",
-    "stimulus": "",
+    "stimulus": "URBAN TRANSPORT | A possible change\n\nIf cities built more bike lanes, traffic pollution would improve because more people might choose bicycles for short journeys.",
     "question": "Complete the conditional: “If cities built more bike lanes, traffic pollution ____.”",
     "options": [
       {
@@ -711,14 +731,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reading"
   },
   {
     "id": "D11-IN-22",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
+    "stimulus": "WITNESS STATEMENTS | Evaluating information\n\nThe witness gave a reliable account of the event. The report includes details that can be checked against other evidence.",
     "question": "What does “reliable” mean in the sentence “The witness gave a reliable account of the event”?",
     "options": [
       {
@@ -745,14 +766,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-23",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
+    "stimulus": "ROAD SAFETY | A legal requirement\n\nDrivers must obey speed limits. It is required by law and helps reduce the risk of road accidents.",
     "question": "Choose the correct modal: “Drivers ____ obey speed limits; it is required by law.”",
     "options": [
       {
@@ -779,14 +801,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-24",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Communicative functions",
-    "stimulus": "",
+    "stimulus": "CLEAN WATER PROJECT | Community support\n\nThe project cost more than expected, but residents supported it because it brought clean water to remote homes.",
     "question": "Read: “The project cost more than expected, but residents supported it because it brought clean water to remote homes.” Why did residents support it?",
     "options": [
       {
@@ -813,14 +836,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-25",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
+    "stimulus": "REPORTED SPEECH | A student's statement\n\nA student says: “I am preparing the report.” Later, another student tells the teacher what the first student said.",
     "question": "Choose the correct reported speech: He said, “I am preparing the report.”",
     "options": [
       {
@@ -847,14 +871,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-26",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading",
-    "stimulus": "",
+    "stimulus": "A CONCERT IN THE RAIN | Unexpected conditions\n\nDespite the heavy rain, the outdoor concert continued. The organizers had prepared a safe covered area for the musicians.",
     "question": "Which sentence expresses contrast? “____ the heavy rain, the outdoor concert continued.”",
     "options": [
       {
@@ -881,14 +906,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reading"
   },
   {
     "id": "D11-IN-27",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
+    "stimulus": "PEOPLE AND THEIR WORK | The bridge engineer\n\nThe engineer designed the bridge and received an award for the project. The relative clause identifies the person who performed the action.",
     "question": "Choose the correct relative pronoun: “The engineer ____ designed the bridge received an award.”",
     "options": [
       {
@@ -915,14 +941,15 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-28",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
+    "stimulus": "LECTURE ETIQUETTE | A public notice\n\nA notice asks visitors to silence their phones during the lecture so that everyone can listen without interruptions.",
     "question": "Read the sign: “Please silence your phones during the lecture.” What is its purpose?",
     "options": [
       {
@@ -949,49 +976,51 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-29",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Communicative functions",
-    "stimulus": "",
-    "question": "By the time the bus reached the station, the passengers ____.",
+    "component": "Grammar",
+    "stimulus": "SCHOOL ASSIGNMENTS | Completed work\n\nThe students finished their essays earlier today. The teacher is checking the work now and wants to tell the class that the essays are already complete.",
+    "question": "Choose the correct sentence: “The students ___ their essays already.”",
     "options": [
       {
         "letter": "A",
-        "text": "has start"
+        "text": "has submitted"
       },
       {
         "letter": "B",
-        "text": "had started"
+        "text": "have submitted"
       },
       {
         "letter": "C",
-        "text": "was start"
+        "text": "are submit"
       },
       {
         "letter": "D",
-        "text": "will started"
+        "text": "was submitting"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: The past perfect describes an action completed before another past action.",
+    "explanation": "The present perfect uses have/has + past participle. With the plural subject “students”, the correct form is “have submitted”.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The past perfect describes an action completed before another past action.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The present perfect uses have/has + past participle. With the plural subject “students”, the correct form is “have submitted”.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-30",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading comprehension",
-    "stimulus": "",
-    "question": "The results were inconclusive; ____, the scientists repeated the experiment.",
+    "component": "Communicative functions",
+    "stimulus": "A SCIENCE PROJECT | Explaining a consequence\n\nThe results were inconclusive. The scientists decided to repeat the experiment because the first set of observations did not provide enough evidence.",
+    "question": "Choose the connector that best completes the sentence: “The results were inconclusive; ___, the scientists repeated the experiment.”",
     "options": [
       {
         "letter": "A",
@@ -1011,123 +1040,127 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "“Therefore” introduces the logical result of the previous statement.",
+    "explanation": "“Therefore” introduces a consequence: the inconclusive results led the scientists to repeat the experiment.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: “Therefore” introduces the logical result of the previous statement.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Therefore” introduces a consequence: the inconclusive results led the scientists to repeat the experiment.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-31",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
-    "stimulus": "",
-    "question": "Change to passive voice: “The committee approved the proposal.”",
+    "component": "Reading comprehension",
+    "stimulus": "A COMMUNITY LIBRARY | Reading for specific information\n\nThe town library has extended its opening hours during the examination period. From Monday to Friday, students can study until 8 p.m. The library will remain closed on Sundays, but its online catalogue is available every day.",
+    "question": "When can students study at the library until 8 p.m.?",
     "options": [
       {
         "letter": "A",
-        "text": "The project completed the students."
+        "text": "Every Sunday."
       },
       {
         "letter": "B",
-        "text": "The proposal was approved by the committee."
+        "text": "From Monday to Friday."
       },
       {
         "letter": "C",
-        "text": "The students were completed by the project."
+        "text": "Only on Saturdays."
       },
       {
         "letter": "D",
-        "text": "The project is completing the students."
+        "text": "Every day of the year."
       }
     ],
     "correct": "B",
-    "explanation": "The object becomes the subject; use was/were + past participle.",
+    "explanation": "The notice states that the extended hours apply from Monday to Friday.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The object becomes the subject; use was/were + past participle.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The notice states that the extended hours apply from Monday to Friday.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-32",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
-    "question": "Complete the sentence: “If schools offered more reading clubs, students ____ more often.”",
+    "stimulus": "ENVIRONMENTAL CAMPAIGN | Word formation\n\nA school campaign encourages students to reduce waste and reuse materials. The organizers want a sentence that describes the campaign as an action that protects the environment.",
+    "question": "Choose the correct word: “The campaign promotes environmental ___.”",
     "options": [
       {
         "letter": "A",
-        "text": "will improving"
+        "text": "responsible"
       },
       {
         "letter": "B",
-        "text": "would read"
+        "text": "responsibility"
       },
       {
         "letter": "C",
-        "text": "improves yesterday"
+        "text": "responsibly"
       },
       {
         "letter": "D",
-        "text": "would improved"
+        "text": "respond"
       }
     ],
     "correct": "B",
-    "explanation": "The second conditional uses if + past simple and would + base verb.",
+    "explanation": "“Responsibility” is the noun required after the adjective “environmental”.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The second conditional uses if + past simple and would + base verb.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Responsibility” is the noun required after the adjective “environmental”.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-33",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Vocabulary",
-    "stimulus": "",
-    "question": "Choose the closest meaning of “reliable” in: “The data came from a reliable source.”",
+    "component": "Communicative functions",
+    "stimulus": "AT THE BUS STATION | Asking for permission\n\nA passenger wants to sit in an empty seat next to another traveler. The passenger asks politely before taking the seat.",
+    "question": "Choose the most polite question.",
     "options": [
       {
         "letter": "A",
-        "text": "Expensive"
+        "text": "May I sit here?"
       },
       {
         "letter": "B",
-        "text": "Trustworthy"
+        "text": "I sit here yesterday."
       },
       {
         "letter": "C",
-        "text": "Difficult to read"
+        "text": "You must sit here?"
       },
       {
         "letter": "D",
-        "text": "Unrelated"
+        "text": "I am sit here."
       }
     ],
-    "correct": "B",
-    "explanation": "Correcta: “Reliable” means dependable or trustworthy.",
+    "correct": "A",
+    "explanation": "“May I…?” is a polite way to ask for permission.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Reliable” means dependable or trustworthy.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correct: “May I…?” is a polite way to ask for permission.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-34",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Communicative functions",
-    "stimulus": "",
-    "question": "Choose the correct modal: “Passengers ____ show their tickets before boarding; it is compulsory.”",
+    "component": "Grammar",
+    "stimulus": "CLASSROOM RULES | Obligation and advice\n\nA teacher explains that students are required to bring their identification cards to the examination. The rule is compulsory, not simply a suggestion or possibility.",
+    "question": "Choose the correct modal: “Students ___ bring their identification cards to the examination.”",
     "options": [
       {
         "letter": "A",
@@ -1147,21 +1180,22 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: “Must” expresses a strong obligation or requirement.",
+    "explanation": "“Must” expresses a strong obligation or requirement.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Must” expresses a strong obligation or requirement.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Must” expresses a strong obligation or requirement.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-35",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
-    "question": "Read: “The bridge was expensive to build, but villagers supported the project because it connected them to the hospital.” Why did villagers support it?",
+    "stimulus": "A RURAL BRIDGE | Main idea\n\nFor many years, villagers crossed a river using a narrow path. A new bridge was expensive to build, but it made the journey to the hospital safer and faster. Residents supported the project because it improved access to an essential service.",
+    "question": "Why did villagers support the bridge project?",
     "options": [
       {
         "letter": "A",
@@ -1181,89 +1215,232 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "The passage directly states that the bridge improved access to the hospital.",
+    "explanation": "The passage directly explains that the bridge improved access to the hospital.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The passage directly states that the bridge improved access to the hospital.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The passage directly explains that the bridge improved access to the hospital.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-36",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
-    "stimulus": "",
-    "question": "Choose the correct reported speech: Maria said, “I am working on the project.”",
+    "component": "Grammar",
+    "stimulus": "TWO STUDY METHODS | Comparing actions\n\nTwo students prepare for an examination. One reads quickly, while the other reads more slowly and takes notes. The sentence compares the way they read.",
+    "question": "Choose the correct comparative form: “Laura reads ___ than Peter because she checks every detail.”",
     "options": [
       {
         "letter": "A",
-        "text": "She said that I am studying for the exam."
+        "text": "more carefully"
       },
       {
         "letter": "B",
-        "text": "Maria said that she was working on the project."
+        "text": "carefuller"
       },
       {
         "letter": "C",
-        "text": "She said that she studying the exam."
+        "text": "most careful"
       },
       {
         "letter": "D",
-        "text": "She says that she were studied."
+        "text": "careful"
       }
     ],
-    "correct": "B",
-    "explanation": "In reported speech, present continuous commonly shifts to past continuous.",
+    "correct": "A",
+    "explanation": "The adverb “carefully” forms its comparative with “more”: more carefully.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: In reported speech, present continuous commonly shifts to past continuous.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correct: The adverb “carefully” forms its comparative with “more”: more carefully.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-37",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Grammar",
-    "stimulus": "",
-    "question": "Choose the connector that shows contrast: “____ the task was difficult, the team completed it.”",
+    "component": "Vocabulary",
+    "stimulus": "A SCHOOL PROJECT | Understanding a phrasal verb\n\nThe students planned a recycling activity, but they had to postpone it because heavy rain flooded the schoolyard. They will organize it again next week.",
+    "question": "What does “put off” mean in the sentence “They had to put off the activity”?",
     "options": [
       {
         "letter": "A",
-        "text": "The event continued because it was sunny."
+        "text": "Cancel forever."
       },
       {
         "letter": "B",
-        "text": "Although"
+        "text": "Postpone."
       },
       {
         "letter": "C",
-        "text": "The event continued, and then it ended."
+        "text": "Explain."
       },
       {
         "letter": "D",
-        "text": "The event continued in order to begin."
+        "text": "Continue immediately."
       }
     ],
     "correct": "B",
-    "explanation": "“Although” introduces a contrast between the difficulty and the team's completion.",
+    "explanation": "“Put off” means to postpone or arrange something for a later time.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: “Although” introduces a contrast between the difficulty and the team's completion.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Put off” means to postpone or arrange something for a later time.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-38",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Vocabulary",
-    "stimulus": "",
-    "question": "Choose the correct relative pronoun: “The doctor ____ treated the patient explained the results.”",
+    "component": "Grammar",
+    "stimulus": "A WEATHER FORECAST | First conditional\n\nThe weather report says that the rain may stop tomorrow. A family is planning a picnic and will go to the park if the weather becomes better.",
+    "question": "Complete the sentence: “If it stops raining, we ___ to the park.”",
+    "options": [
+      {
+        "letter": "A",
+        "text": "went"
+      },
+      {
+        "letter": "B",
+        "text": "will go"
+      },
+      {
+        "letter": "C",
+        "text": "would went"
+      },
+      {
+        "letter": "D",
+        "text": "going"
+      }
+    ],
+    "correct": "B",
+    "explanation": "The first conditional uses if + present simple and will + base verb for a possible future result.",
+    "optionFeedback": [
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The first conditional uses if + present simple and will + base verb for a possible future result.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
+  },
+  {
+    "id": "D11-IN-39",
+    "grade": "Undécimo",
+    "area": "Inglés",
+    "component": "Reading comprehension",
+    "stimulus": "PRESENTATION RULES | A short notice\n\nA notice at the entrance says: “Visitors are asked to turn off their phones during the presentation.” The instruction is intended to help the audience listen without interruptions.",
+    "question": "What does the notice ask visitors to do?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Buy a new phone."
+      },
+      {
+        "letter": "B",
+        "text": "Turn off their phones during the presentation."
+      },
+      {
+        "letter": "C",
+        "text": "Learn how phones are manufactured."
+      },
+      {
+        "letter": "D",
+        "text": "Visit a phone repair service."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The notice directly asks visitors to turn off their phones during the presentation.",
+    "optionFeedback": [
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The notice directly asks visitors to turn off their phones during the presentation.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Reading comprehension"
+  },
+  {
+    "id": "D11-IN-40",
+    "grade": "Undécimo",
+    "area": "Inglés",
+    "component": "Grammar",
+    "stimulus": "A NEW SCHOOL LIBRARY | Present perfect\n\nThe school opened its new library in 2020. It is still open and available to students today. A student describes how long the library has been part of the school.",
+    "question": "Choose the correct sentence: “The library ___ open since 2020.”",
+    "options": [
+      {
+        "letter": "A",
+        "text": "has been"
+      },
+      {
+        "letter": "B",
+        "text": "was being"
+      },
+      {
+        "letter": "C",
+        "text": "is be"
+      },
+      {
+        "letter": "D",
+        "text": "have been"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The present perfect “has been” connects a situation that began in the past and continues in the present.",
+    "optionFeedback": [
+      "Correct: The present perfect “has been” connects a situation that began in the past and continues in the present.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
+  },
+  {
+    "id": "D11-IN-41",
+    "grade": "Undécimo",
+    "area": "Inglés",
+    "component": "Reading comprehension",
+    "stimulus": "A LOCAL FARM | Reading for inference\n\nA local farm changed its irrigation system. It now uses sensors to measure soil moisture and waters crops only when necessary. The farm reports that it has reduced water use while maintaining its usual production.",
+    "question": "What can be inferred about the new irrigation system?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It uses water without measuring soil conditions."
+      },
+      {
+        "letter": "B",
+        "text": "It helps the farm use water more efficiently."
+      },
+      {
+        "letter": "C",
+        "text": "It has stopped all crop production."
+      },
+      {
+        "letter": "D",
+        "text": "It works only when it rains."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The reduced water use and maintained production suggest that the system improves irrigation efficiency.",
+    "optionFeedback": [
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The reduced water use and maintained production suggest that the system improves irrigation efficiency.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Reading comprehension"
+  },
+  {
+    "id": "D11-IN-42",
+    "grade": "Undécimo",
+    "area": "Inglés",
+    "component": "Grammar",
+    "stimulus": "THE SCHOOL SCIENTIST | Relative clauses\n\nA student is writing a report about a scientist. The sentence must identify the person who developed a method for cleaning water.",
+    "question": "Choose the correct relative pronoun: “The scientist ___ developed the method received an award.”",
     "options": [
       {
         "letter": "A",
@@ -1275,7 +1452,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "which place"
+        "text": "when"
       },
       {
         "letter": "D",
@@ -1283,225 +1460,92 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: “Who” refers to a person performing the action.",
+    "explanation": "“Who” is the relative pronoun used to refer to a person performing the action.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Who” refers to a person performing the action.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
-  },
-  {
-    "id": "D11-IN-39",
-    "grade": "Undécimo",
-    "area": "Inglés",
-    "component": "Communicative functions",
-    "stimulus": "",
-    "question": "Read the notice: “Visitors are asked to turn off their phones during the presentation.” What does it ask them to do?",
-    "options": [
-      {
-        "letter": "A",
-        "text": "To invite visitors to buy phones."
-      },
-      {
-        "letter": "B",
-        "text": "who"
-      },
-      {
-        "letter": "C",
-        "text": "To explain how phones are manufactured."
-      },
-      {
-        "letter": "D",
-        "text": "To announce a phone repair service."
-      }
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Who” is the relative pronoun used to refer to a person performing the action.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
     ],
-    "correct": "B",
-    "explanation": "“Who” refers to a person performing the action.",
-    "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: “Who” refers to a person performing the action.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
-  },
-  {
-    "id": "D11-IN-40",
-    "grade": "Undécimo",
-    "area": "Inglés",
-    "component": "Reading comprehension",
-    "stimulus": "",
-    "question": "By the time the teacher entered the classroom, the lesson ____.",
-    "options": [
-      {
-        "letter": "A",
-        "text": "has start"
-      },
-      {
-        "letter": "B",
-        "text": "was start"
-      },
-      {
-        "letter": "C",
-        "text": "had started"
-      },
-      {
-        "letter": "D",
-        "text": "will started"
-      }
-    ],
-    "correct": "C",
-    "explanation": "Correcta: The past perfect describes an action completed before another past action.",
-    "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: The past perfect describes an action completed before another past action.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
-  },
-  {
-    "id": "D11-IN-41",
-    "grade": "Undécimo",
-    "area": "Inglés",
-    "component": "Reading",
-    "stimulus": "",
-    "question": "The instructions were unclear; ____, the students asked for an explanation.",
-    "options": [
-      {
-        "letter": "A",
-        "text": "although"
-      },
-      {
-        "letter": "B",
-        "text": "unless"
-      },
-      {
-        "letter": "C",
-        "text": "therefore"
-      },
-      {
-        "letter": "D",
-        "text": "meanwhile"
-      }
-    ],
-    "correct": "C",
-    "explanation": "“Therefore” introduces a result or consequence.",
-    "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: “Therefore” introduces a result or consequence.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
-  },
-  {
-    "id": "D11-IN-42",
-    "grade": "Undécimo",
-    "area": "Inglés",
-    "component": "Grammar",
-    "stimulus": "",
-    "question": "Change to passive voice: “The company launched the new service.”",
-    "options": [
-      {
-        "letter": "A",
-        "text": "The project completed the students."
-      },
-      {
-        "letter": "B",
-        "text": "The students were completed by the project."
-      },
-      {
-        "letter": "C",
-        "text": "The new service was launched by the company."
-      },
-      {
-        "letter": "D",
-        "text": "The project is completing the students."
-      }
-    ],
-    "correct": "C",
-    "explanation": "The object becomes the subject; use was/were + past participle.",
-    "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The object becomes the subject; use was/were + past participle.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-43",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Vocabulary",
-    "stimulus": "",
-    "question": "Complete the sentence: “If the town improved its buses, fewer people ____ their cars.”",
+    "component": "Grammar",
+    "stimulus": "FUTURE PLANS | Future perfect\n\nA group is preparing a school exhibition. The students expect to finish all the posters before Friday afternoon. They describe the work as completed before a future time.",
+    "question": "Choose the correct form: “By Friday, the students ___ all the posters.”",
     "options": [
       {
         "letter": "A",
-        "text": "will improving"
+        "text": "will have finished"
       },
       {
         "letter": "B",
-        "text": "improves yesterday"
+        "text": "have finish"
       },
       {
         "letter": "C",
-        "text": "would use"
+        "text": "will finishing"
       },
       {
         "letter": "D",
-        "text": "would improved"
+        "text": "had finish"
       }
     ],
-    "correct": "C",
-    "explanation": "The second conditional uses if + past simple and would + base verb.",
+    "correct": "A",
+    "explanation": "The future perfect uses will have + past participle to describe an action completed before a future time.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The second conditional uses if + past simple and would + base verb.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Correct: The future perfect uses will have + past participle to describe an action completed before a future time.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-44",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Communicative functions",
-    "stimulus": "",
-    "question": "In the sentence “The guide provided reliable information”, what does “reliable” mean?",
+    "component": "Vocabulary",
+    "stimulus": "A NEWS REPORT | Meaning from context\n\nThe report describes a “significant improvement” in the quality of the river water after a cleanup project. The results show a clear and important positive change.",
+    "question": "What does “significant” mean in this context?",
     "options": [
       {
         "letter": "A",
-        "text": "Expensive"
+        "text": "Unimportant."
       },
       {
         "letter": "B",
-        "text": "Difficult to read"
+        "text": "Noticeable or important."
       },
       {
         "letter": "C",
-        "text": "Trustworthy"
+        "text": "Impossible."
       },
       {
         "letter": "D",
-        "text": "Unrelated"
+        "text": "Temporary only."
       }
     ],
-    "correct": "C",
-    "explanation": "Correcta: “Reliable” means dependable or trustworthy.",
+    "correct": "B",
+    "explanation": "In this context, “significant” means important or large enough to be noticed.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Reliable” means dependable or trustworthy.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: In this context, “significant” means important or large enough to be noticed.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-45",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading comprehension",
-    "stimulus": "",
-    "question": "Complete: “Visitors ____ keep the emergency exit clear; it is a safety rule.”",
+    "component": "Communicative functions",
+    "stimulus": "LABORATORY SAFETY | A compulsory rule\n\nBefore entering the school laboratory, every student must wear safety glasses. The teacher explains that this is a required safety measure.",
+    "question": "Choose the modal that expresses the rule: “Students ___ wear safety glasses in the laboratory.”",
     "options": [
       {
         "letter": "A",
@@ -1521,21 +1565,22 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: “Must” expresses a strong obligation or requirement.",
+    "explanation": "“Must” expresses a compulsory rule or obligation.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Must” expresses a strong obligation or requirement.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Must” expresses a compulsory rule or obligation.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Communicative functions"
   },
   {
     "id": "D11-IN-46",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Reading",
-    "stimulus": "",
-    "question": "Read: “The program required extra funding, but families supported it because it provided safe drinking water.” What was the main reason for their support?",
+    "component": "Reading comprehension",
+    "stimulus": "SAFE DRINKING WATER | A community program\n\nA local program installed water filters in several rural homes. The project required additional funding, but families supported it because children and older adults could now access safer drinking water.",
+    "question": "What was the main reason families supported the program?",
     "options": [
       {
         "letter": "A",
@@ -1547,97 +1592,100 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "C",
-        "text": "It provided safe drinking water."
+        "text": "It provided safer drinking water."
       },
       {
         "letter": "D",
-        "text": "It was a sports project."
+        "text": "It organized a sports event."
       }
     ],
     "correct": "C",
-    "explanation": "The passage states that families supported the program because of safe drinking water.",
+    "explanation": "The passage states that families supported the program because it improved access to safe drinking water.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The passage states that families supported the program because of safe drinking water.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The passage states that families supported the program because it improved access to safe drinking water.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Reading comprehension"
   },
   {
     "id": "D11-IN-47",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Grammar",
-    "stimulus": "",
-    "question": "Choose the correct reported speech: Daniel said, “I am studying for the test.”",
+    "stimulus": "REPORTING A STATEMENT | A student's words\n\nDaniel is preparing for a test. He tells his teacher: “I am studying for the test.” Later, the teacher reports Daniel's statement to another member of staff.",
+    "question": "Choose the correct reported speech.",
     "options": [
       {
         "letter": "A",
-        "text": "She said that I am studying for the exam."
+        "text": "Daniel said that he is study for the test."
       },
       {
         "letter": "B",
-        "text": "She said that she studying the exam."
-      },
-      {
-        "letter": "C",
         "text": "Daniel said that he was studying for the test."
       },
       {
+        "letter": "C",
+        "text": "Daniel says that he were studied for the test."
+      },
+      {
         "letter": "D",
-        "text": "She says that she were studied."
+        "text": "Daniel said that I am studying for the test."
       }
     ],
-    "correct": "C",
-    "explanation": "In reported speech, present continuous commonly shifts to past continuous.",
+    "correct": "B",
+    "explanation": "In reported speech after a past reporting verb, present continuous commonly shifts to past continuous: “was studying”.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: In reported speech, present continuous commonly shifts to past continuous.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: In reported speech after a past reporting verb, present continuous commonly shifts to past continuous: “was studying”.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-48",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Vocabulary",
-    "stimulus": "",
-    "question": "Complete the sentence with a contrast connector: “____ having little time, they finished the activity.”",
+    "stimulus": "A TEAM PROJECT | Contrast\n\nThe students had very little time to prepare their presentation. They nevertheless completed the activity before the deadline.",
+    "question": "Choose the correct connector: “___ having little time, they finished the activity.”",
     "options": [
       {
         "letter": "A",
-        "text": "The event continued because it was sunny."
+        "text": "Because"
       },
       {
         "letter": "B",
-        "text": "The event continued, and then it ended."
-      },
-      {
-        "letter": "C",
         "text": "Despite"
       },
       {
+        "letter": "C",
+        "text": "Therefore"
+      },
+      {
         "letter": "D",
-        "text": "The event continued in order to begin."
+        "text": "Unless"
       }
     ],
-    "correct": "C",
-    "explanation": "“Despite” introduces a contrasting condition and is followed by a noun or gerund.",
+    "correct": "B",
+    "explanation": "“Despite” introduces a contrast and is followed by a noun or gerund.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: “Despite” introduces a contrasting condition and is followed by a noun or gerund.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Despite” introduces a contrast and is followed by a noun or gerund.",
+      "Option C does not fit the meaning or grammatical structure required by the context.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Vocabulary"
   },
   {
     "id": "D11-IN-49",
     "grade": "Undécimo",
     "area": "Inglés",
-    "component": "Communicative functions",
-    "stimulus": "",
-    "question": "Choose the correct relative pronoun: “The researcher ____ published the study answered questions.”",
+    "component": "Grammar",
+    "stimulus": "A RESEARCH PROJECT | Identifying a person\n\nA researcher published a study about local biodiversity. The school newspaper wants to identify the researcher in a sentence that includes a relative clause.",
+    "question": "Choose the correct relative pronoun: “The researcher ___ published the study answered questions.”",
     "options": [
       {
         "letter": "A",
@@ -1645,7 +1693,7 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       },
       {
         "letter": "B",
-        "text": "which place"
+        "text": "which"
       },
       {
         "letter": "C",
@@ -1657,21 +1705,22 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: “Who” refers to a person performing the action.",
+    "explanation": "“Who” refers to a person and functions as the subject of the relative clause.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: “Who” refers to a person performing the action.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Correct: “Who” refers to a person and functions as the subject of the relative clause.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Grammar"
   },
   {
     "id": "D11-IN-50",
     "grade": "Undécimo",
     "area": "Inglés",
     "component": "Reading comprehension",
-    "stimulus": "",
-    "question": "Read the instruction: “Keep your mobile phone silent during the conference.” What is the main purpose?",
+    "stimulus": "CONFERENCE INSTRUCTIONS | Mobile phones\n\nAt the entrance to a conference hall, an instruction reads: “Keep your mobile phone silent during the conference.” The organizers want speakers and participants to avoid interruptions.",
+    "question": "What is the main purpose of the instruction?",
     "options": [
       {
         "letter": "A",
@@ -1691,12 +1740,13 @@ window.EDUSABER_BANK_UNDECIMO_INGLES = [
       }
     ],
     "correct": "C",
-    "explanation": "The instruction aims to prevent phone interruptions during the conference.",
+    "explanation": "The instruction asks participants to silence their phones to prevent interruptions.",
     "optionFeedback": [
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correct: The instruction aims to prevent phone interruptions during the conference.",
-      "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+      "Option A does not fit the meaning or grammatical structure required by the context.",
+      "Option B does not fit the meaning or grammatical structure required by the context.",
+      "Correct: The instruction asks participants to silence their phones to prevent interruptions.",
+      "Option D does not fit the meaning or grammatical structure required by the context."
+    ],
+    "competency": "Reading comprehension"
   }
 ];
