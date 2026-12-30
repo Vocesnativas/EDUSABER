@@ -677,7 +677,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Choose the correct connector: “The bus was delayed, ____ we arrived after the meeting started.”",
+    "question": "Complete the sentence: “The rain stopped, ____ the football match started again.”",
     "options": [
       {
         "letter": "C",
@@ -705,7 +705,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "What does “resources” mean in the sentence “The school uses digital resources”?",
+    "question": "In the sentence “The school provides digital resources for learning”, what does “resources” mean?",
     "options": [
       {
         "letter": "D",
@@ -733,7 +733,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “Daniel checked two sources before sharing the news.” What does this suggest?",
+    "question": "Read: “Sofia checked two websites before sharing the article.” What does this suggest about her action?",
     "options": [
       {
         "letter": "A",
@@ -761,7 +761,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Complete: “Each of the students ____ a different opinion.”",
+    "question": "Complete the sentence: “Each member of the team ____ a responsibility.”",
     "options": [
       {
         "letter": "B",
@@ -789,7 +789,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Functions",
     "stimulus": "",
-    "question": "Which expression shows respectful disagreement?",
+    "question": "Which response respectfully disagrees with a classmate's suggestion?",
     "options": [
       {
         "letter": "C",
@@ -817,7 +817,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “The project was successful because the community worked together.” Why was it successful?",
+    "question": "Read: “The neighborhood project succeeded because residents planned and worked together.” Why did it succeed?",
     "options": [
       {
         "letter": "D",
@@ -957,7 +957,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Choose the correct connector: “The bus was delayed, ____ we arrived after the meeting started.”",
+    "question": "Choose the connector: “The team finished the first task, ____ they began the next one.”",
     "options": [
       {
         "letter": "B",
@@ -985,7 +985,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "What does “resources” mean in the sentence “The school uses digital resources”?",
+    "question": "What is the meaning of “resources” in this sentence: “Teachers use online resources in class”?",
     "options": [
       {
         "letter": "C",
@@ -1013,7 +1013,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “Daniel checked two sources before sharing the news.” What does this suggest?",
+    "question": "Read: “Before posting the information, Luis compared it with an official report.” What does this show?",
     "options": [
       {
         "letter": "D",
@@ -1041,7 +1041,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Complete: “Each of the students ____ a different opinion.”",
+    "question": "Choose the correct form: “Each of the classrooms ____ a computer.”",
     "options": [
       {
         "letter": "A",
@@ -1069,7 +1069,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Functions",
     "stimulus": "",
-    "question": "Which expression shows respectful disagreement?",
+    "question": "A classmate proposes changing the school schedule. Which reply expresses polite disagreement?",
     "options": [
       {
         "letter": "B",
@@ -1097,7 +1097,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “The project was successful because the community worked together.” Why was it successful?",
+    "question": "Read: “The clean-up campaign achieved its goal because volunteers cooperated.” What explains its success?",
     "options": [
       {
         "letter": "C",
@@ -1237,7 +1237,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Choose the correct connector: “The bus was delayed, ____ we arrived after the meeting started.”",
+    "question": "Complete: “The road was closed, ____ drivers had to take another route.”",
     "options": [
       {
         "letter": "A",
@@ -1265,7 +1265,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Vocabulary",
     "stimulus": "",
-    "question": "What does “resources” mean in the sentence “The school uses digital resources”?",
+    "question": "Choose the closest meaning of “resources” in: “The project needs more educational resources.”",
     "options": [
       {
         "letter": "B",
@@ -1293,7 +1293,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “Daniel checked two sources before sharing the news.” What does this suggest?",
+    "question": "Read: “The student verified the figures in two different sources before sending the message.” What can be inferred?",
     "options": [
       {
         "letter": "C",
@@ -1321,7 +1321,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Grammar",
     "stimulus": "",
-    "question": "Complete: “Each of the students ____ a different opinion.”",
+    "question": "Complete: “Each participant ____ an identification card.”",
     "options": [
       {
         "letter": "D",
@@ -1349,7 +1349,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Functions",
     "stimulus": "",
-    "question": "Which expression shows respectful disagreement?",
+    "question": "Which sentence disagrees with another opinion in a respectful way?",
     "options": [
       {
         "letter": "A",
@@ -1377,7 +1377,7 @@ window.EDUSABER_BANK_NOVENO_INGLES = [
     "area": "Inglés",
     "component": "Reading",
     "stimulus": "",
-    "question": "Read: “The project was successful because the community worked together.” Why was it successful?",
+    "question": "Read: “The school garden flourished because students and families shared the work.” Why was the project successful?",
     "options": [
       {
         "letter": "B",
