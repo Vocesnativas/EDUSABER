@@ -599,7 +599,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Una biblioteca escolar implementó un plan de lectura y quiere saber si cambió el hábito lector. Para ello necesita información que permita comparar la situación de los estudiantes antes y después de la iniciativa.",
+    "stimulus": "INFORME DE SEGUIMIENTO | Plan escolar de lectura\n\nLa biblioteca de la institución puso en marcha un plan de lectura de doce semanas. Antes de iniciarlo, aplicó a los cursos participantes una encuesta sobre frecuencia de lectura, tiempo dedicado y tipos de textos consultados. Al terminar, repitió las mismas preguntas y registró los préstamos de libros durante ambos periodos.\n\nEl equipo propone comparar los resultados iniciales y finales, pero advierte que también debe considerar la asistencia a las actividades y la participación de cada curso. El número de encuentros realizados o de afiches distribuidos permite describir el desarrollo de la campaña; no demuestra por sí solo que los estudiantes hayan incorporado el hábito de leer.\n\nPara valorar el resultado, el informe recomienda utilizar criterios equivalentes y explicar cualquier diferencia entre los grupos consultados.",
     "question": "Una biblioteca escolar desea comprobar si su plan de lectura mejoró los hábitos de los estudiantes. ¿Qué evidencia permitiría evaluar mejor el resultado?",
     "options": [
       {
@@ -634,7 +634,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "En una discusión sobre movilidad, una columnista anticipa que algunas personas consideran inviable su propuesta. Luego responde que existen experiencias de otras ciudades que permiten evaluar alternativas.",
+    "stimulus": "COLUMNA DE OPINIÓN | Una movilidad que incluya a todos\n\nLa columnista propone ampliar las rutas de transporte público que conectan los barrios periféricos con los centros de estudio y trabajo. Sostiene que una red más amplia puede reducir los tiempos de desplazamiento y facilitar el acceso a servicios. Reconoce, sin embargo, que algunos habitantes consideran que el proyecto sería demasiado costoso y que la demanda no justificaría la inversión.\n\nEn respuesta, señala que la propuesta puede desarrollarse por etapas, comenzando por los sectores con mayores dificultades de conexión. Añade que otras ciudades han evaluado alternativas semejantes y que sus resultados pueden servir como referencia, siempre que se comparen las condiciones de cada territorio.\n\nLa autora no ignora la objeción: la incorpora y explica por qué considera viable ajustar el proyecto.",
     "question": "Durante un debate sobre movilidad, una columnista responde a una objeción antes de defender su propuesta. ¿Qué función cumple esa respuesta?",
     "options": [
       {
@@ -669,7 +669,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Un estudio registra que, en un grupo de adolescentes, cuando aumentan las horas de uso de redes sociales suelen disminuir las horas de sueño. La investigación no demuestra qué variable produce el cambio.",
+    "stimulus": "RESUMEN DE INVESTIGACIÓN | Uso de redes y descanso\n\nUn equipo de investigación consultó a 240 adolescentes de varios cursos sobre sus hábitos digitales y de descanso. En las respuestas observó que quienes reportaban más horas de uso de redes sociales tendían a informar menos horas de sueño. El equipo presentó los resultados como una asociación entre dos variables, no como una demostración de que una produce necesariamente la otra.\n\nEl informe advierte que pueden intervenir otros factores, como los horarios escolares, las actividades familiares, las tareas pendientes o las condiciones del entorno. También señala que una encuesta permite reconocer patrones, pero que para establecer relaciones causales se necesitan diseños y evidencias adicionales.\n\nPor eso, sus conclusiones se limitan al grupo estudiado y a los datos efectivamente recopilados.",
     "question": "Un estudio encuentra que el tiempo dedicado a redes sociales y las horas de sueño cambian en sentido contrario. ¿Qué conclusión es prudente?",
     "options": [
       {
@@ -704,7 +704,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "En una columna de opinión se afirma que una medida puede ser útil. A continuación, el autor introduce la expresión «No obstante» y explica que su aplicación necesita ajustes.",
+    "stimulus": "FRAGMENTO DE EDITORIAL | Una medida con ajustes\n\nLa administración municipal anunció una estrategia para recuperar los parques de varios barrios. El editorial reconoce que la propuesta puede mejorar el uso de los espacios comunes, facilitar actividades culturales y promover el encuentro entre vecinos. No obstante, advierte que el plan todavía no explica quién asumirá el mantenimiento ni cómo se garantizará la participación de las comunidades.\n\nEl texto no rechaza por completo la iniciativa. Considera que sus objetivos son valiosos, pero sostiene que la puesta en marcha debe acompañarse de responsabilidades claras, presupuesto y mecanismos de seguimiento. La expresión «No obstante» introduce precisamente ese matiz: después de reconocer una ventaja, el autor presenta una reserva que limita el alcance de la afirmación inicial.\n\nAsí, el editorial combina reconocimiento y cuestionamiento.",
     "question": "En una columna se lee: «No obstante, la medida requiere ajustes». ¿Qué relación introduce «no obstante»?",
     "options": [
       {
@@ -739,7 +739,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Una noticia presenta cifras recientes sobre desempleo, pero no identifica la institución que las recopiló ni explica el procedimiento utilizado para obtenerlas.",
+    "stimulus": "NOTICIA | Nuevas cifras sobre empleo\n\nUna noticia digital informa que el desempleo disminuyó durante el último trimestre y presenta un porcentaje destacado en el titular. En el cuerpo del artículo se incluyen dos cifras adicionales, pero no se identifica la entidad que realizó la medición, la fecha exacta del levantamiento ni el procedimiento utilizado para seleccionar a las personas consultadas.\n\nLa nota tampoco ofrece un enlace al informe original ni explica si los datos corresponden a todo el país o a una región específica. Aunque las cifras pueden ser relevantes, el lector no dispone de elementos suficientes para rastrear su origen y comprobar cómo fueron obtenidas.\n\nPara valorar la información, es necesario revisar la fuente responsable, la metodología, el periodo de referencia y el alcance de la medición. El diseño llamativo de una noticia no reemplaza esos datos.",
     "question": "Una noticia publica cifras sobre desempleo sin mencionar quién las produjo ni cómo se recopilaron. ¿Qué debe examinar el lector?",
     "options": [
       {
@@ -774,7 +774,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Un informe sobre un río describe primero el deterioro observado, luego relaciona el problema con vertimientos y acumulación de residuos, y finalmente plantea acciones de recuperación.",
+    "stimulus": "INFORME AMBIENTAL | Situación de la quebrada La Esperanza\n\nDurante una visita de campo, un equipo encontró residuos sólidos acumulados en varios tramos de la quebrada y señales de deterioro en la vegetación de sus orillas. El informe presenta primero estas observaciones para describir el problema. Después relaciona el deterioro con posibles causas: disposición inadecuada de basuras, vertimientos domésticos y reducción de la cobertura vegetal en algunos sectores.\n\nEn la parte final, el documento plantea alternativas: jornadas periódicas de limpieza, control de vertimientos, recuperación de la vegetación ribereña y actividades educativas con los habitantes. También recomienda medir la calidad del agua para evaluar los cambios con el tiempo.\n\nLa organización permite pasar de la descripción de una situación problemática a la explicación de sus causas y a la presentación de acciones posibles.",
     "question": "Un informe ambiental presenta primero el deterioro de un río, después sus causas y finalmente acciones para recuperarlo. ¿Qué estructura predomina?",
     "options": [
       {
@@ -809,7 +809,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Una encuesta pretende conocer la opinión de toda una ciudad sobre el transporte. Sin embargo, solo consulta a personas que utilizan una aplicación de taxis y deja por fuera a otros usuarios.",
+    "stimulus": "FICHA METODOLÓGICA | Encuesta sobre transporte urbano\n\nUna alcaldía desea conocer la opinión de los habitantes sobre el servicio de transporte de toda la ciudad. Para aplicar la encuesta, contrata una plataforma digital y envía el formulario únicamente a las personas registradas en una aplicación de taxis. Al presentar los resultados, afirma que la mayoría de la población prefiere ese servicio.\n\nLa ficha no explica cuántas personas respondieron ni qué proporción de la población utiliza la aplicación. Tampoco incluye a usuarios de buses, bicicletas, transporte informal o personas que se desplazan a pie. Por tanto, el grupo consultado comparte una característica que puede influir en sus respuestas.\n\nUna muestra seleccionada de esa manera puede ofrecer información sobre los usuarios de la aplicación, pero no necesariamente representa a todos los habitantes. La conclusión debe ajustarse al alcance real de la consulta.",
     "question": "Una encuesta sobre transporte se aplica únicamente a quienes usan una aplicación de taxis, pero pretende representar a toda la ciudad. ¿Cuál es su limitación?",
     "options": [
       {
@@ -844,7 +844,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "En un informe sobre un programa de alimentación, el autor menciona primero la iniciativa y en la siguiente oración escribe «esta iniciativa». La expresión evita repetir el nombre completo.",
+    "stimulus": "FRAGMENTO DE INFORME | Programa de alimentación escolar\n\nLa institución puso en marcha un programa de alimentación para apoyar la permanencia de los estudiantes durante la jornada. Esta iniciativa contempla la entrega organizada de alimentos, el seguimiento a la calidad del servicio y la participación de representantes de las familias en reuniones periódicas.\n\nEn el segundo párrafo, el informe explica que «esta iniciativa» se desarrollará de manera gradual y que sus resultados se revisarán al finalizar cada periodo académico. La expresión no introduce un programa diferente: recupera el referente mencionado en la oración anterior y permite continuar hablando de él sin repetir su nombre completo.\n\nEste mecanismo contribuye a la cohesión del texto, porque mantiene la continuidad temática y ayuda al lector a reconocer a qué elemento se refiere la expresión.",
     "question": "En un informe, la expresión «esta iniciativa» retoma el programa mencionado en la oración anterior. ¿Qué recurso de cohesión se utiliza?",
     "options": [
       {
@@ -879,7 +879,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "Un editorial respalda una propuesta con cifras que provienen de un informe público identificable. El lector puede consultar el documento original y revisar cómo se obtuvieron los datos.",
+    "stimulus": "EDITORIAL | Decisiones públicas con evidencia\n\nUn editorial defiende la ampliación de una biblioteca pública y sostiene que el proyecto puede aumentar el acceso a la lectura. Para respaldar su propuesta, cita cifras de un informe publicado por una entidad pública, identifica el año de elaboración y proporciona una referencia para consultar el documento completo.\n\nEl lector puede revisar la fuente original, conocer cómo se recogieron los datos y contrastar si las cifras se refieren al municipio mencionado. Esa posibilidad no significa que toda interpretación del editorial sea automáticamente correcta: la propuesta del autor sigue siendo una valoración que debe examinarse. Sin embargo, las estadísticas citadas pueden verificarse de manera independiente.\n\nLa diferencia central está en que una evidencia debe permitir comprobación y contraste, mientras una opinión expresa una interpretación o preferencia que requiere argumentos para ser aceptada.",
     "question": "Un editorial sostiene una propuesta y la apoya con estadísticas que pueden consultarse en una fuente pública. ¿Qué distingue esa evidencia de una opinión?",
     "options": [
       {
@@ -914,7 +914,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Dos testimonios describen una protesta desde posiciones distintas: uno pertenece a un comerciante y otro a una estudiante que participó en la movilización. Ambos relatan aspectos diferentes del mismo día.",
+    "stimulus": "DOS TESTIMONIOS | La jornada de protesta\n\nUn comerciante relata que durante una movilización tuvo dificultades para abrir su establecimiento y atender a sus clientes. Describe el cierre temporal de una calle y las preocupaciones de quienes trabajan en el sector. En otro testimonio, una estudiante que participó en la protesta explica las razones de la convocatoria, las solicitudes de los manifestantes y su percepción sobre la respuesta de las autoridades.\n\nAmbos relatos se refieren al mismo día, pero se producen desde experiencias y posiciones diferentes. Ninguno, por separado, ofrece necesariamente una descripción completa de todos los hechos. Para comprender sus coincidencias y diferencias, conviene identificar quién habla, qué relación tuvo con los acontecimientos, cuál es su propósito y qué elementos verificables aporta.\n\nEl contraste de fuentes permite construir una interpretación más amplia sin confundir perspectiva con falsedad.",
     "question": "Dos testimonios describen de forma distinta una protesta. ¿Qué procedimiento ayuda a comprender las diferencias?",
     "options": [
       {
@@ -949,7 +949,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Un texto explica que los humedales ayudan a regular el agua y conservar especies. Después presenta ejemplos de aves, plantas y comunidades que dependen de estos ecosistemas.",
+    "stimulus": "ARTÍCULO DE DIVULGACIÓN | Por qué importan los humedales\n\nLos humedales cumplen funciones ambientales que benefician tanto a los ecosistemas como a las comunidades cercanas. Pueden almacenar temporalmente agua, contribuir a regular inundaciones y ofrecer espacios de reproducción y alimentación para distintas especies. Para explicar estas funciones, el artículo presenta casos concretos: algunas aves migratorias encuentran allí zonas de descanso; ciertas plantas acuáticas sirven de refugio a pequeños organismos; y varias comunidades aprovechan los recursos del entorno bajo prácticas de cuidado.\n\nEstos casos no cambian el tema central ni sustituyen la afirmación general. Su propósito es mostrar de qué manera se manifiestan las funciones descritas y hacer más comprensible una idea amplia. Al pasar de la explicación general a ejemplos reconocibles, el autor precisa el alcance de lo que afirma y facilita que el lector relacione el concepto con situaciones concretas.",
     "question": "Un autor utiliza varios casos concretos para explicar una afirmación general. ¿Qué función cumplen esos casos?",
     "options": [
       {
@@ -984,7 +984,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Un municipio asegura que sus clubes de lectura aumentaron el hábito lector. Para demostrarlo, debe aportar información que permita conocer los cambios en la lectura de los participantes.",
+    "stimulus": "REPORTE MUNICIPAL | Clubes de lectura comunitarios\n\nLa alcaldía afirma que los clubes de lectura creados en distintos barrios aumentaron el hábito lector entre sus participantes. El reporte informa cuántos clubes se abrieron y cuántos encuentros se realizaron, pero esos datos describen principalmente las actividades organizadas. Para sustentar la afirmación sobre el cambio en los hábitos, sería necesario conocer qué leían los participantes antes del programa y qué ocurrió después.\n\nUna evaluación más sólida podría aplicar instrumentos equivalentes al inicio y al cierre, registrar la frecuencia de lectura y comparar los resultados de los mismos grupos. También sería útil explicar cuántas personas participaron durante todo el proceso y si hubo estudiantes que dejaron de asistir.\n\nLos afiches, las fotografías y los testimonios pueden complementar el informe, pero no reemplazan una comparación que mida el resultado que se quiere demostrar.",
     "question": "Un municipio sostiene que sus clubes de lectura aumentaron el hábito lector. ¿Qué información respaldaría mejor esa afirmación?",
     "options": [
       {
@@ -1019,7 +1019,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "En un artículo sobre educación, el autor presenta una crítica a su propuesta de ampliar la jornada escolar. Luego explica por qué considera que esa objeción no invalida su planteamiento.",
+    "stimulus": "ARTÍCULO DE ANÁLISIS | Ampliar la jornada escolar\n\nEl autor defiende la ampliación de la jornada escolar porque considera que puede ofrecer más oportunidades para desarrollar proyectos artísticos, deportivos y de lectura. Antes de cerrar su argumento, presenta una crítica frecuente: algunas familias temen que una jornada más extensa dificulte las responsabilidades domésticas y aumente el cansancio de los estudiantes.\n\nEn lugar de ignorar esa preocupación, el autor responde que la ampliación no debería aplicarse de manera uniforme. Propone consultar a las comunidades, organizar pausas, revisar las condiciones de alimentación y transporte y adaptar los horarios según las características de cada institución. Con ello intenta mostrar que la objeción señala un aspecto que debe resolverse, pero no invalida necesariamente todos los beneficios posibles.\n\nLa estructura incorpora una postura contraria y ofrece razones para mantener la tesis con ajustes.",
     "question": "En un artículo sobre educación, el autor presenta una crítica y luego explica por qué mantiene su tesis. ¿Qué recurso argumentativo utiliza?",
     "options": [
       {
@@ -1054,7 +1054,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "Una investigación encuentra que dos indicadores aumentaron durante el mismo periodo. El equipo advierte que todavía no ha establecido si existe una relación causal entre ellos.",
+    "stimulus": "BOLETÍN DE RESULTADOS | Dos indicadores en observación\n\nUn equipo local revisó los registros de asistencia escolar y el uso de una plataforma educativa durante el mismo semestre. Encontró que ambos indicadores aumentaron en varios cursos. El boletín presenta las cifras en una tabla y señala que los cambios ocurrieron durante un periodo coincidente.\n\nSin embargo, el equipo no afirma que el uso de la plataforma haya causado el aumento de la asistencia. En el semestre también se desarrollaron reuniones con familias, actividades de acompañamiento y ajustes en los horarios de algunas rutas escolares. Cualquiera de estos factores, o una combinación de ellos, podría estar relacionado con los resultados.\n\nEl documento recomienda continuar el seguimiento y recoger información adicional antes de atribuir el cambio a una causa específica. La coincidencia temporal permite observar una asociación, pero no basta para demostrar causalidad.",
     "question": "Dos indicadores varían al mismo tiempo en una investigación. ¿Qué se puede afirmar sin exceder la evidencia?",
     "options": [
       {
@@ -1089,7 +1089,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Un texto sostiene que la educación virtual amplía oportunidades. Después de presentar una ventaja, introduce «sin embargo» y explica que la conectividad sigue siendo una dificultad para algunas comunidades.",
+    "stimulus": "TEXTO ARGUMENTATIVO | Educación virtual y conectividad\n\nLa educación virtual puede ampliar las oportunidades de formación porque permite acceder a materiales, cursos y actividades sin que todos los participantes deban encontrarse en el mismo lugar. También facilita consultar recursos en distintos horarios y comunicarse con docentes y compañeros mediante herramientas digitales.\n\nSin embargo, esas ventajas no llegan de la misma manera a todas las comunidades. En algunos sectores la conexión es inestable, los dispositivos deben compartirse entre varios integrantes de la familia o el costo del servicio limita la participación. El autor utiliza el conector «sin embargo» para introducir una consideración que contrasta con las ventajas mencionadas y evita presentar la educación virtual como una solución sin dificultades.\n\nEl texto mantiene la idea de que existen oportunidades, pero incorpora una condición que debe atenderse para que puedan aprovecharse.",
     "question": "En un texto argumentativo aparece el conector «sin embargo». ¿Qué relación establece entre las ideas?",
     "options": [
       {
@@ -1124,7 +1124,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Un portal publica porcentajes sobre la opinión ciudadana, pero no señala la fecha de la consulta, el tamaño de la muestra ni la entidad que la realizó.",
+    "stimulus": "PUBLICACIÓN DIGITAL | Resultados de una consulta ciudadana\n\nUn portal comparte una gráfica según la cual el 68 % de los habitantes apoya una nueva medida de movilidad. La publicación no indica cuándo se realizó la consulta, cuántas personas respondieron, cómo fueron seleccionadas ni qué entidad estuvo a cargo del estudio. Tampoco permite acceder a un cuestionario o a un informe metodológico.\n\nSin esos datos, el lector no puede establecer si las respuestas representan a la población, si la consulta se hizo antes o después de un acontecimiento relevante o si las preguntas fueron formuladas de manera neutral. El porcentaje puede llamar la atención, pero su presentación visual no permite comprobar su procedencia.\n\nPara valorar la información se requiere conocer la fecha, la muestra, el responsable y el procedimiento. Estos elementos hacen posible rastrear el dato y juzgar con mayor fundamento su confiabilidad.",
     "question": "Un portal difunde porcentajes sin indicar fecha, muestra ni entidad responsable. ¿Qué aspecto debe verificarse?",
     "options": [
       {
@@ -1159,7 +1159,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Un artículo sobre transporte describe primero las dificultades para llegar al trabajo, examina las causas del problema y termina comparando varias alternativas de solución.",
+    "stimulus": "ARTÍCULO DE OPINIÓN | Llegar a tiempo también es un derecho\n\nEl artículo comienza describiendo las dificultades que enfrentan algunos habitantes para llegar a sus lugares de trabajo: rutas insuficientes, largos tiempos de espera y conexiones poco coordinadas. Después examina posibles causas, entre ellas la expansión de los barrios sin ajustes equivalentes en el transporte, la concentración de servicios en ciertas zonas y la falta de integración entre rutas.\n\nEn la parte final compara varias alternativas. Menciona reorganizar recorridos, mejorar la frecuencia en horas de mayor demanda y crear conexiones con medios de transporte complementarios. El autor no presenta estas acciones como instrucciones para ejecutar una tarea, sino como respuestas posibles a una situación que previamente describió y explicó.\n\nLa organización del artículo conduce al lector desde la identificación del problema hasta sus causas y las alternativas que podrían atenderlo.",
     "question": "Un artículo expone una dificultad de transporte, analiza sus causas y propone alternativas. ¿Cómo se organiza?",
     "options": [
       {
