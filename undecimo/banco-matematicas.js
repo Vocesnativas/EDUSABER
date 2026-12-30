@@ -634,33 +634,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "MODELACIÓN ALGEBRAICA | Dos condiciones de una cantidad\n\nEn un problema de optimización, una variable debe cumplir una ecuación cuadrática. El modelo obtenido es x²−7x+10=0. Para interpretar las soluciones, se buscan dos valores que, al multiplicarse, produzcan 10 y, al sumarse, produzcan 7, de acuerdo con la factorización del trinomio.",
-    "question": "La ecuación x² − 7x + 10 = 0 tiene como raíces:",
+    "stimulus": "ANÁLISIS DE UNA ECUACIÓN | Discriminante y soluciones reales\n\nEn un modelo de diseño aparece la ecuación x²−4x+7=0. Antes de intentar factorizarla, el equipo decide calcular el discriminante para establecer si la parábola corta el eje horizontal y si existen soluciones reales.",
+    "question": "¿Qué conclusión se obtiene al calcular el discriminante de x²−4x+7=0?",
     "options": [
       {
         "letter": "A",
-        "text": "2 y 5"
+        "text": "Tiene dos soluciones reales distintas, porque el discriminante es positivo."
       },
       {
         "letter": "B",
-        "text": "2 y 6"
+        "text": "Tiene una solución real doble, porque el discriminante es cero."
       },
       {
         "letter": "C",
-        "text": "3 y 5"
+        "text": "No tiene soluciones reales, porque el discriminante es negativo."
       },
       {
         "letter": "D",
-        "text": "1 y 4"
+        "text": "Tiene tres soluciones reales, porque el término independiente es positivo."
       }
     ],
-    "correct": "A",
-    "explanation": "Correcta: La suma de las raíces es 7 y su producto es 10.",
+    "correct": "C",
+    "explanation": "Para a=1, b=−4 y c=7, Δ=b²−4ac=16−28=−12. Al ser negativo, la ecuación no tiene soluciones reales.",
     "optionFeedback": [
-      "Correcta: La suma de las raíces es 7 y su producto es 10.",
-      "La opción B (2 y 6) no coincide con el resultado correcto (2 y 5). Revisa el dato y la operación que exige el enunciado.",
-      "La opción C (3 y 5) no coincide con el resultado correcto (2 y 5). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (1 y 4) no coincide con el resultado correcto (2 y 5). Revisa el dato y la operación que exige el enunciado."
+      "Un discriminante positivo, no negativo, indica dos soluciones reales distintas.",
+      "El discriminante no es cero: vale −12.",
+      "Correcta: Δ=−12 es negativo, por lo que no hay intersecciones reales con el eje x.",
+      "Una ecuación cuadrática tiene como máximo dos soluciones y el signo del término independiente no determina tres raíces."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -704,33 +704,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "PROMOCIÓN COMERCIAL | Rebaja de temporada\n\nUn almacén ofrece un descuento del 10 % sobre un producto cuyo precio marcado es de $100.000. La etiqueta de la promoción muestra el porcentaje, pero el cliente necesita distinguir entre el valor que se resta y el precio final que debe pagar después de aplicar la rebaja.",
-    "question": "Un producto de $100.000 tiene un descuento del 10 %. ¿Cuál es el precio final?",
+    "stimulus": "PRECIO ANTES DE IMPUESTOS | Reconstrucción de un valor\n\nEn una factura, el precio final de un artículo aparece como $119.000 después de incluir un impuesto del 19 % calculado sobre el precio base. La persona encargada necesita reconstruir el precio antes del impuesto para verificar el registro contable.",
+    "question": "Si el precio final con impuesto del 19 % es $119.000, ¿cuál era el precio antes del impuesto?",
     "options": [
       {
         "letter": "A",
-        "text": "$90.000"
+        "text": "$100.000"
       },
       {
         "letter": "B",
-        "text": "$99.990"
+        "text": "$99.000"
       },
       {
         "letter": "C",
-        "text": "$110.000"
+        "text": "$102.000"
       },
       {
         "letter": "D",
-        "text": "$10.000"
+        "text": "$138.000"
       }
     ],
     "correct": "A",
-    "explanation": "Correcta: Se calcula el descuento y se resta al precio inicial.",
+    "explanation": "El precio final representa el 119 % del precio base. Entonces, precio base=119.000÷1,19=$100.000.",
     "optionFeedback": [
-      "Correcta: Se calcula el descuento y se resta al precio inicial.",
-      "La opción B ($99.990) no coincide con el resultado correcto ($90.000). Revisa el dato y la operación que exige el enunciado.",
-      "La opción C ($110.000) no coincide con el resultado correcto ($90.000). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D ($10.000) no coincide con el resultado correcto ($90.000). Revisa el dato y la operación que exige el enunciado."
+      "Correcta: divide el total entre 1,19 para recuperar el 100 % del precio base.",
+      "$99.000 multiplicado por 1,19 no produce $119.000.",
+      "$102.000 multiplicado por 1,19 supera el total registrado.",
+      "Esta cantidad resulta de sumar un impuesto al valor final, en lugar de recuperar la base."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -984,33 +984,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "MODELO DE COSTO | Evaluación para cinco unidades\n\nUn servicio utiliza la función f(x)=3x+4 para representar un costo en unidades monetarias, donde x corresponde al número de elementos solicitados. El usuario necesita conocer el valor del modelo cuando se requieren cinco unidades, sustituyendo x por 5 y realizando las operaciones indicadas.",
-    "question": "Si f(x) = 3x + 4, ¿cuál es el valor de f(5)?",
+    "stimulus": "FUNCIÓN INVERSA EN UN CONTEXTO | Recuperación de una cantidad\n\nUna máquina registra el costo de producción mediante f(x)=3x+4, donde x es la cantidad de piezas y el costo se expresa en unidades simplificadas. En un registro aparece un costo de 25 unidades. Para reconstruir cuántas piezas se produjeron, se debe invertir el procedimiento de evaluación.",
+    "question": "Si el costo registrado es 25 unidades y f(x)=3x+4, ¿cuántas piezas se produjeron?",
     "options": [
       {
         "letter": "A",
-        "text": "22"
+        "text": "6"
       },
       {
         "letter": "B",
-        "text": "19"
+        "text": "7"
       },
       {
         "letter": "C",
-        "text": "11"
+        "text": "8"
       },
       {
         "letter": "D",
-        "text": "12"
+        "text": "9"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Se sustituye x por 5: 3 × 5 + 4 = 19.",
+    "explanation": "Se plantea 3x+4=25. Al restar 4 queda 3x=21 y, al dividir entre 3, se obtiene x=7.",
     "optionFeedback": [
-      "La opción A (22) no coincide con el resultado correcto (19). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: Se sustituye x por 5: 3 × 5 + 4 = 19.",
-      "La opción C (11) no coincide con el resultado correcto (19). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (12) no coincide con el resultado correcto (19). Revisa el dato y la operación que exige el enunciado."
+      "Con x=6, el modelo produce 22, no 25.",
+      "Correcta: resuelve la ecuación 3x+4=25 y obtiene x=7.",
+      "Con x=8, el costo sería 28.",
+      "Con x=9, el costo sería 31."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1054,33 +1054,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "MODELO DE CRECIMIENTO | Reproducción de organismos\n\nEn un cultivo experimental se inicia el seguimiento con 200 individuos. Bajo las condiciones controladas, la población se duplica al terminar cada hora. El equipo necesita proyectar cuántos individuos habrá después de tres horas, aplicando el mismo factor de crecimiento en cada periodo.",
-    "question": "Una población inicia con 200 individuos y se duplica cada hora. ¿Cuántos habrá después de 3 horas?",
+    "stimulus": "SUMA DE UNA PROGRESIÓN GEOMÉTRICA | Registro de un cultivo\n\nEn un laboratorio se observan cantidades de microorganismos en cuatro registros horarios. El primer registro contiene 50 unidades y, en cada hora, la cantidad se triplica respecto del registro anterior. Para estimar el total de unidades contabilizadas en los cuatro registros, se deben sumar los valores observados, no calcular únicamente el último.",
+    "question": "¿Cuál es el total de unidades registradas en los cuatro momentos?",
     "options": [
       {
         "letter": "A",
-        "text": "600"
+        "text": "1.500"
       },
       {
         "letter": "B",
-        "text": "1600"
+        "text": "2.000"
       },
       {
         "letter": "C",
-        "text": "800"
+        "text": "2.250"
       },
       {
         "letter": "D",
-        "text": "1800"
+        "text": "4.050"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Se aplica crecimiento exponencial: 200 × 2^3 = 1600.",
+    "explanation": "Los cuatro registros son 50, 150, 450 y 1.350. Su suma es 50+150+450+1.350=2.000 unidades.",
     "optionFeedback": [
-      "La opción A (600) no coincide con el resultado correcto (1600). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: Se aplica crecimiento exponencial: 200 × 2^3 = 1600.",
-      "La opción C (800) no coincide con el resultado correcto (1600). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (1800) no coincide con el resultado correcto (1600). Revisa el dato y la operación que exige el enunciado."
+      "1.500 no incluye correctamente los cuatro registros de la progresión.",
+      "Correcta: suma los cuatro valores observados: 50+150+450+1.350=2.000.",
+      "2.250 no corresponde a la suma de los cuatro términos indicados.",
+      "4.050 no es la suma de los cuatro registros; se ha acumulado incorrectamente el crecimiento."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1159,33 +1159,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "PROMEDIO DE RESULTADOS | Registro de cinco tareas\n\nUn estudiante obtuvo las calificaciones 4, 5, 6, 5 y 5 en cinco tareas. Para elaborar el informe del periodo, se necesita calcular la media aritmética de esos resultados, considerando que cada actividad tiene el mismo peso en la valoración.",
-    "question": "Las calificaciones de cinco actividades son 4, 5, 6, 5, 5. ¿Cuál es el promedio?",
+    "stimulus": "PROMEDIO PONDERADO | Evaluación por componentes\n\nEn una asignatura, la nota final se calcula con tres componentes: un proyecto que vale el 30 %, una prueba que vale el 50 % y una actividad de seguimiento que vale el 20 %. Un estudiante obtuvo 4,0 en el proyecto, 3,0 en la prueba y 5,0 en el seguimiento. La institución requiere aplicar las ponderaciones establecidas, no promediar las tres notas como si tuvieran el mismo peso.",
+    "question": "¿Cuál es la nota final ponderada del estudiante?",
     "options": [
       {
         "letter": "A",
-        "text": "5,2"
+        "text": "3,5"
       },
       {
         "letter": "B",
-        "text": "5,0"
+        "text": "3,6"
       },
       {
         "letter": "C",
-        "text": "6"
+        "text": "4,0"
       },
       {
         "letter": "D",
-        "text": "4"
+        "text": "4,2"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Se suman las cinco calificaciones (25) y se divide entre 5.",
+    "explanation": "La nota ponderada es 4,0×0,30+3,0×0,50+5,0×0,20=1,2+1,5+1,0=3,7.",
     "optionFeedback": [
-      "La opción A (5,2) no coincide con el resultado correcto (5,0). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: Se suman las cinco calificaciones (25) y se divide entre 5.",
-      "La opción C (6) no coincide con el resultado correcto (5,0). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (4) no coincide con el resultado correcto (5,0). Revisa el dato y la operación que exige el enunciado."
+      "3,5 no resulta de aplicar los tres porcentajes a sus respectivas notas.",
+      "Revisa la suma ponderada: 1,2+1,5+1,0=3,7. La opción correcta debe reflejar ese resultado.",
+      "4,0 es la nota del proyecto, no el resultado de combinar los tres componentes.",
+      "4,2 no corresponde a la suma de los productos ponderados."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1229,33 +1229,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Interpretación y representación",
-    "stimulus": "GEOMETRÍA EN EL PATIO | Zona circular\n\nUn espacio del patio se delimita con una circunferencia de radio 3 metros. Antes de instalar el material de cobertura, se debe estimar el área interior. Para el cálculo se utiliza π aproximado a 3,14 y la fórmula del área de un círculo.",
-    "question": "Un círculo tiene radio 3 m. Usando π = 3,14, ¿cuál es su área aproximada?",
+    "stimulus": "LONGITUD DE UNA CIRCUNFERENCIA | Diseño de una rueda\n\nUna rueda de demostración tiene un radio de 3 metros. Para instalar una banda alrededor de su borde, se necesita calcular la longitud de la circunferencia. Se utiliza π≈3,14 y se debe distinguir la longitud del contorno del área que ocupa el círculo.",
+    "question": "¿Cuál es la longitud aproximada de la circunferencia de la rueda?",
     "options": [
       {
         "letter": "A",
-        "text": "18,84 m²"
+        "text": "9,42 m"
       },
       {
         "letter": "B",
-        "text": "28,26 m²"
+        "text": "18,84 m"
       },
       {
         "letter": "C",
-        "text": "9,42 m²"
+        "text": "28,26 m"
       },
       {
         "letter": "D",
-        "text": "56,52 m²"
+        "text": "56,52 m"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: El área es πr² = 3,14 × 3² = 28,26 m².",
+    "explanation": "La longitud de una circunferencia es C=2πr. Entonces C=2×3,14×3=18,84 metros.",
     "optionFeedback": [
-      "18,84 m² resulta de usar 2πr, que calcula la longitud de la circunferencia y no el área.",
-      "Correcta: A=πr²=3,14×9=28,26 m².",
-      "9,42 m² corresponde a multiplicar π por el radio, sin elevarlo al cuadrado.",
-      "56,52 m² duplica el área calculada; la fórmula no requiere multiplicar por dos."
+      "9,42 m corresponde a πr y omite el factor 2 de la fórmula.",
+      "Correcta: aplica C=2πr y obtiene 18,84 m.",
+      "28,26 m es el área del círculo en metros cuadrados, no la longitud del contorno.",
+      "56,52 m duplica el valor correcto sin justificación."
     ],
     "competency": "Interpretación y representación"
   },
