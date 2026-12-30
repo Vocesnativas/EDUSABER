@@ -1172,19 +1172,19 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "C",
-        "text": "4,0"
+        "text": "3,7"
       },
       {
         "letter": "D",
         "text": "4,2"
       }
     ],
-    "correct": "B",
+    "correct": "C",
     "explanation": "La nota ponderada es 4,0×0,30+3,0×0,50+5,0×0,20=1,2+1,5+1,0=3,7.",
     "optionFeedback": [
-      "3,5 no resulta de aplicar los tres porcentajes a sus respectivas notas.",
-      "Revisa la suma ponderada: 1,2+1,5+1,0=3,7. La opción correcta debe reflejar ese resultado.",
-      "4,0 es la nota del proyecto, no el resultado de combinar los tres componentes.",
+      "3,5 no resulta de aplicar las tres ponderaciones establecidas.",
+      "3,6 no corresponde a la suma de los productos ponderados.",
+      "Correcta: 4,0×0,30+3,0×0,50+5,0×0,20=1,2+1,5+1,0=3,7.",
       "4,2 no corresponde a la suma de los productos ponderados."
     ],
     "competency": "Formulación y ejecución"
