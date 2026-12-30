@@ -583,7 +583,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Una autoridad local toma una decisión que afecta a un grupo minoritario sin escucharlo. ¿Qué principio debe orientar la revisión?",
+    "question": "Una alcaldía aprueba un proyecto que afecta a una comunidad minoritaria sin convocarla. ¿Qué principio democrático debe orientar la revisión?",
     "options": [
       {
         "letter": "A",
@@ -617,7 +617,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Una persona considera vulnerado un derecho fundamental y no encuentra otro medio eficaz de protección inmediata. ¿Qué mecanismo puede solicitar?",
+    "question": "Una persona considera que una autoridad vulneró su derecho fundamental y requiere protección inmediata. ¿Qué mecanismo puede utilizar si cumple los requisitos legales?",
     "options": [
       {
         "letter": "A",
@@ -651,7 +651,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Una comunidad busca que la ciudadanía vote sobre un asunto de interés general. ¿Qué mecanismo corresponde?",
+    "question": "Los habitantes de un municipio quieren votar sobre una decisión de interés general. ¿Qué mecanismo de participación es pertinente?",
     "options": [
       {
         "letter": "A",
@@ -685,7 +685,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
     "stimulus": "",
-    "question": "Un programa económico aumenta el empleo, pero concentra sus beneficios en una sola zona. ¿Qué indicador complementario es importante revisar?",
+    "question": "Un programa de empleo genera nuevas plazas, pero la mayoría se concentra en el centro urbano. ¿Qué información complementaria permite evaluar la equidad del programa?",
     "options": [
       {
         "letter": "A",
@@ -719,7 +719,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Análisis de perspectivas",
     "stimulus": "",
-    "question": "Al estudiar un proceso histórico, una carta personal y un registro oficial ofrecen versiones diferentes. ¿Qué debe hacer el investigador?",
+    "question": "Dos fuentes históricas describen de manera distinta una negociación política. ¿Qué debe examinar el investigador para valorar sus versiones?",
     "options": [
       {
         "letter": "A",
@@ -753,7 +753,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Dos sectores disputan el uso de un espacio público. ¿Qué procedimiento facilita un acuerdo legítimo?",
+    "question": "Dos comunidades reclaman el uso de un espacio público. ¿Qué procedimiento permite construir una solución legítima?",
     "options": [
       {
         "letter": "A",
@@ -787,7 +787,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Una obra de infraestructura puede afectar un ecosistema y generar empleo. ¿Qué decisión pública es más responsable?",
+    "question": "Una carretera puede mejorar el comercio, pero atravesaría un ecosistema frágil. ¿Qué debe hacer la autoridad antes de aprobar el proyecto?",
     "options": [
       {
         "letter": "A",
@@ -821,7 +821,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Una región rural pierde población joven porque hay pocas oportunidades educativas y laborales. ¿Qué enfoque aborda mejor el problema?",
+    "question": "Una política educativa incorpora la lengua y las prácticas de una comunidad indígena. ¿Qué principio reconoce?",
     "options": [
       {
         "letter": "A",
@@ -855,7 +855,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
     "stimulus": "",
-    "question": "Una política pública reconoce las lenguas y prácticas de comunidades indígenas. ¿Qué principio fortalece?",
+    "question": "Un mensaje viral presenta una cifra sobre criminalidad sin fuente ni fecha. ¿Qué debe hacer un ciudadano responsable?",
     "options": [
       {
         "letter": "A",
@@ -889,7 +889,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Análisis de perspectivas",
     "stimulus": "",
-    "question": "Una noticia presenta una cifra sin indicar fuente ni fecha. ¿Qué acción ciudadana es más adecuada?",
+    "question": "Un país vende productos agrícolas sin procesar y compra maquinaria elaborada. ¿Qué aspecto económico conviene estudiar?",
     "options": [
       {
         "letter": "A",
@@ -923,7 +923,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Un país exporta materias primas e importa productos manufacturados. ¿Qué análisis permite comprender mejor esa relación?",
+    "question": "Una región rural pierde población joven por falta de oportunidades de estudio y empleo. ¿Qué enfoque permite abordar el fenómeno?",
     "options": [
       {
         "letter": "A",
@@ -957,7 +957,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Una autoridad local toma una decisión que afecta a un grupo minoritario sin escucharlo. ¿Qué principio debe orientar la revisión?",
+    "question": "Una decisión municipal cambia el acceso de una comunidad étnica a un servicio público. ¿Qué principio debe garantizarse?",
     "options": [
       {
         "letter": "A",
@@ -991,7 +991,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Una persona considera vulnerado un derecho fundamental y no encuentra otro medio eficaz de protección inmediata. ¿Qué mecanismo puede solicitar?",
+    "question": "Una estudiante solicita protección urgente de un derecho fundamental que considera vulnerado. ¿Qué mecanismo constitucional puede presentar?",
     "options": [
       {
         "letter": "A",
@@ -1025,7 +1025,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
     "stimulus": "",
-    "question": "Una comunidad busca que la ciudadanía vote sobre un asunto de interés general. ¿Qué mecanismo corresponde?",
+    "question": "Una comunidad desea que el electorado decida sobre una pregunta relacionada con el desarrollo local. ¿Qué mecanismo corresponde?",
     "options": [
       {
         "letter": "A",
@@ -1059,7 +1059,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Análisis de perspectivas",
     "stimulus": "",
-    "question": "Un programa económico aumenta el empleo, pero concentra sus beneficios en una sola zona. ¿Qué indicador complementario es importante revisar?",
+    "question": "Un proyecto productivo aumenta los ingresos regionales, aunque beneficia principalmente a grandes empresas. ¿Qué aspecto debe analizarse?",
     "options": [
       {
         "letter": "A",
@@ -1093,7 +1093,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Al estudiar un proceso histórico, una carta personal y un registro oficial ofrecen versiones diferentes. ¿Qué debe hacer el investigador?",
+    "question": "Un archivo personal y un documento estatal ofrecen relatos diferentes de una movilización. ¿Cómo se contrastan?",
     "options": [
       {
         "letter": "A",
@@ -1127,7 +1127,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Dos sectores disputan el uso de un espacio público. ¿Qué procedimiento facilita un acuerdo legítimo?",
+    "question": "En una localidad existen desacuerdos sobre el uso de una cancha comunitaria. ¿Qué proceso favorece un acuerdo?",
     "options": [
       {
         "letter": "A",
@@ -1161,7 +1161,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Una obra de infraestructura puede afectar un ecosistema y generar empleo. ¿Qué decisión pública es más responsable?",
+    "question": "Un proyecto minero promete empleo, aunque podría afectar fuentes de agua. ¿Qué evaluación resulta necesaria?",
     "options": [
       {
         "letter": "A",
@@ -1195,7 +1195,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
     "stimulus": "",
-    "question": "Una región rural pierde población joven porque hay pocas oportunidades educativas y laborales. ¿Qué enfoque aborda mejor el problema?",
+    "question": "Una institución adapta sus servicios para respetar las tradiciones de distintos grupos culturales. ¿Qué principio fortalece?",
     "options": [
       {
         "letter": "A",
@@ -1229,7 +1229,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Análisis de perspectivas",
     "stimulus": "",
-    "question": "Una política pública reconoce las lenguas y prácticas de comunidades indígenas. ¿Qué principio fortalece?",
+    "question": "Una publicación en redes acusa a una institución sin mostrar documentos verificables. ¿Qué acción es más responsable?",
     "options": [
       {
         "letter": "A",
@@ -1263,7 +1263,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Una noticia presenta una cifra sin indicar fuente ni fecha. ¿Qué acción ciudadana es más adecuada?",
+    "question": "Una economía depende de exportar materias primas e importar bienes industriales. ¿Qué análisis permite comprender esa estructura?",
     "options": [
       {
         "letter": "A",
@@ -1297,7 +1297,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Un país exporta materias primas e importa productos manufacturados. ¿Qué análisis permite comprender mejor esa relación?",
+    "question": "En varios corregimientos, jóvenes migran por la limitada oferta educativa y laboral. ¿Qué respuesta territorial es más integral?",
     "options": [
       {
         "letter": "A",
@@ -1331,7 +1331,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Una autoridad local toma una decisión que afecta a un grupo minoritario sin escucharlo. ¿Qué principio debe orientar la revisión?",
+    "question": "Un gobierno local diseña una medida que afecta a un grupo con poca representación. ¿Qué principio debe respetar?",
     "options": [
       {
         "letter": "A",
@@ -1365,7 +1365,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
     "stimulus": "",
-    "question": "Una persona considera vulnerado un derecho fundamental y no encuentra otro medio eficaz de protección inmediata. ¿Qué mecanismo puede solicitar?",
+    "question": "Un ciudadano necesita protección judicial de un derecho fundamental frente a una actuación de una autoridad. ¿Qué mecanismo puede invocar?",
     "options": [
       {
         "letter": "A",
@@ -1399,7 +1399,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Análisis de perspectivas",
     "stimulus": "",
-    "question": "Una comunidad busca que la ciudadanía vote sobre un asunto de interés general. ¿Qué mecanismo corresponde?",
+    "question": "El concejo municipal promueve que la ciudadanía se pronuncie mediante votación sobre un asunto público. ¿Qué mecanismo puede convocarse?",
     "options": [
       {
         "letter": "A",
@@ -1433,7 +1433,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Un programa económico aumenta el empleo, pero concentra sus beneficios en una sola zona. ¿Qué indicador complementario es importante revisar?",
+    "question": "Una política económica mejora el promedio de ingresos, pero algunos sectores siguen rezagados. ¿Qué indicador complementario conviene revisar?",
     "options": [
       {
         "letter": "A",
@@ -1467,7 +1467,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Al estudiar un proceso histórico, una carta personal y un registro oficial ofrecen versiones diferentes. ¿Qué debe hacer el investigador?",
+    "question": "Al estudiar un acontecimiento histórico, ¿qué criterios ayudan a valorar fuentes que presentan perspectivas opuestas?",
     "options": [
       {
         "letter": "A",
@@ -1501,7 +1501,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Dos sectores disputan el uso de un espacio público. ¿Qué procedimiento facilita un acuerdo legítimo?",
+    "question": "Organizaciones vecinales discrepan sobre el cuidado de un parque. ¿Qué procedimiento democrático permite tramitar el conflicto?",
     "options": [
       {
         "letter": "A",
@@ -1535,7 +1535,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento social",
     "stimulus": "",
-    "question": "Una obra de infraestructura puede afectar un ecosistema y generar empleo. ¿Qué decisión pública es más responsable?",
+    "question": "Una obra pública ofrece beneficios económicos y posibles impactos ambientales. ¿Qué criterio debe guiar la decisión?",
     "options": [
       {
         "letter": "A",
@@ -1569,7 +1569,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Análisis de perspectivas",
     "stimulus": "",
-    "question": "Una región rural pierde población joven porque hay pocas oportunidades educativas y laborales. ¿Qué enfoque aborda mejor el problema?",
+    "question": "Un municipio protege las expresiones culturales de comunidades diversas. ¿Qué valor democrático promueve?",
     "options": [
       {
         "letter": "A",
@@ -1603,7 +1603,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Pensamiento sistémico",
     "stimulus": "",
-    "question": "Una política pública reconoce las lenguas y prácticas de comunidades indígenas. ¿Qué principio fortalece?",
+    "question": "Circula una noticia con datos no confirmados sobre una elección. ¿Qué conducta demuestra ciudadanía digital crítica?",
     "options": [
       {
         "letter": "A",
@@ -1637,7 +1637,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Constitución y ciudadanía",
     "stimulus": "",
-    "question": "Una noticia presenta una cifra sin indicar fuente ni fecha. ¿Qué acción ciudadana es más adecuada?",
+    "question": "Un territorio exporta recursos naturales e importa productos con alto valor agregado. ¿Qué dimensión debe examinarse?",
     "options": [
       {
         "letter": "A",
@@ -1671,7 +1671,7 @@ window.EDUSABER_BANK_UNDECIMO_SOCIALES = [
     "area": "Sociales y Competencias Ciudadanas",
     "component": "Historia y territorio",
     "stimulus": "",
-    "question": "Un país exporta materias primas e importa productos manufacturados. ¿Qué análisis permite comprender mejor esa relación?",
+    "question": "Una zona rural enfrenta migración juvenil y reducción de servicios. ¿Qué política podría atender causas interrelacionadas?",
     "options": [
       {
         "letter": "A",
