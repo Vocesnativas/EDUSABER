@@ -803,7 +803,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "D",
-        "text": "22"
+        "text": "25"
       }
     ],
     "correct": "A",
@@ -829,7 +829,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "B",
-        "text": "12.56 cm²"
+        "text": "4 cm²"
       },
       {
         "letter": "C",
@@ -1177,7 +1177,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "D",
-        "text": "33"
+        "text": "37"
       }
     ],
     "correct": "B",
@@ -1551,7 +1551,7 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
       },
       {
         "letter": "D",
-        "text": "46"
+        "text": "51"
       }
     ],
     "correct": "C",
