@@ -797,10 +797,10 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "A",
     "explanation": "Correcta: Se suman las cinco calificaciones (20) y se divide entre 5.",
     "optionFeedback": [
-      "Correcta: Se suman las cinco calificaciones (20) y se divide entre 5.",
-      "La opción B (4,2) no coincide con el resultado correcto (4,0). Revisa el dato y la operación que exige el enunciado.",
-      "La opción C (5) no coincide con el resultado correcto (4,0). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (3) no coincide con el resultado correcto (4,0). Revisa el dato y la operación que exige el enunciado."
+      "Correcta: 3+4+5+4+4=20 y 20÷5=4,0.",
+      "4,2 resulta de una suma de 21; revisa la suma de las cinco calificaciones.",
+      "5 es la calificación más alta, no la media del conjunto.",
+      "3 es la calificación más baja, no la media."
     ],
     "competency": "Interpretación y representación"
   },
@@ -902,10 +902,10 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "A",
     "explanation": "Correcta: Al sumar las ecuaciones se obtiene 2x = 16, por lo que x = 8.",
     "optionFeedback": [
-      "Correcta: Al sumar las ecuaciones se obtiene 2x = 16, por lo que x = 8.",
-      "La opción B (4) no coincide con el resultado correcto (8). Revisa el dato y la operación que exige el enunciado.",
-      "La opción C (12) no coincide con el resultado correcto (8). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (7) no coincide con el resultado correcto (8). Revisa el dato y la operación que exige el enunciado."
+      "Correcta: al sumar las ecuaciones se elimina y: 2x=16, así que x=8.",
+      "Si x fuera 4, la primera ecuación exigiría y=8, pero 4−8 no es 4.",
+      "12 es el valor de x+y, no el valor de x por separado.",
+      "Con x=7, las ecuaciones no pueden cumplirse simultáneamente."
     ],
     "competency": "Interpretación y representación"
   },
@@ -1147,10 +1147,10 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "B",
     "explanation": "Correcta: La probabilidad corresponde a casos favorables sobre el total: 3 de 7.",
     "optionFeedback": [
-      "La opción A (4/7) no coincide con el resultado correcto (3/7). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: La probabilidad corresponde a casos favorables sobre el total: 3 de 7.",
-      "La opción C (1/7) no coincide con el resultado correcto (3/7). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (3/4) no coincide con el resultado correcto (3/7). Revisa el dato y la operación que exige el enunciado."
+      "4/7 corresponde a seleccionar una ficha azul; hay tres rojas entre siete fichas.",
+      "Correcta: hay 3 casos favorables de un total de 7 fichas, por lo que P(roja)=3/7.",
+      "1/7 cuenta un solo caso favorable, aunque hay tres fichas rojas.",
+      "3/4 usa las fichas azules como denominador y no el total de fichas."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1217,10 +1217,10 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "B",
     "explanation": "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
     "optionFeedback": [
-      "La opción A (33) no coincide con el resultado correcto (29). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: El término n se calcula con aₙ = a₁ + (n−1)d.",
-      "La opción C (25) no coincide con el resultado correcto (29). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (37) no coincide con el resultado correcto (29). Revisa el dato y la operación que exige el enunciado."
+      "33 corresponde a sumar siete incrementos después del primer término; solo hay seis intervalos entre el primero y el séptimo.",
+      "Correcta: a₇=5+(7−1)×4=5+24=29.",
+      "25 no incorpora los seis incrementos completos de cuatro unidades.",
+      "37 corresponde a 5+8×4, como si se avanzaran ocho posiciones."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1264,33 +1264,33 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "grade": "Undécimo",
     "area": "Matemáticas",
     "component": "Formulación y ejecución",
-    "stimulus": "SISTEMA DE DOS ECUACIONES | Distribución de cantidades\n\nEn un inventario se registran dos tipos de paquetes, representados por x e y. El total de paquetes es 14 y la diferencia entre los dos tipos es 4. Para conocer cuántos paquetes corresponden a x, se deben resolver simultáneamente las dos condiciones.",
-    "question": "En un sistema se cumple x + y = 14 y x − y = 4. ¿Cuál es el valor de x?",
+    "stimulus": "SISTEMA DE ECUACIONES | Dos relaciones entre cantidades\n\nEn una actividad de inventario, dos tipos de paquetes se representan con x e y. El registro indica que el doble de x más el triple de y suma 19 unidades, mientras que x supera a y en 2 unidades. Para determinar ambas cantidades, se deben combinar las dos relaciones y comprobar la pareja obtenida.",
+    "question": "Si 2x+3y=19 y x−y=2, ¿cuál es el valor de x?",
     "options": [
       {
         "letter": "A",
-        "text": "5"
+        "text": "4"
       },
       {
         "letter": "B",
-        "text": "9"
+        "text": "5"
       },
       {
         "letter": "C",
-        "text": "14"
+        "text": "6"
       },
       {
         "letter": "D",
-        "text": "8"
+        "text": "7"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Al sumar las ecuaciones se obtiene 2x = 18, por lo que x = 9.",
+    "explanation": "De x−y=2 se obtiene x=y+2. Al sustituir: 2(y+2)+3y=19; entonces 5y=15, y=3. Por tanto, x=5.",
     "optionFeedback": [
-      "La opción A (5) no coincide con el resultado correcto (9). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: Al sumar las ecuaciones se obtiene 2x = 18, por lo que x = 9.",
-      "La opción C (14) no coincide con el resultado correcto (9). Revisa el dato y la operación que exige el enunciado.",
-      "La opción D (8) no coincide con el resultado correcto (9). Revisa el dato y la operación que exige el enunciado."
+      "Si x=4, la segunda ecuación exige y=2, pero 2(4)+3(2)=14, no 19.",
+      "Correcta: al sustituir x=y+2 en la primera ecuación se obtiene y=3 y x=5.",
+      "Si x=6, la segunda ecuación exige y=4; al sustituir, el lado izquierdo sería 24.",
+      "Si x=7, la segunda ecuación exige y=5; al sustituir, el lado izquierdo sería 29."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1392,10 +1392,10 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "C",
     "explanation": "Correcta: Se sustituye x por 6: 4 × 6 + 5 = 29.",
     "optionFeedback": [
-      "La opción A (33) no coincide con el resultado correcto (29). Revisa el dato y la operación que exige el enunciado.",
-      "La opción B (19) no coincide con el resultado correcto (29). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: Se sustituye x por 6: 4 × 6 + 5 = 29.",
-      "La opción D (15) no coincide con el resultado correcto (29). Revisa el dato y la operación que exige el enunciado."
+      "Al sustituir x=6, se obtiene 4×6+5=29, no 33.",
+      "19 resulta de usar 4×(6−?); no se obtiene al sustituir correctamente en la función.",
+      "Correcta: f(6)=4×6+5=24+5=29.",
+      "15 omite el factor 4 aplicado a x y no evalúa la expresión completa."
     ],
     "competency": "Formulación y ejecución"
   },
@@ -1462,10 +1462,10 @@ window.EDUSABER_BANK_UNDECIMO_MATEMATICAS = [
     "correct": "C",
     "explanation": "Correcta: Se aplica crecimiento exponencial: 300 × 2^4 = 4800.",
     "optionFeedback": [
-      "La opción A (1200) no coincide con el resultado correcto (4800). Revisa el dato y la operación que exige el enunciado.",
-      "La opción B (2400) no coincide con el resultado correcto (4800). Revisa el dato y la operación que exige el enunciado.",
-      "Correcta: Se aplica crecimiento exponencial: 300 × 2^4 = 4800.",
-      "La opción D (5100) no coincide con el resultado correcto (4800). Revisa el dato y la operación que exige el enunciado."
+      "Después de una hora hay 600; después de cuatro, el factor 2 se aplica cuatro veces.",
+      "Después de tres horas hay 2.400; falta una duplicación más.",
+      "Correcta: 300×2⁴=300×16=4.800.",
+      "5.100 no se obtiene al aplicar cuatro duplicaciones sucesivas."
     ],
     "competency": "Formulación y ejecución"
   },
