@@ -957,7 +957,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Entorno físico y vivo",
     "stimulus": "",
-    "question": "In a population of bacteria exposed to antibiotics, resistant individuals survive and reproduce more often. Which process explains the change?",
+    "question": "In a genetic cross Bb × Bb, what is the probability of offspring having genotype bb?",
     "options": [
       {
         "letter": "A",
@@ -1195,7 +1195,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
     "stimulus": "",
-    "question": "En una población de insectos, los individuos mejor adaptados al ambiente dejan más descendencia. ¿Qué proceso explica el cambio de frecuencia de rasgos?",
+    "question": "In a population of bacteria exposed to antibiotics, resistant individuals survive and reproduce more often. Which process explains the change?",
     "options": [
       {
         "letter": "A",
@@ -1203,7 +1203,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "Selección natural."
+        "text": "Natural selection."
       },
       {
         "letter": "C",
@@ -1215,10 +1215,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La selección natural favorece rasgos heredables que aumentan el éxito reproductivo en un ambiente.",
+    "explanation": "Natural selection increases the frequency of heritable traits that improve survival and reproduction in a given environment.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La selección natural favorece rasgos heredables que aumentan el éxito reproductivo en un ambiente.",
+      "Correcta: Natural selection increases the frequency of heritable traits that improve survival and reproduction in a given environment.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1229,7 +1229,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
     "stimulus": "",
-    "question": "El aumento de gases de efecto invernadero produce principalmente:",
+    "question": "An increase in atmospheric methane can contribute to global warming mainly because it:",
     "options": [
       {
         "letter": "A",
@@ -1237,7 +1237,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "Mayor retención de radiación infrarroja en el sistema climático."
+        "text": "Increases the atmosphere's retention of infrared energy."
       },
       {
         "letter": "C",
@@ -1249,10 +1249,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Estos gases absorben y reemiten radiación infrarroja, alterando el balance energético.",
+    "explanation": "Methane is a greenhouse gas that absorbs and re-emits infrared radiation.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Estos gases absorben y reemiten radiación infrarroja, alterando el balance energético.",
+      "Correcta: Methane is a greenhouse gas that absorbs and re-emits infrared radiation.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1263,30 +1263,30 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Indagación",
     "stimulus": "",
-    "question": "En una población, una enfermedad afecta a 30 de 300 personas. ¿Cuál es la proporción de personas afectadas?",
+    "question": "In a town, 45 of 300 people surveyed reported a particular condition. What percentage does this represent?",
     "options": [
       {
         "letter": "A",
-        "text": "1 %"
+        "text": "5 %"
       },
       {
         "letter": "B",
-        "text": "10 %"
+        "text": "15 %"
       },
       {
         "letter": "C",
-        "text": "30 %"
+        "text": "10 %"
       },
       {
         "letter": "D",
-        "text": "90 %"
+        "text": "25 %"
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: La proporción es 30/300 × 100 = 10 %.",
+    "explanation": "45 ÷ 300 × 100 = 15 %.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La proporción es 30/300 × 100 = 10 %.",
+      "Correcta: 45 ÷ 300 × 100 = 15 %.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1297,7 +1297,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Entorno físico y vivo",
     "stimulus": "",
-    "question": "Una cadena alimentaria pierde gran parte de sus productores. ¿Qué consecuencia es más probable?",
+    "question": "In an aquatic ecosystem, a large decline in phytoplankton would most directly affect the food web by:",
     "options": [
       {
         "letter": "A",
@@ -1305,7 +1305,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "B",
-        "text": "Disminuye la energía disponible para los niveles tróficos superiores."
+        "text": "Reducing the energy available to organisms at higher trophic levels."
       },
       {
         "letter": "C",
@@ -1317,10 +1317,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "B",
-    "explanation": "Correcta: Los productores captan energía y sostienen las redes tróficas; su reducción afecta a los consumidores.",
+    "explanation": "Phytoplankton are primary producers that support many aquatic food webs.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Los productores captan energía y sostienen las redes tróficas; su reducción afecta a los consumidores.",
+      "Correcta: Phytoplankton are primary producers that support many aquatic food webs.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
@@ -1331,7 +1331,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ciencia, tecnología y sociedad",
     "stimulus": "",
-    "question": "In a dry environment, plants with inherited traits that reduce water loss leave more offspring. Which process explains this pattern?",
+    "question": "In a cross Tt × Tt, what proportion of offspring is expected to have genotype tt?",
     "options": [
       {
         "letter": "A",
@@ -1569,7 +1569,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Explicación de fenómenos",
     "stimulus": "",
-    "question": "En una población de insectos, los individuos mejor adaptados al ambiente dejan más descendencia. ¿Qué proceso explica el cambio de frecuencia de rasgos?",
+    "question": "In a dry environment, plants with inherited traits that reduce water loss leave more offspring. Which process explains this pattern?",
     "options": [
       {
         "letter": "A",
@@ -1581,7 +1581,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "Selección natural."
+        "text": "Natural selection."
       },
       {
         "letter": "D",
@@ -1589,11 +1589,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: La selección natural favorece rasgos heredables que aumentan el éxito reproductivo en un ambiente.",
+    "explanation": "Natural selection favors heritable traits that improve reproductive success under environmental conditions.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La selección natural favorece rasgos heredables que aumentan el éxito reproductivo en un ambiente.",
+      "Correcta: Natural selection favors heritable traits that improve reproductive success under environmental conditions.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1603,7 +1603,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Indagación",
     "stimulus": "",
-    "question": "El aumento de gases de efecto invernadero produce principalmente:",
+    "question": "Higher concentrations of carbon dioxide affect Earth's energy balance because this gas:",
     "options": [
       {
         "letter": "A",
@@ -1615,7 +1615,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "Mayor retención de radiación infrarroja en el sistema climático."
+        "text": "Absorbs and re-emits part of the outgoing infrared radiation."
       },
       {
         "letter": "D",
@@ -1623,11 +1623,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: Estos gases absorben y reemiten radiación infrarroja, alterando el balance energético.",
+    "explanation": "Carbon dioxide is a greenhouse gas that influences the retention of heat in the climate system.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Estos gases absorben y reemiten radiación infrarroja, alterando el balance energético.",
+      "Correcta: Carbon dioxide is a greenhouse gas that influences the retention of heat in the climate system.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1637,31 +1637,31 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Entorno físico y vivo",
     "stimulus": "",
-    "question": "En una población, una enfermedad afecta a 30 de 300 personas. ¿Cuál es la proporción de personas afectadas?",
+    "question": "In a sample of 400 people, 80 reported a particular condition. What proportion of the sample is affected?",
     "options": [
       {
         "letter": "A",
-        "text": "1 %"
-      },
-      {
-        "letter": "B",
-        "text": "30 %"
-      },
-      {
-        "letter": "C",
         "text": "10 %"
       },
       {
+        "letter": "B",
+        "text": "15 %"
+      },
+      {
+        "letter": "C",
+        "text": "20 %"
+      },
+      {
         "letter": "D",
-        "text": "90 %"
+        "text": "25 %"
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: La proporción es 30/300 × 100 = 10 %.",
+    "explanation": "80 ÷ 400 × 100 = 20 %.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: La proporción es 30/300 × 100 = 10 %.",
+      "Correcta: 80 ÷ 400 × 100 = 20 %.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   },
@@ -1671,7 +1671,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "area": "Ciencias Naturales",
     "component": "Ciencia, tecnología y sociedad",
     "stimulus": "",
-    "question": "Una cadena alimentaria pierde gran parte de sus productores. ¿Qué consecuencia es más probable?",
+    "question": "If grasses and other producers decline sharply in a grassland, what is a likely consequence?",
     "options": [
       {
         "letter": "A",
@@ -1683,7 +1683,7 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       },
       {
         "letter": "C",
-        "text": "Disminuye la energía disponible para los niveles tróficos superiores."
+        "text": "Less energy becomes available to herbivores and higher trophic levels."
       },
       {
         "letter": "D",
@@ -1691,11 +1691,11 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: Los productores captan energía y sostienen las redes tróficas; su reducción afecta a los consumidores.",
+    "explanation": "Producers capture energy and form the base of the food web; their decline affects consumers.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
-      "Correcta: Los productores captan energía y sostienen las redes tróficas; su reducción afecta a los consumidores.",
+      "Correcta: Producers capture energy and form the base of the food web; their decline affects consumers.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
     ]
   }
