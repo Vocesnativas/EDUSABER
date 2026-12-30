@@ -47,5 +47,5 @@ function renderQuestion(key,q,index){const card=document.createElement('div');ca
 function startSession(key){const bank=bankMap[key],list=document.getElementById(key).querySelector('.question-list');if(!Array.isArray(bank)||bank.length!==50){list.textContent='No fue posible cargar el banco de 50 preguntas. Actualiza la página.';return;}const selected=shuffle(bank).slice(0,10).map(q=>({...q,answerKey:q.correctAnswer||q.correct,done:false,isCorrect:false}));state[key]={questions:selected,score:0,saved:false};list.replaceChildren();selected.forEach((q,i)=>list.appendChild(renderQuestion(key,q,i)));document.getElementById('result').style.display='none';document.getElementById('counter').textContent='Respuestas correctas: 0 de 10 · Respondidas: 0 de 10';document.getElementById('progress').style.width='0%';}
 tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(t=>t.classList.toggle('active',t===tab));lessons.forEach(l=>l.classList.toggle('active',l.id===tab.dataset.tab));const key=tab.dataset.tab;if(!state[key])startSession(key);else updateDisplay(key);}));
 startSession('lectura');showStats();
-
+</script>
 </body></html>
