@@ -39,7 +39,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "En una columna sobre transporte sostenible, la autora plantea una postura, aporta datos de movilidad y luego responde a quienes consideran que la propuesta es demasiado costosa. El texto desarrolla las razones en ese orden.",
+    "stimulus": "COLUMNA | Transporte que conecte, no que divida\n\nUna ciudad que busca reducir los tiempos de desplazamiento debe ampliar su red de transporte sostenible. Los trayectos en bicicleta pueden aliviar la congestión en recorridos cortos y conectar barrios con estaciones y centros educativos. Un estudio local de movilidad señala que buena parte de los viajes diarios no supera los cinco kilómetros.\n\nAlgunos lectores objetan que construir ciclorrutas exige una inversión elevada y que no todos los sectores cuentan con vías adecuadas. La objeción merece atención: una red fragmentada puede ser poco útil y la infraestructura debe planearse con criterios de seguridad. Sin embargo, el costo inicial debe compararse con los beneficios de movilidad, salud y calidad del aire a largo plazo.\n\nLa propuesta, por tanto, no consiste en construir tramos aislados, sino en diseñar una red conectada y segura, acompañada de evaluación periódica.",
     "question": "Un autor presenta una tesis, aporta datos y responde a una objeción. ¿Qué estructura predomina?",
     "options": [
       {
@@ -109,7 +109,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Análisis de argumentos",
-    "stimulus": "Un editorial propone ampliar las ciclorrutas de una ciudad. Sostiene que pueden reducir emisiones y facilitar el desplazamiento entre barrios residenciales y centros educativos.",
+    "stimulus": "EDITORIAL | Calles para todos\n\nAmpliar las ciclorrutas debe ser una prioridad de la política urbana. En varios sectores, los desplazamientos cortos se realizan en vehículos particulares, lo que aumenta la congestión y las emisiones. Una red continua permitiría conectar barrios residenciales con colegios, bibliotecas y zonas de empleo.\n\nLa medida no resolverá por sí sola todos los problemas de movilidad. Requiere mantenimiento, señalización y rutas que protejan a quienes se desplazan en bicicleta. También debe integrarse con el transporte público para que las personas puedan combinar distintos medios de viaje.\n\nLa ciudad debe invertir en una infraestructura que ofrezca alternativas seguras y reduzca la dependencia del automóvil en los trayectos cotidianos.",
     "question": "Un editorial sostiene que deben ampliarse las ciclorrutas porque reducen emisiones y conectan barrios con centros de estudio. ¿Cuál es su tesis?",
     "options": [
       {
@@ -179,7 +179,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "En un artículo sobre una nueva norma, el periodista entrevista únicamente a funcionarios que la respaldan. No incluye las observaciones de ciudadanos, especialistas ni sectores afectados.",
+    "stimulus": "NOTA DE ANÁLISIS | Una norma bajo distintas miradas\n\nUn artículo sobre una nueva norma de espacio público recoge tres entrevistas: la primera, a un funcionario que participó en su diseño; la segunda, a una funcionaria encargada de aplicarla; y la tercera, al vocero de una entidad que respalda la medida. Los tres consideran que la norma mejorará el orden de la ciudad.\n\nEl artículo no consulta a vendedores informales, residentes de los sectores donde se aplicará, especialistas independientes ni organizaciones que han expresado reparos. Tampoco incluye datos sobre los efectos que tuvo una regulación semejante en otra ciudad.\n\nLa coincidencia de las fuentes citadas no permite concluir que exista acuerdo general. Para valorar el alcance de la norma, el lector necesita reconocer qué voces aparecen y cuáles quedaron por fuera.",
     "question": "Un artículo cita solo a quienes apoyan una medida y omite a quienes la cuestionan. ¿Cuál es su limitación?",
     "options": [
       {
@@ -214,7 +214,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Sentido global",
-    "stimulus": "Un gráfico muestra que las ventas de una tienda aumentaron durante tres meses, periodo en el que también se difundió una campaña publicitaria. El informe no examina cambios de precios, temporadas ni disponibilidad de productos.",
+    "stimulus": "REPORTE COMERCIAL | Variación de ventas\n\nUna tienda registró un aumento de ventas durante tres meses consecutivos. En el mismo periodo difundió una campaña publicitaria en redes sociales y el informe atribuye a esa campaña el crecimiento observado.\n\nEl documento, sin embargo, no compara las ventas con las del mismo periodo del año anterior. Tampoco examina si hubo descuentos, cambios en los precios, temporadas de mayor consumo o una ampliación del inventario. La gráfica muestra que dos hechos ocurrieron al mismo tiempo, pero no permite determinar por sí sola cuál explica el aumento.\n\nPara sostener la conclusión sería necesario estudiar otras variables y reunir información que permita evaluar la influencia de la campaña.",
     "question": "Un gráfico muestra que las ventas aumentaron durante tres meses y el autor atribuye el cambio a la publicidad sin estudiar otros factores. ¿Qué evaluación es adecuada?",
     "options": [
       {
@@ -249,7 +249,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "En un ensayo sobre historia, la autora sostiene que los recuerdos compartidos por una sociedad cambian con las preguntas y experiencias de cada generación. Por eso distingue entre el pasado y las interpretaciones que se hacen de él.",
+    "stimulus": "ENSAYO | Recordar también es interpretar\n\nLa memoria colectiva no funciona como un archivo que conserva intactos todos los acontecimientos. Cada generación vuelve sobre el pasado desde preguntas distintas: aquello que una comunidad consideró secundario puede adquirir importancia cuando cambian sus preocupaciones o cuando aparecen nuevos testimonios.\n\nEsto no significa que los hechos puedan modificarse a voluntad. Significa que las sociedades seleccionan, organizan y discuten sus recuerdos. Los archivos, los relatos familiares, los monumentos y las conmemoraciones ofrecen huellas que pueden ser examinadas y puestas en diálogo.\n\nPor eso, estudiar la memoria exige distinguir entre lo ocurrido y las interpretaciones que, en diferentes momentos, se construyen sobre ello.",
     "question": "En un ensayo se afirma: “La memoria colectiva no es una copia exacta del pasado, sino una interpretación que cada generación revisa”. ¿Qué idea desarrolla la frase?",
     "options": [
       {
