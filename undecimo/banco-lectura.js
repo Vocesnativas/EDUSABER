@@ -31,7 +31,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: la comparación permite valorar el cambio y reducir explicaciones alternativas.",
       "Una opinión aislada no basta como evidencia.",
       "Las reuniones describen actividades, no resultados."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-02",
@@ -65,7 +66,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "No describe características de un espacio.",
       "Correcta: presenta una postura, la sustenta y responde una objeción.",
       "No ofrece instrucciones."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-03",
@@ -99,7 +101,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: sin muestra y método no se puede juzgar la representatividad.",
       "Las imágenes no permiten evaluar la muestra.",
       "El logotipo no determina la validez estadística."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-04",
@@ -133,7 +136,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: esa es la propuesta que se sustenta.",
       "No se propone trasladar instituciones.",
       "No afirma que todos usen bicicleta."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-05",
@@ -167,7 +171,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "El diseñador no aporta ese dato.",
       "Correcta: los grupos revelan diferencias que el promedio puede ocultar.",
       "La fecha sola no permite analizar desigualdad."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-06",
@@ -201,7 +206,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "La omisión no prueba que todo sea falso.",
       "Los testimonios pueden aportar evidencia contextualizada.",
       "No se puede afirmar unanimidad."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-07",
@@ -235,7 +241,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: precios, temporadas u otras variables también pueden explicar el aumento.",
       "Es una generalización injustificada.",
       "Los gráficos aportan evidencia si se interpretan correctamente."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-08",
@@ -269,7 +276,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: señala que la memoria se revisa entre generaciones.",
       "No afirma un desconocimiento total.",
       "No descarta los recuerdos individuales."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-09",
@@ -303,7 +311,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "No se comparan personajes.",
       "No hay instrucciones culinarias.",
       "Las partes se conectan por un mismo problema."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-10",
@@ -337,7 +346,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: reconoce una dificultad y contrapone una razón favorable.",
       "No introduce una consecuencia.",
       "No presenta un ejemplo."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-11",
@@ -371,7 +381,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "La extensión de la oración no determina la validez.",
       "Las cifras pueden respaldar argumentos si están contextualizadas.",
       "La ubicación no es el problema principal."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-12",
@@ -405,7 +416,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: crea ritmo y refuerza el sentido de regreso.",
       "No hay oposición lógica.",
       "No se ofrece una definición científica."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-13",
@@ -439,7 +451,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: la selección y el tamaño pueden sesgar la conclusión.",
       "El resultado sí registra algunas respuestas favorables.",
       "El tamaño de la muestra es relevante."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-14",
@@ -473,7 +486,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: comparar enfoques permite reconocer énfasis e intereses.",
       "Los textos pueden tener intenciones diferentes.",
       "Precisamente pueden compararse sus selecciones y argumentos."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-15",
@@ -507,7 +521,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: presenta primero el desenlace y vuelve a hechos previos.",
       "No se limita a describir un lugar.",
       "La estructura descrita es narrativa."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-16",
@@ -541,7 +556,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "No aporta resultados experimentales.",
       "No define un concepto.",
       "No presenta estadísticas ni refuta una postura."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-17",
@@ -575,7 +591,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "La conexión visual indica relación.",
       "No se comparan tamaños.",
       "La relación representa un proceso, no solo una opinión."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-18",
@@ -609,7 +626,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-19",
@@ -643,7 +661,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-20",
@@ -677,7 +696,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-21",
@@ -711,7 +731,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-22",
@@ -745,7 +766,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-23",
@@ -779,7 +801,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-24",
@@ -813,7 +836,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-25",
@@ -847,7 +871,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-26",
@@ -881,7 +906,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-27",
@@ -915,7 +941,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-28",
@@ -949,7 +976,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-29",
@@ -983,7 +1011,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: Comparar mediciones equivalentes permite valorar cambios y evitar confundir actividades con resultados.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-30",
@@ -1017,7 +1046,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: Responder una objeción permite mostrar que la tesis fue examinada frente a otra perspectiva.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-31",
@@ -1051,7 +1081,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: La correlación no basta para establecer causalidad; se deben estudiar otras variables y mecanismos.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-32",
@@ -1085,7 +1116,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: «Sin embargo» introduce una oposición o matiz frente a la idea anterior.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-33",
@@ -1119,7 +1151,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: Conocer origen y método de los datos permite valorar su verificabilidad y credibilidad.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-34",
@@ -1153,7 +1186,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: La estructura avanza desde la situación problemática hacia sus causas y alternativas.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-35",
@@ -1187,7 +1221,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: El grupo consultado no necesariamente representa a quienes no usan la aplicación.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-36",
@@ -1221,7 +1256,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: La expresión remite a un elemento ya mencionado y evita repetirlo literalmente.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-37",
@@ -1255,7 +1291,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: La evidencia debe poder examinarse y contrastarse, mientras la opinión expresa una valoración.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-38",
@@ -1289,7 +1326,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: La lectura crítica contrasta las condiciones de producción y los soportes de cada fuente.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-39",
@@ -1323,7 +1361,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Correcta: Los ejemplos hacen más concreta una idea y permiten comprender su alcance.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-40",
@@ -1357,7 +1396,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Comparar mediciones equivalentes permite valorar cambios y evitar confundir actividades con resultados.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-41",
@@ -1391,7 +1431,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Responder una objeción permite mostrar que la tesis fue examinada frente a otra perspectiva.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-42",
@@ -1425,7 +1466,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La correlación no basta para establecer causalidad; se deben estudiar otras variables y mecanismos.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-43",
@@ -1453,13 +1495,14 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       }
     ],
     "correct": "C",
-    "explanation": "Correcta: «Sin embargo» introduce una oposición o matiz frente a la idea anterior.",
+    "explanation": "Correcta: «aun así» introduce una concesión; indica que la postura se mantiene a pesar de la objeción presentada.",
     "optionFeedback": [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: «Sin embargo» introduce una oposición o matiz frente a la idea anterior.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-44",
@@ -1493,7 +1536,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Conocer origen y método de los datos permite valorar su verificabilidad y credibilidad.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-45",
@@ -1527,7 +1571,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La estructura avanza desde la situación problemática hacia sus causas y alternativas.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-46",
@@ -1561,7 +1606,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: El grupo consultado no necesariamente representa a quienes no usan la aplicación.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-47",
@@ -1595,7 +1641,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La expresión remite a un elemento ya mencionado y evita repetirlo literalmente.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Contenidos locales"
   },
   {
     "id": "D11-LE-48",
@@ -1629,7 +1676,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La evidencia debe poder examinarse y contrastarse, mientras la opinión expresa una valoración.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Reflexión y evaluación"
   },
   {
     "id": "D11-LE-49",
@@ -1663,7 +1711,8 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: La lectura crítica contrasta las condiciones de producción y los soportes de cada fuente.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   },
   {
     "id": "D11-LE-50",
@@ -1697,6 +1746,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado.",
       "Correcta: Los ejemplos hacen más concreta una idea y permiten comprender su alcance.",
       "Esta alternativa no responde correctamente a lo que plantea la situación. Revisa los datos y el concepto evaluado."
-    ]
+    ],
+    "competency": "Sentido global"
   }
 ];
