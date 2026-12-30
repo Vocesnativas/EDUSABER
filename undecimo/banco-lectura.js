@@ -4,7 +4,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Comprensión local",
-    "stimulus": "En un municipio, la alcaldía informa que un programa de acompañamiento escolar habría reducido la deserción. Para sustentar el anuncio, publica fotografías de las actividades y testimonios de sus organizadores, pero no presenta resultados comparables.",
+    "stimulus": "INFORME DE SEGUIMIENTO | Programa «Acompañar para permanecer»\n\nLa alcaldía anunció que el programa de tutorías y orientación familiar habría reducido la deserción escolar. Durante el año se realizaron encuentros con estudiantes, visitas a hogares y jornadas de apoyo académico. El informe institucional incluye fotografías de esas actividades y declaraciones de los coordinadores.\n\nSin embargo, el documento no presenta las tasas de deserción de los periodos anteriores ni compara los resultados con los de instituciones de características semejantes que no participaron en el programa. Tampoco explica si durante ese año cambiaron las condiciones económicas de las familias o la matrícula total del municipio.\n\nEl informe permite conocer qué actividades se realizaron, pero la afirmación sobre la reducción de la deserción requiere evidencias que permitan examinar los cambios y otras posibles explicaciones.",
     "question": "Una alcaldía afirma que un programa redujo la deserción escolar. ¿Qué evidencia permite evaluar mejor esa afirmación?",
     "options": [
       {
@@ -74,7 +74,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Reflexión y evaluación",
-    "stimulus": "Una infografía escolar afirma que el 78 % de los jóvenes prefiere estudiar con recursos digitales. No informa cuántas personas participaron, cómo fueron seleccionadas ni cuándo se realizó la consulta.",
+    "stimulus": "INFOGRAFÍA | ¿Cómo estudian los jóvenes?\n\nResultado destacado: «El 78 % de los jóvenes prefiere estudiar con recursos digitales».\n\nLa pieza presenta un círculo dividido en dos colores y varios íconos de computadores y teléfonos. En la parte inferior aparece el mensaje: «La educación del futuro ya está aquí». No obstante, la infografía no indica cuántas personas respondieron, sus edades, los lugares donde fueron consultadas, la fecha del estudio ni el procedimiento utilizado para seleccionar a los participantes.\n\nEl porcentaje aparece como una cifra precisa, pero la ausencia de información metodológica impide establecer a qué población representa y en qué condiciones se obtuvo.",
     "question": "Una infografía presenta porcentajes sin indicar muestra ni método de selección. ¿Qué debe cuestionarse?",
     "options": [
       {
@@ -144,7 +144,7 @@ window.EDUSABER_BANK_UNDECIMO_LECTURA = [
     "grade": "Undécimo",
     "area": "Lectura Crítica",
     "component": "Evaluación de fuentes",
-    "stimulus": "Un informe compara los ingresos promedio de dos municipios y concluye que sus habitantes tienen condiciones económicas similares. No muestra cómo se distribuyen los ingresos entre los distintos grupos de población.",
+    "stimulus": "BOLETÍN ECONÓMICO | Comparación de dos municipios\n\nEl informe presenta el ingreso mensual promedio de los municipios A y B. Según la tabla, ambos registran un promedio de 1.800.000 pesos. A partir de ese dato, el documento afirma que sus habitantes tienen condiciones económicas similares.\n\nEn una nota metodológica se aclara que el promedio reúne los ingresos de todas las personas encuestadas. Sin embargo, no se muestran rangos de ingreso, porcentajes por nivel socioeconómico ni diferencias entre zonas urbanas y rurales. Tampoco se informa qué proporción de los ingresos se concentra en los grupos con mayores recursos.\n\nPor ello, el promedio permite comparar una medida general, pero no describe por sí solo cómo se distribuyen los ingresos entre la población.",
     "question": "Un informe compara dos municipios y solo presenta el ingreso promedio. ¿Qué dato adicional permite estudiar mejor la desigualdad?",
     "options": [
       {
