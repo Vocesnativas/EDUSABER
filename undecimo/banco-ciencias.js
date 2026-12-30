@@ -482,10 +482,10 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "correct": "A",
     "explanation": "Un pH menor que 7 indica una solución ácida; por tanto, un valor de 4 corresponde a una muestra ácida.",
     "optionFeedback": [
-      "Correcta: Un pH menor que 7 indica una solución ácida; por tanto, un valor de 4 corresponde a una muestra ácida.",
-      "La opción B no explica correctamente la situación: Neutra.",
-      "La opción C no explica correctamente la situación: Básica.",
-      "La opción D no explica correctamente la situación: No puede clasificarse sin conocer su color."
+      "Correcta: pH=4 está por debajo de 7; la muestra es ácida.",
+      "Una solución neutra tiene pH cercano a 7, no 4.",
+      "Una solución básica presenta pH superior a 7; el dato medido está por debajo.",
+      "El pH permite clasificar la acidez sin necesitar el color de la muestra."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -529,33 +529,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "IDENTIFICACIÓN DE UN MATERIAL | Cálculo de densidad\n\nUna pieza sólida tiene una masa de 54 gramos y ocupa un volumen de 20 centímetros cúbicos. Para orientar su identificación, un grupo de laboratorio calcula la densidad y luego compara el resultado con valores de referencia de materiales conocidos, medidos en condiciones semejantes.",
-    "question": "¿Qué densidad tiene la pieza?",
+    "stimulus": "PRESIÓN EN UN LÍQUIDO | Profundidad de una piscina\n\nUn sensor se instala a 2 metros por debajo de la superficie de una piscina. Para estimar la presión hidrostática debida al agua, se considera una densidad de 1.000 kg/m³ y una aceleración gravitatoria de 10 m/s². Se ignoran la presión atmosférica y otros efectos, por lo que se calcula únicamente la presión ejercida por la columna de agua.",
+    "question": "¿Cuál es la presión hidrostática aproximada a esa profundidad?",
     "options": [
       {
         "letter": "A",
-        "text": "2,7 g/cm³, que puede compararse con valores de referencia."
+        "text": "2.000 Pa"
       },
       {
         "letter": "B",
-        "text": "74 g/cm³, obtenida al sumar masa y volumen."
+        "text": "10.000 Pa"
       },
       {
         "letter": "C",
-        "text": "34 g/cm³, obtenida al restar el volumen de la masa."
+        "text": "20.000 Pa"
       },
       {
         "letter": "D",
-        "text": "20 g/cm³, igual al valor del volumen."
+        "text": "40.000 Pa"
       }
     ],
-    "correct": "A",
-    "explanation": "La densidad es masa/volumen: 54 g÷20 cm³=2,7 g/cm³. La comparación con referencias puede orientar la identificación, aunque no basta por sí sola para confirmar la composición.",
+    "correct": "C",
+    "explanation": "La presión hidrostática es p=ρgh. Al sustituir: 1.000×10×2=20.000 Pa.",
     "optionFeedback": [
-      "Correcta: La densidad es masa/volumen: 54 g÷20 cm³=2,7 g/cm³. La comparación con referencias puede orientar la identificación, aunque no basta por sí sola para confirmar la composición.",
-      "La opción B no explica correctamente la situación: 74 g/cm³, obtenida al sumar masa y volumen.",
-      "La opción C no explica correctamente la situación: 34 g/cm³, obtenida al restar el volumen de la masa.",
-      "La opción D no explica correctamente la situación: 20 g/cm³, igual al valor del volumen."
+      "2.000 Pa resulta de usar una profundidad diez veces menor que la indicada.",
+      "10.000 Pa omite el factor de profundidad de 2 metros.",
+      "Correcta: p=ρgh=1.000×10×2=20.000 pascales.",
+      "40.000 Pa duplica la presión calculada para los 2 metros de profundidad."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -669,33 +669,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "QUÍMICA DE SOLUCIONES | Clasificación del pH\n\nEn el análisis de una muestra de agua se obtiene un pH de 3. El equipo compara el valor con la escala habitual: las soluciones con pH inferior a 7 son ácidas, las cercanas a 7 son neutras y las superiores a 7 son básicas. Se solicita clasificar la muestra sin inferir otras propiedades que no fueron medidas.",
-    "question": "¿Cómo se clasifica la solución?",
+    "stimulus": "ESCALA DE pH | Comparación de concentración de iones\n\nEn un laboratorio se comparan dos soluciones acuosas: la solución A tiene pH 3 y la solución B tiene pH 5. La escala de pH es logarítmica; una diferencia de una unidad representa un cambio de diez veces en la concentración de iones hidrógeno. El equipo necesita interpretar la diferencia entre ambas muestras.",
+    "question": "¿Cómo se compara la concentración de iones hidrógeno de la solución A con la de la solución B?",
     "options": [
       {
         "letter": "A",
-        "text": "Ácida."
+        "text": "La solución A tiene 2 veces más concentración."
       },
       {
         "letter": "B",
-        "text": "Neutra."
+        "text": "La solución A tiene 10 veces más concentración."
       },
       {
         "letter": "C",
-        "text": "Básica."
+        "text": "La solución A tiene 100 veces más concentración."
       },
       {
         "letter": "D",
-        "text": "Metálica."
+        "text": "Ambas tienen la misma concentración."
       }
     ],
-    "correct": "A",
-    "explanation": "Un pH de 3 es menor que 7; por tanto, la solución es ácida.",
+    "correct": "C",
+    "explanation": "La diferencia es de dos unidades de pH. Cada unidad representa un factor de 10, por lo que la diferencia es 10²=100. La solución de pH 3 tiene 100 veces más concentración de iones hidrógeno que la de pH 5.",
     "optionFeedback": [
-      "Correcta: Un pH de 3 es menor que 7; por tanto, la solución es ácida.",
-      "La opción B (Neutra.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción C (Básica.) no corresponde a la relación científica o al cálculo descrito en el enunciado.",
-      "La opción D (Metálica.) no corresponde a la relación científica o al cálculo descrito en el enunciado."
+      "Una unidad de pH representa un factor de 10; aquí la diferencia es de dos unidades.",
+      "10 veces correspondería a una diferencia de una unidad de pH.",
+      "Correcta: dos unidades de diferencia representan 10×10=100 veces más concentración de iones hidrógeno en la solución de pH 3.",
+      "Los valores de pH distintos indican concentraciones de iones hidrógeno diferentes."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1299,33 +1299,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "RESULTADOS DE UNA ENCUESTA | Cálculo porcentual\n\nEn una encuesta local participaron 300 personas y 45 indicaron utilizar transporte público todos los días. El equipo presenta el resultado como porcentaje de las personas encuestadas. No se afirma que la muestra represente automáticamente a toda la población del municipio.",
-    "question": "¿Qué porcentaje de las personas encuestadas reportó ese uso diario?",
+    "stimulus": "CONSERVACIÓN DE LA MASA | Reacción en un recipiente cerrado\n\nEn un experimento se mezclan 12 gramos de una sustancia A con 8 gramos de una sustancia B dentro de un recipiente hermético. Ambas reaccionan y forman productos nuevos. El recipiente permanece cerrado durante todo el proceso, de modo que no entra ni sale materia. Se aplica el principio de conservación de la masa.",
+    "question": "¿Cuál será la masa total de los productos al finalizar la reacción?",
     "options": [
       {
         "letter": "A",
-        "text": "5 %"
+        "text": "4 g"
       },
       {
         "letter": "B",
-        "text": "15 %"
+        "text": "12 g"
       },
       {
         "letter": "C",
-        "text": "10 %"
+        "text": "20 g"
       },
       {
         "letter": "D",
-        "text": "25 %"
+        "text": "96 g"
       }
     ],
-    "correct": "B",
-    "explanation": "45/300×100=15 %.",
+    "correct": "C",
+    "explanation": "En un sistema cerrado, la masa total se conserva. La masa inicial es 12 g+8 g=20 g, por lo que la masa total de los productos será 20 gramos.",
     "optionFeedback": [
-      "La opción A (5 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: 45/300×100=15 %.",
-      "La opción C (10 %) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción D (25 %) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "4 g es la diferencia entre las masas, no la masa total del sistema.",
+      "12 g corresponde solo a la masa de la sustancia A; falta incluir la sustancia B.",
+      "Correcta: la masa total inicial es 12+8=20 g y se conserva en el recipiente cerrado.",
+      "96 g resulta de multiplicar las masas, operación que no representa la conservación de la masa."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
@@ -1404,33 +1404,33 @@ window.EDUSABER_BANK_UNDECIMO_CIENCIAS = [
     "grade": "Undécimo",
     "area": "Ciencias Naturales",
     "component": "Uso comprensivo del conocimiento científico",
-    "stimulus": "CIRCUITO DE CORRIENTE CONTINUA | Ley de Ohm\n\nUna batería de 10 voltios se conecta a una resistencia de 4 ohmios. Se considera que el componente cumple la ley de Ohm y que la resistencia permanece constante durante la medición. El estudiante debe calcular la corriente eléctrica que circula por el circuito.",
-    "question": "¿Cuál es la corriente que circula por la resistencia?",
+    "stimulus": "POTENCIA ELÉCTRICA | Funcionamiento de una lámpara\n\nUna lámpara está conectada a una fuente de 120 voltios y su etiqueta indica una potencia eléctrica de 60 vatios. Para estimar la corriente que consume durante su funcionamiento normal, se supone que opera con los valores nominales indicados y se utiliza la relación entre potencia, voltaje y corriente.",
+    "question": "¿Qué corriente circula por la lámpara cuando funciona con esos valores nominales?",
     "options": [
       {
         "letter": "A",
-        "text": "40 A"
+        "text": "0,25 A"
       },
       {
         "letter": "B",
-        "text": "0,4 A"
+        "text": "0,5 A"
       },
       {
         "letter": "C",
-        "text": "2,5 A"
+        "text": "2 A"
       },
       {
         "letter": "D",
-        "text": "4,5 A"
+        "text": "7.200 A"
       }
     ],
-    "correct": "C",
-    "explanation": "I=V/R=10/4=2,5 A.",
+    "correct": "B",
+    "explanation": "La potencia eléctrica se calcula como P=VI. Entonces I=P/V=60/120=0,5 amperios.",
     "optionFeedback": [
-      "La opción A (40 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "La opción B (0,4 A) no se ajusta al principio científico o al cálculo descrito en el contexto.",
-      "Correcta: I=V/R=10/4=2,5 A.",
-      "La opción D (4,5 A) no se ajusta al principio científico o al cálculo descrito en el contexto."
+      "0,25 A produciría una potencia de 30 W a 120 V, no 60 W.",
+      "Correcta: I=P/V=60 W÷120 V=0,5 A.",
+      "2 A a 120 V corresponderían a una potencia de 240 W.",
+      "7.200 no es una corriente razonable; corresponde a multiplicar voltaje por potencia, en vez de dividir."
     ],
     "competency": "Uso comprensivo del conocimiento científico"
   },
